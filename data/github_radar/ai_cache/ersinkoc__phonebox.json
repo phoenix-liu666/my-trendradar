@@ -1,13 +1,13 @@
 {
-  "cached_at": "2026-11-28T15:41:32+08:00",
+  "cached_at": "2026-11-29T15:18:53+08:00",
   "full_name": "ersinkoc/phonebox",
   "model": "deepseek-v4-flash",
-  "repo_pushed_at": "2026-11-28T02:24:37Z",
+  "repo_pushed_at": "2026-11-29T02:36:20Z",
   "schema_version": 1,
   "static": {
     "category": "Productivity",
     "maturity": "growing",
-    "problem": "解决旧安卓手机闲置浪费的问题，将其复用为 Windows、Linux、macOS 的桌面副屏与触控控制台，无需 root 或云服务。",
+    "problem": "解决旧安卓手机闲置问题，将其改造为无需云端的桌面副屏与触控控制台，可查看系统状态和 AI 编码会话。",
     "summary_zh": "把旧安卓手机变成电脑桌面控制面板，支持系统监控、AI 编码会话与触控操作。",
     "tech_stack": [
       "JavaScript",
@@ -15,10 +15,10 @@
       "Android"
     ],
     "use_cases": [
-      "监控 PC 的 CPU、GPU、内存状态",
-      "查看 Claude Code、Codex、OpenCode 会话与配额",
-      "用手机触发快捷键、宏与媒体控制",
-      "通过 Webhook 与 Home Assistant 做自动化"
+      "系统资源监控面板",
+      "查看 Claude Code/Codex 会话与配额",
+      "触控快捷键与宏",
+      "Home Assistant 与 Webhook 自动化"
     ]
   }
 }

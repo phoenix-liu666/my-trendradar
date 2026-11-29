@@ -1,0 +1,21 @@
+{
+  "cached_at": "2026-11-29T15:18:53+08:00",
+  "full_name": "caru-ini/stack-diagram",
+  "model": "deepseek-v4-flash",
+  "repo_pushed_at": "2026-11-24T05:26:39Z",
+  "schema_version": 1,
+  "static": {
+    "category": "Developer Tool",
+    "maturity": "growing",
+    "problem": "解决手动绘制架构图耗时的问题，让 Agent 根据自然语言描述生成可分享的架构图。",
+    "summary_zh": "Agent 技能：一句话描述技术栈，生成带官方图标的架构图。",
+    "tech_stack": [
+      "TypeScript"
+    ],
+    "use_cases": [
+      "生成系统架构图",
+      "生成云平台架构图",
+      "导出可分享 HTML 图"
+    ]
+  }
+}

@@ -1,14 +1,14 @@
 {
-  "cached_at": "2026-11-28T15:41:32+08:00",
+  "cached_at": "2026-11-29T15:18:53+08:00",
   "full_name": "erkamyaman/rust-anything",
   "model": "deepseek-v4-flash",
-  "repo_pushed_at": "2026-11-28T07:26:30Z",
+  "repo_pushed_at": "2026-11-29T05:56:12Z",
   "schema_version": 1,
   "static": {
-    "category": "Coding Agent",
+    "category": "Developer Tool",
     "maturity": "growing",
-    "problem": "解决大型代码库迁移到 Rust 时难以保证行为一致的问题：通过记录真实调用、逐函数移植并做门禁校验，降低重写风险。",
-    "summary_zh": "借助编码 Agent 将应用逐步迁移到 Rust，并在每一步用原实现校验行为一致。",
+    "problem": "解决大型应用整体重写为 Rust 风险高、难以验证行为一致的问题，通过逐函数迁移与对照校验降低迁移风险。",
+    "summary_zh": "把应用逐块迁移到 Rust，并在每一步用原实现校验行为一致。",
     "tech_stack": [
       "Rust",
       "TypeScript",
@@ -20,10 +20,10 @@
       "MCP"
     ],
     "use_cases": [
-      "将 Python/TS 应用逐步迁移到 Rust",
-      "用 Claude Code/Codex 驱动代码移植",
-      "为迁移结果建立行为回归门禁",
-      "通过 FFI/PyO3/napi 接入 Rust 实现"
+      "将 Python/JS 应用逐步迁移到 Rust",
+      "用编码 Agent 驱动代码迁移",
+      "对迁移结果做行为一致性校验",
+      "为性能敏感模块引入 Rust 实现"
     ]
   }
 }

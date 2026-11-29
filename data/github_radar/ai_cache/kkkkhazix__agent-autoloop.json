@@ -1,14 +1,14 @@
 {
-  "cached_at": "2026-11-28T15:41:32+08:00",
+  "cached_at": "2026-11-29T15:18:53+08:00",
   "full_name": "KKKKhazix/agent-autoloop",
   "model": "deepseek-v4-flash",
-  "repo_pushed_at": "2026-11-28T01:07:00Z",
+  "repo_pushed_at": "2026-11-29T07:17:54Z",
   "schema_version": 1,
   "static": {
     "category": "Coding Agent",
     "maturity": "growing",
-    "problem": "解决命令行 Agent 必须人守终端的问题：以事件驱动调度 Agent，仅在需决策时打扰用户。",
-    "summary_zh": "让命令行 Agent 在后台自动接活跟进，遇关键决策时推送卡片请人拍板。",
+    "problem": "解决 Claude Code、Codex 等命令行 Agent 必须人守终端、关窗即中断的问题，提供事件驱动调度与人工拍板机制。",
+    "summary_zh": "让命令行 Agent 在后台自动接活并跟进，遇到需决策时推送卡片询问。",
     "tech_stack": [
       "TypeScript",
       "Node.js",
@@ -17,9 +17,9 @@
       "Codex"
     ],
     "use_cases": [
-      "定时任务自动派发给 Agent",
+      "定时任务自动交给 Agent 执行",
       "GitHub Issue 自动跟进处理",
-      "线上告警排查并请示重启",
+      "线上告警自动排查并请示",
       "通过飞书/钉钉/Slack 卡片审批"
     ]
   }
