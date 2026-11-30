@@ -1,23 +1,26 @@
 {
-  "cached_at": "2026-11-29T15:18:53+08:00",
+  "cached_at": "2026-11-30T16:10:02+08:00",
   "full_name": "n8n-io/n8n",
   "model": "deepseek-v4-flash",
-  "repo_pushed_at": "2026-11-29T07:09:40Z",
+  "repo_pushed_at": "2026-11-30T08:08:00Z",
   "schema_version": 1,
   "static": {
     "category": "Productivity",
     "maturity": "mature",
-    "problem": "解决跨系统集成与自动化编排问题，支持构建 AI 工作流与多步 Agent，可自托管或云端部署。",
-    "summary_zh": "带原生 AI 能力的 fair-code 工作流自动化平台，支持可视化与代码。",
+    "problem": "解决跨系统流程与 AI 工作流编排问题，提供自托管或云端部署、可视化画布与代码节点。",
+    "summary_zh": "fair-code 工作流自动化平台，原生支持 AI，可视化搭建结合自定义代码与大量集成。",
     "tech_stack": [
       "TypeScript",
       "Node.js",
-      "Docker"
+      "Docker",
+      "LangChain",
+      "MCP"
     ],
     "use_cases": [
-      "构建 AI 工作流与 Agent",
-      "系统集成自动化",
-      "自托管工作流编排"
+      "搭建多步 AI Agent 工作流",
+      "系统间数据集成与自动化",
+      "人工审批与可观测的 AI 流程",
+      "自托管企业自动化"
     ]
   }
 }

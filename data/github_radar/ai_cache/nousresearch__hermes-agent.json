@@ -1,27 +1,26 @@
 {
-  "cached_at": "2026-11-29T15:18:53+08:00",
+  "cached_at": "2026-11-30T16:10:02+08:00",
   "full_name": "NousResearch/hermes-agent",
   "model": "deepseek-v4-flash",
-  "repo_pushed_at": "2026-11-29T07:15:16Z",
+  "repo_pushed_at": "2026-11-30T08:09:39Z",
   "schema_version": 1,
   "static": {
     "category": "Coding Agent",
     "maturity": "growing",
-    "problem": "解决命令行 Agent 绑定本机、缺乏跨会话记忆与技能积累的问题，提供可部署在服务器并跨消息平台使用的 Agent。",
-    "summary_zh": "Nous Research 推出的可自我改进 AI Agent，支持多模型、多平台与技能学习闭环。",
+    "problem": "解决 Agent 缺乏跨会话记忆、技能自进化与多环境部署能力的问题。",
+    "summary_zh": "Nous Research 的自改进 AI Agent，具备学习闭环、多平台接入与子 Agent 并行。",
     "tech_stack": [
       "Python",
-      "MCP",
       "Docker",
       "SSH",
-      "Telegram",
-      "Discord",
-      "Slack"
+      "Modal",
+      "Daytona",
+      "Vercel Sandbox"
     ],
     "use_cases": [
-      "在 VPS 或 GPU 集群上长期运行个人 Agent",
-      "通过 Telegram/Discord 远程指挥 Agent",
-      "自动创建并改进技能",
+      "在 VPS 或 GPU 集群运行个人 Agent",
+      "通过 Telegram/Discord 远程使用 Agent",
+      "定时自动化任务",
       "批量生成 Agent 轨迹用于训练"
     ]
   }

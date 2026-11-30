@@ -1,14 +1,14 @@
 {
-  "cached_at": "2026-11-29T15:18:53+08:00",
+  "cached_at": "2026-11-30T16:10:02+08:00",
   "full_name": "erkamyaman/rust-anything",
   "model": "deepseek-v4-flash",
-  "repo_pushed_at": "2026-11-29T05:56:12Z",
+  "repo_pushed_at": "2026-11-30T08:04:30Z",
   "schema_version": 1,
   "static": {
-    "category": "Developer Tool",
+    "category": "Coding Agent",
     "maturity": "growing",
-    "problem": "解决大型应用整体重写为 Rust 风险高、难以验证行为一致的问题，通过逐函数迁移与对照校验降低迁移风险。",
-    "summary_zh": "把应用逐块迁移到 Rust，并在每一步用原实现校验行为一致。",
+    "problem": "解决大型代码库整体重写为 Rust 风险高、难以验证行为一致的问题，通过逐段迁移并对照原始运行结果降低风险。",
+    "summary_zh": "用编码 Agent 把应用逐函数迁移到 Rust，并在每一步与原始实现比对行为。",
     "tech_stack": [
       "Rust",
       "TypeScript",
@@ -21,9 +21,9 @@
     ],
     "use_cases": [
       "将 Python/JS 应用逐步迁移到 Rust",
-      "用编码 Agent 驱动代码迁移",
-      "对迁移结果做行为一致性校验",
-      "为性能敏感模块引入 Rust 实现"
+      "为 Claude Code/Codex 提供迁移技能",
+      "通过 FFI/PyO3/napi 接入 Rust 加速模块",
+      "验证迁移前后行为一致性"
     ]
   }
 }

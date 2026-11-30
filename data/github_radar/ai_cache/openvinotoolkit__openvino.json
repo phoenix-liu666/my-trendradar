@@ -1,26 +1,27 @@
 {
-  "cached_at": "2026-11-29T15:18:53+08:00",
+  "cached_at": "2026-11-30T16:10:02+08:00",
   "full_name": "openvinotoolkit/openvino",
   "model": "deepseek-v4-flash",
-  "repo_pushed_at": "2026-11-28T12:58:23Z",
+  "repo_pushed_at": "2026-11-30T07:18:44Z",
   "schema_version": 1,
   "static": {
     "category": "LLM Infrastructure",
     "maturity": "mature",
-    "problem": "解决深度学习模型在 CPU、GPU、NPU 等平台上的推理优化与跨框架部署问题。",
-    "summary_zh": "开源工具包，用于优化并部署深度学习模型推理。",
+    "problem": "解决深度学习模型在 CPU、GPU、NPU 等平台上的推理性能与部署兼容问题。",
+    "summary_zh": "开源深度学习推理优化与部署工具包，支持多框架模型转换与多硬件推理。",
     "tech_stack": [
       "C++",
       "Python",
       "PyTorch",
       "TensorFlow",
-      "ONNX"
+      "ONNX",
+      "OpenVINO"
     ],
     "use_cases": [
-      "模型推理优化部署",
-      "计算机视觉推理",
-      "LLM 与生成式 AI 推理",
-      "边缘到云端部署"
+      "计算机视觉模型推理加速",
+      "LLM 与生成式模型部署",
+      "语音识别模型优化",
+      "边缘到云端模型部署"
     ]
   }
 }

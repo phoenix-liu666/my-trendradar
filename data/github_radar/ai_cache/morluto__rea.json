@@ -1,24 +1,26 @@
 {
-  "cached_at": "2026-11-29T15:18:53+08:00",
+  "cached_at": "2026-11-30T16:10:02+08:00",
   "full_name": "morluto/rea",
   "model": "deepseek-v4-flash",
-  "repo_pushed_at": "2026-11-29T03:05:33Z",
+  "repo_pushed_at": "2026-11-30T08:04:07Z",
   "schema_version": 1,
   "static": {
-    "category": "Coding Agent",
+    "category": "Security",
     "maturity": "growing",
-    "problem": "解决在无源码情况下理解应用功能实现的问题，为 Agent 提供二进制、JS/Electron、.NET 与网站分析工具。",
-    "summary_zh": "通过 MCP 让 Agent 逆向分析二进制、应用与运行时行为。",
+    "problem": "解决无源码情况下理解应用功能实现的问题，把原生二进制、JS/Electron、.NET 与网站分析工具接入 Agent。",
+    "summary_zh": "通过 MCP 让 Agent 对二进制、应用与运行时行为做逆向分析并给出证据。",
     "tech_stack": [
       "TypeScript",
       "Node.js",
-      "MCP"
+      "MCP",
+      "Claude Code"
     ],
     "use_cases": [
-      "逆向分析原生二进制",
-      "分析 Electron/JS 应用",
-      "分析 .NET 程序集",
-      "为 Agent 提供逆向工具链"
+      "分析原生二进制与 .NET 程序集",
+      "逆向 JavaScript/Electron 应用",
+      "让 Agent 复刻目标应用功能",
+      "本地安全分析取证",
+      "构建逆向工程 RL 环境"
     ]
   }
 }
