@@ -1,27 +1,25 @@
 {
-  "cached_at": "2026-11-30T16:10:02+08:00",
+  "cached_at": "2026-12-01T23:59:25+08:00",
   "full_name": "KKKKhazix/agent-autoloop",
   "model": "deepseek-v4-flash",
-  "repo_pushed_at": "2026-11-30T01:08:31Z",
+  "repo_pushed_at": "2026-12-01T10:27:07Z",
   "schema_version": 1,
   "static": {
     "category": "Coding Agent",
     "maturity": "growing",
-    "problem": "解决命令行 Agent 必须人守终端、关窗即中断的问题，把事件来源、Agent、通知通道做成可插拔插件，实现无人值守闭环。",
-    "summary_zh": "轻量本地自动化中台，让命令行 Agent 在后台接活、按规则跟进，遇到需决策时推送卡片询问。",
+    "problem": "解决命令行 Agent 必须人工守候的问题，实现事件驱动调度与人工审批闭环。",
+    "summary_zh": "让命令行 Agent 在后台自动接活跟进，遇到关键决策才推送卡片确认。",
     "tech_stack": [
       "TypeScript",
       "Node.js",
       "MCP",
-      "Claude Code",
-      "Codex"
+      "GitHub Webhook",
+      "GitLab Webhook"
     ],
     "use_cases": [
-      "定时任务自动派发给 Codex/Claude Code",
-      "GitHub Issue 自动跟进",
-      "线上告警排查与人工拍板",
-      "PR 自动交付流水线",
-      "飞书/钉钉/Slack 通知审批"
+      "定时任务自动交给 Codex/Claude Code",
+      "GitHub Issue 自动跟进处理",
+      "线上告警自动排查并请示"
     ]
   }
 }

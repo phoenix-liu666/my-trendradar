@@ -1,29 +1,28 @@
 {
-  "cached_at": "2026-11-30T16:10:02+08:00",
+  "cached_at": "2026-12-01T23:59:25+08:00",
   "full_name": "EL4CTEO/fast-anything",
   "model": "deepseek-v4-flash",
-  "repo_pushed_at": "2026-11-29T19:19:41Z",
+  "repo_pushed_at": "2026-11-30T13:34:26Z",
   "schema_version": 1,
   "static": {
-    "category": "Coding Agent",
+    "category": "Developer Tool",
     "maturity": "growing",
-    "problem": "解决整体重写为 Rust 成本高的问题，通过性能分析定位热点函数并逐函数移植验证。",
-    "summary_zh": "用编码 Agent 只把性能热点函数移植到 Rust，并回放真实调用验证一致性。",
+    "problem": "解决全量重写成本过高的问题，通过性能剖析定位热点函数并局部替换为 Rust。",
+    "summary_zh": "只把最慢的 5% 函数用编码 Agent 移植到 Rust，并验证行为一致。",
     "tech_stack": [
       "Rust",
       "Python",
       "TypeScript",
       "JavaScript",
       "Go",
+      "Ruby",
       "Java",
-      "MCP",
-      "PyO3"
+      "MCP"
     ],
     "use_cases": [
-      "分析应用性能热点",
-      "将热点函数移植到 Rust",
-      "验证移植前后结果一致",
-      "生成性能对比报告"
+      "定位应用性能热点函数",
+      "用 Claude Code/Codex 生成 Rust 加速实现",
+      "对加速结果做回放验证与基准测试"
     ]
   }
 }

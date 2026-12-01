@@ -1,0 +1,24 @@
+{
+  "cached_at": "2026-12-01T23:59:25+08:00",
+  "full_name": "INK-Q/agy-fast",
+  "model": "deepseek-v4-flash",
+  "repo_pushed_at": "2026-12-01T10:05:33Z",
+  "schema_version": 1,
+  "static": {
+    "category": "LLM Infrastructure",
+    "maturity": "growing",
+    "problem": "减少编码 Agent 在 Antigravity 中的往返轮次、计费 token 和上传流量，同时不改动客户端二进制、不绕过内置安全检查。",
+    "summary_zh": "面向 Google Antigravity 的零依赖本地 MCP 插件，通过批量本地调用降低 LLM 轮次与 token 消耗。",
+    "tech_stack": [
+      "TypeScript",
+      "Node.js",
+      "MCP",
+      "ripgrep"
+    ],
+    "use_cases": [
+      "降低 Antigravity 编码会话的 token 成本",
+      "批量代码搜索与符号大纲",
+      "多文件原子编辑与构建测试检查"
+    ]
+  }
+}

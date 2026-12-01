@@ -1,0 +1,23 @@
+{
+  "cached_at": "2026-12-01T23:59:25+08:00",
+  "full_name": "DeadInternetStudios/100x-engineer-skill",
+  "model": "deepseek-v4-flash",
+  "repo_pushed_at": "2026-12-01T13:59:10Z",
+  "schema_version": 1,
+  "static": {
+    "category": "Coding Agent",
+    "maturity": "experimental",
+    "problem": "解决编码 Agent 输出「差不多能用」但难以直接上线的问题，通过分块形式化验证提升交付质量。",
+    "summary_zh": "面向 Claude Code、Cursor、Codex 的 Agent 技能，将任务拆块并做形式化验证。",
+    "tech_stack": [
+      "JavaScript",
+      "Node.js",
+      "Agent Skills"
+    ],
+    "use_cases": [
+      "编码任务分块与形式化验证",
+      "多模型交叉审查代码",
+      "生成带测试结果的交付报告"
+    ]
+  }
+}

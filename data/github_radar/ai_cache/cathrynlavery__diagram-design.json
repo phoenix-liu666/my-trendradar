@@ -1,23 +1,24 @@
 {
-  "cached_at": "2026-11-27T16:21:23+08:00",
+  "cached_at": "2026-12-01T23:59:25+08:00",
   "full_name": "cathrynlavery/diagram-design",
   "model": "deepseek-v4-flash",
-  "repo_pushed_at": "2026-11-26T19:48:58Z",
+  "repo_pushed_at": "2026-12-01T10:20:46Z",
   "schema_version": 1,
   "static": {
     "category": "Developer Tool",
     "maturity": "growing",
-    "problem": "解决 Agent 生成图表样式粗糙、依赖 Mermaid 的问题，提供 52 种图表类型与品牌化输出。",
-    "summary_zh": "面向 Claude Code、Codex 等 Agent 的图表技能，生成自包含 HTML+SVG 的编辑级图表。",
+    "problem": "让 Agent 生成符合品牌风格、可直接打开的编辑级图表，替代默认的 Mermaid 风格输出。",
+    "summary_zh": "面向 Claude Code、Codex 等 Agent 的图表设计技能，输出自包含 HTML+SVG 图表。",
     "tech_stack": [
       "HTML",
       "SVG",
       "Agent Skills"
     ],
     "use_cases": [
-      "让 Agent 生成架构图、时序图、象限图",
-      "按站点品牌色与字体定制图表",
-      "导入 draw.io、Mermaid 等格式并导出 PNG/SVG"
+      "架构图与流程图生成",
+      "象限图与序列图绘制",
+      "按品牌配色生成图表",
+      "导入 draw.io/Mermaid 并导出 PNG/SVG"
     ]
   }
 }
