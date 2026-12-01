@@ -1,25 +1,24 @@
 {
-  "cached_at": "2026-11-18T15:21:17+08:00",
+  "cached_at": "2026-12-02T00:34:51+08:00",
   "full_name": "tensorflow/tensorflow",
   "model": "deepseek-v4-flash",
-  "repo_pushed_at": "2026-11-18T07:05:08Z",
+  "repo_pushed_at": "2026-12-01T16:06:13Z",
   "schema_version": 1,
   "static": {
     "category": "LLM Infrastructure",
     "maturity": "mature",
-    "problem": "为研究与工程提供可扩展的机器学习训练与部署框架及生态工具。",
-    "summary_zh": "Google 开源的端到端机器学习框架，提供 Python 与 C++ 等 API。",
+    "problem": "为研究和开发者提供构建、训练与部署机器学习模型的完整生态与工具链。",
+    "summary_zh": "面向所有人的开源端到端机器学习框架，提供Python与C++等API。",
     "tech_stack": [
       "C++",
       "Python",
-      "CUDA",
-      "XLA",
-      "Docker"
+      "CUDA"
     ],
     "use_cases": [
-      "深度学习模型训练",
+      "机器学习模型训练",
+      "神经网络研究与开发",
       "模型部署",
-      "科研机器学习实验"
+      "分布式训练"
     ]
   }
 }

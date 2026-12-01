@@ -1,0 +1,24 @@
+{
+  "cached_at": "2026-12-02T00:34:51+08:00",
+  "full_name": "elementalsouls/Claude-BugHunter",
+  "model": "deepseek-v4-flash",
+  "repo_pushed_at": "2026-12-01T04:35:35Z",
+  "schema_version": 1,
+  "static": {
+    "category": "Security",
+    "maturity": "growing",
+    "problem": "让Claude Code具备系统化的漏洞挖掘与红队方法论、检测模式与报告流程。",
+    "summary_zh": "面向漏洞挖掘与红队工作的Claude Code技能包，含85个技能与16个斜杠命令。",
+    "tech_stack": [
+      "Python",
+      "Claude Code",
+      "MCP"
+    ],
+    "use_cases": [
+      "Web应用漏洞挖掘",
+      "红队外网测试",
+      "漏洞报告与分级",
+      "Burp MCP集成"
+    ]
+  }
+}

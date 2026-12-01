@@ -1,0 +1,24 @@
+{
+  "cached_at": "2026-12-02T00:34:51+08:00",
+  "full_name": "google-labs-code/stitch-skills",
+  "model": "deepseek-v4-flash",
+  "repo_pushed_at": "2026-12-01T01:46:15Z",
+  "schema_version": 1,
+  "static": {
+    "category": "Coding Agent",
+    "maturity": "growing",
+    "problem": "为编码Agent提供遵循Agent Skills标准的Stitch设计技能与插件，统一接入设计工作流。",
+    "summary_zh": "面向Google Stitch MCP服务器的Agent Skills库，兼容多种编码Agent。",
+    "tech_stack": [
+      "TypeScript",
+      "MCP",
+      "Agent Skills"
+    ],
+    "use_cases": [
+      "编码Agent接入Stitch设计能力",
+      "代码转设计稿",
+      "生成与编辑界面设计",
+      "设计系统管理"
+    ]
+  }
+}

@@ -1,25 +1,26 @@
 {
-  "cached_at": "2026-12-01T23:59:25+08:00",
+  "cached_at": "2026-12-02T00:34:51+08:00",
   "full_name": "anomalyco/opencode",
   "model": "deepseek-v4-flash",
-  "repo_pushed_at": "2026-12-01T15:56:07Z",
+  "repo_pushed_at": "2026-12-01T16:31:36Z",
   "schema_version": 1,
   "static": {
     "category": "Coding Agent",
     "maturity": "mature",
-    "problem": "为开发者提供可本地安装、可配置的开源编码 Agent，替代闭源编码助手。",
-    "summary_zh": "开源 AI 编码 Agent，提供终端界面与桌面应用，内置 build/plan 等 Agent 模式。",
+    "problem": "为开发者提供可本地运行、可切换模型的编码 Agent，替代闭源编码助手。",
+    "summary_zh": "开源 AI 编码 Agent，提供终端 TUI 与桌面应用，内置 build/plan 两种 Agent。",
     "tech_stack": [
       "TypeScript",
       "Node.js",
       "Bun",
-      "Homebrew",
-      "Nix"
+      "npm",
+      "Homebrew"
     ],
     "use_cases": [
-      "终端内 AI 编码与代码探索",
-      "只读规划与代码库分析",
-      "多步骤任务委派给子 Agent"
+      "终端内 AI 编码",
+      "只读代码库探索与规划",
+      "多步任务委派给子 Agent",
+      "桌面端编码辅助"
     ]
   }
 }

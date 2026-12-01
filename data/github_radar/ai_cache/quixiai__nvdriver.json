@@ -1,0 +1,24 @@
+{
+  "cached_at": "2026-12-02T00:34:51+08:00",
+  "full_name": "QuixiAI/nvdriver",
+  "model": "deepseek-v4-flash",
+  "repo_pushed_at": "2026-12-01T16:31:14Z",
+  "schema_version": 1,
+  "static": {
+    "category": "LLM Infrastructure",
+    "maturity": "experimental",
+    "problem": "替代NVIDIA专有内核驱动，解除软件限制并提升V100显存带宽等硬件性能。",
+    "summary_zh": "用Rust编写的开源NVIDIA GPU Linux内核驱动，兼容未修改的用户态CUDA生态。",
+    "tech_stack": [
+      "Rust",
+      "CUDA",
+      "Linux Kernel"
+    ],
+    "use_cases": [
+      "NVIDIA GPU驱动替代",
+      "GPU显存带宽解锁",
+      "多卡训练与推理环境",
+      "硬件遥测监控"
+    ]
+  }
+}
