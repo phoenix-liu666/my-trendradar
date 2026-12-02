@@ -1,14 +1,14 @@
 {
-  "cached_at": "2026-12-01T23:59:25+08:00",
+  "cached_at": "2026-12-03T05:36:11+08:00",
   "full_name": "erkamyaman/rust-anything",
   "model": "deepseek-v4-flash",
-  "repo_pushed_at": "2026-12-01T13:54:00Z",
+  "repo_pushed_at": "2026-12-02T21:21:53Z",
   "schema_version": 1,
   "static": {
     "category": "Developer Tool",
     "maturity": "growing",
-    "problem": "解决大型代码库迁移到 Rust 时难以保证行为等价的问题，通过录制真实调用并逐步替换来降低迁移风险。",
-    "summary_zh": "把应用逐段迁移到 Rust，并在每一步用原实现校验行为一致。",
+    "problem": "解决大型代码库整体重写为 Rust 风险高、难以验证等价性的问题，通过逐函数迁移与录制回放校验降低迁移风险。",
+    "summary_zh": "用编码 Agent 把应用逐函数迁移到 Rust，并在每一步对照原实现验证行为一致。",
     "tech_stack": [
       "Rust",
       "TypeScript",
@@ -21,8 +21,9 @@
     ],
     "use_cases": [
       "将 Python/JS 应用逐步迁移到 Rust",
-      "用编码 Agent 自动完成代码移植",
-      "对迁移结果做行为一致性验证"
+      "用 Claude Code/Codex 驱动代码迁移",
+      "对迁移结果做行为等价性验证",
+      "为性能敏感模块引入 Rust 扩展"
     ]
   }
 }

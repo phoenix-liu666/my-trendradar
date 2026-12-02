@@ -1,14 +1,14 @@
 {
-  "cached_at": "2026-12-01T23:59:25+08:00",
+  "cached_at": "2026-12-03T05:36:11+08:00",
   "full_name": "zhouxiaoka/autoclip",
   "model": "deepseek-v4-flash",
-  "repo_pushed_at": "2026-12-01T13:41:23Z",
+  "repo_pushed_at": "2026-12-02T17:04:00Z",
   "schema_version": 1,
   "static": {
     "category": "Productivity",
     "maturity": "growing",
-    "problem": "解决长视频二次剪辑成本高的问题，本地完成切片、字幕、封面与发布文案生成。",
-    "summary_zh": "本地优先的开源 AI 视频剪辑工具，把长视频自动剪成短视频。",
+    "problem": "解决播客、访谈等长视频转短视频成本高的问题，本地完成剪辑渲染并提供 MCP 供 Agent 调用。",
+    "summary_zh": "本地优先的开源 AI 视频剪辑桌面工具，把长视频自动剪成短视频并生成字幕封面。",
     "tech_stack": [
       "Python",
       "Tauri",
@@ -17,9 +17,10 @@
       "MCP"
     ],
     "use_cases": [
-      "播客与访谈自动切片",
-      "生成短视频字幕与封面",
-      "通过 MCP 让 AI Agent 调用剪辑能力"
+      "长视频自动切片成短视频",
+      "生成字幕、封面与发布文案",
+      "通过 MCP 让 Agent 调用剪辑能力",
+      "适配抖音、小红书、TikTok 等平台"
     ]
   }
 }

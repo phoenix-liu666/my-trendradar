@@ -1,0 +1,28 @@
+{
+  "cached_at": "2026-12-03T05:36:11+08:00",
+  "full_name": "DIYgod/pinky",
+  "model": "deepseek-v4-flash",
+  "repo_pushed_at": "2026-12-02T02:52:41Z",
+  "schema_version": 1,
+  "static": {
+    "category": "Coding Agent",
+    "maturity": "growing",
+    "problem": "解决 AI Agent 无法安全操作真实手机的问题：提供跨平台网关、审批拦截、敏感应用隔离与操作录像，避免 Agent 自行放行风险操作。",
+    "summary_zh": "通过 MCP 让任意 Agent 操作真实 iPhone/Android，关键步骤由网关强制人工审批。",
+    "tech_stack": [
+      "Go",
+      "MCP",
+      "Claude Code",
+      "Codex",
+      "iOS",
+      "Android"
+    ],
+    "use_cases": [
+      "Agent 代操作手机 App",
+      "支付/发送等高风险步骤人工审批",
+      "手机端独立执行任务",
+      "定时任务与记忆",
+      "操作过程录像审计"
+    ]
+  }
+}
