@@ -1,29 +1,27 @@
 {
-  "cached_at": "2026-12-03T05:36:11+08:00",
+  "cached_at": "2026-12-04T09:02:05+08:00",
   "full_name": "erkamyaman/rust-anything",
   "model": "deepseek-v4-flash",
-  "repo_pushed_at": "2026-12-02T21:21:53Z",
+  "repo_pushed_at": "2026-12-03T22:47:18Z",
   "schema_version": 1,
   "static": {
-    "category": "Developer Tool",
+    "category": "Coding Agent",
     "maturity": "growing",
-    "problem": "解决大型代码库整体重写为 Rust 风险高、难以验证等价性的问题，通过逐函数迁移与录制回放校验降低迁移风险。",
-    "summary_zh": "用编码 Agent 把应用逐函数迁移到 Rust，并在每一步对照原实现验证行为一致。",
+    "problem": "解决把现有 TypeScript、Python、Go 等应用迁移到 Rust 时，难以保证迁移后行为一致、难以分步验证的问题。",
+    "summary_zh": "借助编码 Agent 把应用逐步迁移到 Rust，并在每一步与原始实现做行为比对。",
     "tech_stack": [
       "Rust",
-      "TypeScript",
-      "JavaScript",
-      "Python",
-      "Go",
-      "Ruby",
-      "Java",
-      "MCP"
+      "MCP",
+      "Claude Code",
+      "Codex",
+      "FFI",
+      "PyO3",
+      "napi"
     ],
     "use_cases": [
-      "将 Python/JS 应用逐步迁移到 Rust",
-      "用 Claude Code/Codex 驱动代码迁移",
-      "对迁移结果做行为等价性验证",
-      "为性能敏感模块引入 Rust 扩展"
+      "把 Python 或 Node 应用逐步迁移到 Rust",
+      "用编码 Agent 自动完成代码移植",
+      "对迁移结果做行为一致性校验"
     ]
   }
 }

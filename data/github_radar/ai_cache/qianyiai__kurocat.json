@@ -1,0 +1,25 @@
+{
+  "cached_at": "2026-12-04T09:02:05+08:00",
+  "full_name": "qianyiai/KuroCat",
+  "model": "deepseek-v4-flash",
+  "repo_pushed_at": "2026-12-03T08:07:36Z",
+  "schema_version": 1,
+  "static": {
+    "category": "Productivity",
+    "maturity": "growing",
+    "problem": "为 AI 编程提供桌面可视化陪伴：通过 MCP 与 Hooks 实时显示 Claude Code、Codex 等 Agent 的任务进度和审批提醒。",
+    "summary_zh": "开源 3D 桌面打字猫与 AI 编程伴侣，可显示 Agent 任务进度。",
+    "tech_stack": [
+      "Rust",
+      "Tauri",
+      "MCP",
+      "3D",
+      "OBS"
+    ],
+    "use_cases": [
+      "桌面显示 AI Agent 任务进度",
+      "一键定制桌面宠物皮肤",
+      "OBS 直播叠加桌面宠物"
+    ]
+  }
+}

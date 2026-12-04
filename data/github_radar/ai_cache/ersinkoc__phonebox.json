@@ -1,28 +1,26 @@
 {
-  "cached_at": "2026-12-03T05:36:11+08:00",
+  "cached_at": "2026-12-04T09:02:05+08:00",
   "full_name": "ersinkoc/phonebox",
   "model": "deepseek-v4-flash",
-  "repo_pushed_at": "2026-12-02T21:23:53Z",
+  "repo_pushed_at": "2026-12-04T00:59:51Z",
   "schema_version": 1,
   "static": {
-    "category": "Productivity",
+    "category": "Developer Tool",
     "maturity": "growing",
-    "problem": "解决旧手机闲置与桌面监控/控制分散的问题：用手机做副屏，集中查看 PC 指标、AI 编码会话配额与权限提示，并远程应答。",
-    "summary_zh": "把旧 Android 手机变成桌面控制面板，展示系统状态、AI 编码会话并支持触控与审批。",
+    "problem": "解决旧手机闲置与桌面监控需求：将 Android 手机变为显示系统状态、AI 编程配额与审批提示的触控面板。",
+    "summary_zh": "把旧 Android 手机变成电脑桌面控制面板，可监控 AI 编程会话。",
     "tech_stack": [
       "JavaScript",
-      ".NET",
+      ".NET 10",
       "Android",
-      "Claude Code",
-      "Codex",
+      "MCP",
+      "Home Assistant",
       "MQTT"
     ],
     "use_cases": [
-      "PC 系统状态监控",
-      "手机端应答 Claude Code/Codex 权限提示",
-      "触控快捷键与宏",
-      "Home Assistant 与 Webhook 自动化",
-      "AI 配额与用量查看"
+      "在手机上查看 Claude Code/Codex 会话与配额",
+      "远程审批 AI 编程权限提示",
+      "作为系统监控与智能家居控制面板"
     ]
   }
 }
