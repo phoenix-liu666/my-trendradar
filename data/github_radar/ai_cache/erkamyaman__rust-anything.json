@@ -1,27 +1,27 @@
 {
-  "cached_at": "2026-12-04T09:02:05+08:00",
+  "cached_at": "2026-12-05T15:38:31+08:00",
   "full_name": "erkamyaman/rust-anything",
   "model": "deepseek-v4-flash",
-  "repo_pushed_at": "2026-12-03T22:47:18Z",
+  "repo_pushed_at": "2026-12-05T06:25:02Z",
   "schema_version": 1,
   "static": {
     "category": "Coding Agent",
     "maturity": "growing",
-    "problem": "解决把现有 TypeScript、Python、Go 等应用迁移到 Rust 时，难以保证迁移后行为一致、难以分步验证的问题。",
-    "summary_zh": "借助编码 Agent 把应用逐步迁移到 Rust，并在每一步与原始实现做行为比对。",
+    "problem": "解决用编码 Agent 重写代码后难以确认新实现与原实现行为是否一致的问题，通过录制并回放真实调用进行校验。",
+    "summary_zh": "借助编码 Agent 将应用逐步迁移到 Rust，并用录制用例验证行为一致。",
     "tech_stack": [
       "Rust",
       "MCP",
       "Claude Code",
       "Codex",
       "FFI",
-      "PyO3",
+      "pyo3",
       "napi"
     ],
     "use_cases": [
-      "把 Python 或 Node 应用逐步迁移到 Rust",
-      "用编码 Agent 自动完成代码移植",
-      "对迁移结果做行为一致性校验"
+      "将 Python/JS 等应用逐步迁移到 Rust",
+      "用编码 Agent 做代码重写并验证行为等价",
+      "在 CI 中校验 Rust 移植结果"
     ]
   }
 }

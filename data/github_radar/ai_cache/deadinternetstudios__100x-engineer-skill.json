@@ -1,14 +1,14 @@
 {
-  "cached_at": "2026-12-04T09:02:05+08:00",
+  "cached_at": "2026-12-05T15:38:31+08:00",
   "full_name": "DeadInternetStudios/100x-engineer-skill",
   "model": "deepseek-v4-flash",
-  "repo_pushed_at": "2026-12-03T19:33:57Z",
+  "repo_pushed_at": "2026-12-04T21:54:36Z",
   "schema_version": 1,
   "static": {
     "category": "Coding Agent",
     "maturity": "experimental",
-    "problem": "解决 Agent 编码「差不多能跑」的问题：将任务拆成小块，逐块形式化验证并交叉检查，输出带测试与截图的报告。",
-    "summary_zh": "面向 Claude Code、Cursor、Codex 的编码技能，分块形式化验证代码。",
+    "problem": "解决智能体编码「差不多能用」的问题，通过分块形式化验证与二次模型评审提升代码可交付性。",
+    "summary_zh": "面向编码智能体的技能，将任务拆块并做形式化验证以提升交付质量。",
     "tech_stack": [
       "JavaScript",
       "Node.js",
@@ -17,9 +17,9 @@
       "Codex"
     ],
     "use_cases": [
-      "为编码 Agent 增加形式化验证流程",
-      "生成带测试结果的交付报告",
-      "小应用从零构建与打磨"
+      "智能体编码质量把关",
+      "功能开发分块验证",
+      "自动化测试与评审报告"
     ]
   }
 }

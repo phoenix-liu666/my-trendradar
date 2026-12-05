@@ -1,0 +1,25 @@
+{
+  "cached_at": "2026-12-05T15:38:31+08:00",
+  "full_name": "JosssphZhou/poki",
+  "model": "deepseek-v4-flash",
+  "repo_pushed_at": "2026-12-03T07:28:23Z",
+  "schema_version": 1,
+  "static": {
+    "category": "Coding Agent",
+    "maturity": "growing",
+    "problem": "让 AI 智能体直接在 iPhone 上操作用户的真实应用，完成点外卖、查天气、记笔记等日常任务，无需保持电脑连接。",
+    "summary_zh": "开源 iPhone 智能体应用，读取屏幕并在真实 App 内点击、输入、滑动。",
+    "tech_stack": [
+      "Swift",
+      "iOS",
+      "MCP",
+      "LLM"
+    ],
+    "use_cases": [
+      "iPhone 自动化操作",
+      "语音/快捷指令触发任务",
+      "跨应用日常事务代办",
+      "本地模型账号接入"
+    ]
+  }
+}

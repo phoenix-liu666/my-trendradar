@@ -1,26 +1,27 @@
 {
-  "cached_at": "2026-12-04T09:02:05+08:00",
+  "cached_at": "2026-12-05T15:38:31+08:00",
   "full_name": "morluto/rea",
   "model": "deepseek-v4-flash",
-  "repo_pushed_at": "2026-12-04T00:58:21Z",
+  "repo_pushed_at": "2026-12-05T07:37:26Z",
   "schema_version": 1,
   "static": {
-    "category": "Security",
+    "category": "Developer Tool",
     "maturity": "growing",
-    "problem": "解决 Agent 无法理解闭源应用实现的问题：提供二进制、JavaScript/Electron、.NET 与网站分析工具，并输出证据。",
-    "summary_zh": "通过 MCP 让 Agent 逆向分析二进制、应用与运行时行为。",
+    "problem": "帮助开发者理解他人应用功能实现方式，从原生二进制、Electron、.NET 到网站逐层分析并复现。",
+    "summary_zh": "让编码智能体逆向分析应用、二进制与网站并给出证据的工具集。",
     "tech_stack": [
       "TypeScript",
-      "MCP",
       "Node.js",
+      "MCP",
       "Ghidra",
-      "IDA",
-      "Hopper"
+      "Hopper",
+      "IDA"
     ],
     "use_cases": [
-      "让 Agent 分析 App 功能实现",
-      "逆向分析原生二进制",
-      "为项目复刻已有功能"
+      "二进制逆向分析",
+      "Electron 应用行为追踪",
+      "网站功能分析",
+      "为智能体提供逆向工具"
     ]
   }
 }

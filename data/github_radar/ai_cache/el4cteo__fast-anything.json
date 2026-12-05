@@ -1,27 +1,27 @@
 {
-  "cached_at": "2026-12-04T09:02:05+08:00",
+  "cached_at": "2026-12-05T15:38:31+08:00",
   "full_name": "EL4CTEO/fast-anything",
   "model": "deepseek-v4-flash",
-  "repo_pushed_at": "2026-12-03T19:47:49Z",
+  "repo_pushed_at": "2026-12-04T13:18:47Z",
   "schema_version": 1,
   "static": {
-    "category": "Developer Tool",
+    "category": "Coding Agent",
     "maturity": "growing",
-    "problem": "解决全量重写成本过高的问题，只优化占运行时间 5% 的热点函数，并保证结果可回退、可验证。",
-    "summary_zh": "用编码 Agent 只把性能热点函数移植到 Rust，并用真实调用回放验证行为一致。",
+    "problem": "解决整体重写成本高的问题，通过性能分析定位热点函数，仅移植慢的 5% 并用录制调用验证行为一致。",
+    "summary_zh": "用编码 Agent 只把性能热点函数移植到 Rust，并回放真实调用验证一致。",
     "tech_stack": [
       "Rust",
       "MCP",
       "Claude Code",
       "Codex",
-      "PyO3",
+      "pyo3",
       "napi-rs",
-      "profiler"
+      "FFI"
     ],
     "use_cases": [
-      "对 Python、Node、Go 等应用做热点函数加速",
-      "用 Agent 生成并验证 Rust 移植",
-      "在 PR 中展示性能对比报告"
+      "定位并优化应用性能热点",
+      "用编码 Agent 将热点函数移植到 Rust",
+      "在 CI 中校验移植正确性与性能"
     ]
   }
 }
