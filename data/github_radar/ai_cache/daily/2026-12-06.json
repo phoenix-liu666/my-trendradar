@@ -1,0 +1,459 @@
+{
+  "analyses": {
+    "alishahryar1/free-claude-code": {
+      "category": "Coding Agent",
+      "from_cache": false,
+      "full_name": "Alishahryar1/free-claude-code",
+      "maturity": "growing",
+      "problem": "解决编码代理模型调用成本高、单一提供商额度受限的问题，通过统一路由与回退机制复用免费或低价模型。",
+      "recommendation_reason": "与编码代理使用场景直接相关，可降低试用多代理的成本，但需注意第三方提供商条款。",
+      "recommended_action": "try",
+      "relevance_reason": "命中 ai_agents 画像中的 Claude Code、Codex、OpenCode 与多代理路由。",
+      "relevance_score": 85,
+      "summary_zh": "把 Claude Code、Codex 等 12 种编码代理路由到 61 家模型提供商的免费额度。",
+      "tech_stack": [
+        "Python",
+        "Anthropic Messages API",
+        "OpenAI API",
+        "Gemini API",
+        "Whisper"
+      ],
+      "use_cases": [
+        "用免费额度运行 Claude Code",
+        "多代理多模型统一路由",
+        "终端、IDE、手机端接入编码代理"
+      ],
+      "why_hot": {
+        "confidence": "medium",
+        "evidence": [
+          "stars",
+          "trending_rank",
+          "pushed_at"
+        ],
+        "summary": "约 7.7 万 Star，Trending 排名第 10，近期仍在更新；Star 增长的具体外部驱动无证据。"
+      }
+    },
+    "diygod/pinky": {
+      "category": "Coding Agent",
+      "from_cache": false,
+      "full_name": "DIYgod/pinky",
+      "maturity": "growing",
+      "problem": "解决 AI 代理无法安全操作真实手机的问题：通过 MCP 网关统一接入手机，并对支付、发送等高风险操作强制人工确认。",
+      "recommendation_reason": "与 MCP 代理操控真实设备高度相关，且带审批网关设计，值得实际试用。",
+      "recommended_action": "try",
+      "relevance_reason": "直接命中 ai_agents 画像中的 MCP、Claude Code、Codex、computer use 等关键词。",
+      "relevance_score": 88,
+      "summary_zh": "让任意 MCP 代理远程操控真实 iPhone/Android 手机，关键步骤由用户审批。",
+      "tech_stack": [
+        "Go",
+        "MCP",
+        "iOS",
+        "Android",
+        "macOS",
+        "Windows",
+        "Linux"
+      ],
+      "use_cases": [
+        "Claude Code 等代理自动操作手机应用",
+        "手机端自动化任务与定时任务",
+        "高风险操作人工审批与录屏审计"
+      ],
+      "why_hot": {
+        "confidence": "low",
+        "evidence": [
+          "stars",
+          "delta_24h",
+          "pushed_at"
+        ],
+        "summary": "创建不足一个月即获约 3100 Star，24 小时新增 96，近期仍在更新；具体外部驱动事件无证据。"
+      }
+    },
+    "el4cteo/fast-anything": {
+      "category": "Coding Agent",
+      "from_cache": false,
+      "full_name": "EL4CTEO/fast-anything",
+      "maturity": "growing",
+      "problem": "解决整体重写成本过高的问题，通过剖析定位慢函数、逐函数移植并验证行为与性能。",
+      "recommendation_reason": "热点函数级移植思路实用，适合评估用于性能优化工作流。",
+      "recommended_action": "try",
+      "relevance_reason": "命中 ai_agents 画像的 Coding Agent、MCP、Claude Code、Codex 及 developer tools。",
+      "relevance_score": 86,
+      "summary_zh": "用编码 Agent 只把性能热点函数移植到 Rust，并回放真实调用验证一致。",
+      "tech_stack": [
+        "Rust",
+        "MCP",
+        "Claude Code",
+        "Codex",
+        "pyo3",
+        "napi-rs",
+        "FFI"
+      ],
+      "use_cases": [
+        "剖析应用性能热点",
+        "将热点函数移植为 Rust 扩展",
+        "在 CI 中校验端口正确性与性能",
+        "多语言应用性能优化"
+      ],
+      "why_hot": {
+        "confidence": "medium",
+        "evidence": [
+          "stars",
+          "delta_7d",
+          "delta_24h",
+          "pushed_at"
+        ],
+        "summary": "一周内 Star 增长明显且近期仍在更新，README 自称登上 Trendshift 日榜，具体外部驱动不确定。"
+      }
+    },
+    "erkamyaman/rust-anything": {
+      "category": "Coding Agent",
+      "from_cache": false,
+      "full_name": "erkamyaman/rust-anything",
+      "maturity": "growing",
+      "problem": "解决用编码 Agent 重写代码后难以确认 Rust 版本行为是否与原实现一致的问题，通过录制并回放真实调用做门禁校验。",
+      "recommendation_reason": "与 Agent 辅助编码迁移场景高度契合，可实际验证其录制回放门禁流程。",
+      "recommended_action": "try",
+      "relevance_reason": "直接命中 ai_agents 画像中的 Coding Agent、MCP、Claude Code、Codex 关键词。",
+      "relevance_score": 88,
+      "summary_zh": "借助编码 Agent 将应用逐函数迁移到 Rust，并用录制用例验证行为一致。",
+      "tech_stack": [
+        "Rust",
+        "MCP",
+        "Claude Code",
+        "Codex",
+        "FFI",
+        "pyo3",
+        "napi"
+      ],
+      "use_cases": [
+        "将 Python/JS 等应用逐步迁移到 Rust",
+        "用录制用例验证迁移后行为一致",
+        "在 CI 中门禁校验 Rust 端口",
+        "为编码 Agent 提供迁移工作流"
+      ],
+      "why_hot": {
+        "confidence": "medium",
+        "evidence": [
+          "stars",
+          "delta_7d",
+          "delta_24h",
+          "pushed_at"
+        ],
+        "summary": "Star 一周内大幅增长且近期持续更新，README 自称登上 Trendshift 日榜与周榜，但无外部驱动证据。"
+      }
+    },
+    "ersinkoc/phonebox": {
+      "category": "Productivity",
+      "from_cache": false,
+      "full_name": "ersinkoc/phonebox",
+      "maturity": "growing",
+      "problem": "解决闲置旧手机浪费、桌面缺少低成本触控副屏的问题，提供 USB 或 Wi-Fi 连接的可视化面板与触控操作。",
+      "recommendation_reason": "对编码代理会话监控有辅助价值，与核心兴趣相关度中等，先观察。",
+      "recommended_action": "watch",
+      "relevance_reason": "命中 productivity 与 Claude Code、Codex 关键词，但核心是硬件副屏而非代理本身。",
+      "relevance_score": 62,
+      "summary_zh": "把旧 Android 手机变成电脑桌面控制面板，展示系统状态与 AI 编码会话。",
+      "tech_stack": [
+        "JavaScript",
+        ".NET 10",
+        "Android",
+        "MQTT",
+        "Home Assistant"
+      ],
+      "use_cases": [
+        "监控 Claude Code、Codex 会话与配额",
+        "系统资源监控与触控快捷键",
+        "Home Assistant 与 Webhook 自动化"
+      ],
+      "why_hot": {
+        "confidence": "medium",
+        "evidence": [
+          "stars",
+          "delta_24h",
+          "delta_7d"
+        ],
+        "summary": "7 天新增约 4100 Star，24 小时新增 482，热度较高且持续更新；具体外部驱动事件无证据。"
+      }
+    },
+    "ink-q/agy-fast": {
+      "category": "LLM Infrastructure",
+      "from_cache": false,
+      "full_name": "INK-Q/agy-fast",
+      "maturity": "growing",
+      "problem": "解决 Antigravity 编码 Agent 轮次多、token 配额与上传流量高的问题，通过批量本地调用优化。",
+      "recommendation_reason": "MCP 上下文与 token 优化思路可直接借鉴，适合在 Antigravity 环境试用。",
+      "recommended_action": "try",
+      "relevance_reason": "命中 ai_agents 画像的 MCP、Coding Agent 及 productivity 的 developer tools。",
+      "relevance_score": 78,
+      "summary_zh": "面向 Google Antigravity 的本地 MCP 加速插件，减少轮次与 token 消耗。",
+      "tech_stack": [
+        "TypeScript",
+        "MCP",
+        "Node.js",
+        "ripgrep"
+      ],
+      "use_cases": [
+        "降低 Agent 延迟与 token 消耗",
+        "批量搜索与多文件编辑",
+        "CI 与构建检查批量化",
+        "接入标准 MCP 宿主"
+      ],
+      "why_hot": {
+        "confidence": "low",
+        "evidence": [
+          "stars",
+          "delta_24h",
+          "pushed_at"
+        ],
+        "summary": "24 小时 Star 增长明显且近期持续更新，README 给出量化收益，具体外部驱动无证据。"
+      }
+    },
+    "microsoft/freehand": {
+      "category": "Coding Agent",
+      "from_cache": false,
+      "full_name": "microsoft/FreeHand",
+      "maturity": "experimental",
+      "problem": "解决传统代理框架对模型决策干预过多的问题，把上下文与工具选择交给前沿模型，并计量上下文、成本与时间。",
+      "recommendation_reason": "极简代理框架设计有研究价值，但处于 Alpha 且无沙箱，宜先研读而非直接用于生产。",
+      "recommended_action": "study",
+      "relevance_reason": "命中 ai_agents 画像中的 Coding Agent、Claude Code、Codex、OpenCode、agent framework。",
+      "relevance_score": 90,
+      "summary_zh": "微软开源的极简代理框架：约 200 词提示、单一 bash 工具、模型自管上下文。",
+      "tech_stack": [
+        "Python",
+        "bash",
+        "CLI",
+        "PyPI",
+        "uv"
+      ],
+      "use_cases": [
+        "终端内编码代理",
+        "无头批量任务执行",
+        "代理框架基准对比研究"
+      ],
+      "why_hot": {
+        "confidence": "low",
+        "evidence": [
+          "stars",
+          "forks",
+          "pushed_at"
+        ],
+        "summary": "创建约三周获约 2700 Star，README 称在多项基准上优于 Codex、Claude Code 等；Star 增长的具体外部驱动无证据。"
+      }
+    },
+    "morluto/rea": {
+      "category": "Developer Tool",
+      "from_cache": false,
+      "full_name": "morluto/rea",
+      "maturity": "growing",
+      "problem": "解决代理无法理解闭源应用实现细节的问题，提供二进制、Electron、.NET 与网站分析工具并附证据。",
+      "recommendation_reason": "与代理工具链相关，但逆向用途与用户兴趣仅部分重合，且 Star 数据需谨慎看待。",
+      "recommended_action": "watch",
+      "relevance_reason": "命中 ai_agents 画像中的 MCP、Claude Code、Coding Agent，但主题偏逆向工程与安全。",
+      "relevance_score": 70,
+      "summary_zh": "让编码代理逆向分析应用、游戏与网站，从行为追到原生二进制。",
+      "tech_stack": [
+        "TypeScript",
+        "Node.js",
+        "MCP",
+        "Ghidra",
+        "Hopper",
+        "IDA"
+      ],
+      "use_cases": [
+        "代理辅助逆向分析闭源应用",
+        "复刻应用功能到自有项目",
+        "二进制与网站行为取证"
+      ],
+      "why_hot": {
+        "confidence": "low",
+        "evidence": [
+          "stars",
+          "delta_24h",
+          "delta_7d",
+          "forks"
+        ],
+        "summary": "约 49 万 Star，7 天新增约 8250，24 小时新增 918，热度极高且持续更新；Star 规模异常，具体驱动无证据。"
+      }
+    },
+    "nexu-io/opengame": {
+      "category": "Coding Agent",
+      "from_cache": false,
+      "full_name": "nexu-io/opengame",
+      "maturity": "growing",
+      "problem": "解决从创意到可发布 3D 或小游戏的全流程搭建问题，整合模板、Agent 调用与多平台发布。",
+      "recommendation_reason": "与 Agent 工具链相关但非核心兴趣，建议观察其 MCP 集成方式。",
+      "recommended_action": "watch",
+      "relevance_reason": "命中 ai_agents 画像的 MCP、Claude Code、Codex，但领域偏游戏开发。",
+      "relevance_score": 62,
+      "summary_zh": "面向本地编码 Agent 的开源游戏开发与发布流水线，含模板与 MCP 工具。",
+      "tech_stack": [
+        "TypeScript",
+        "MCP",
+        "Claude Code",
+        "Codex",
+        "Three.js",
+        "Unity",
+        "Unreal Engine",
+        "Node.js"
+      ],
+      "use_cases": [
+        "用编码 Agent 生成小游戏",
+        "基于模板改款与换皮",
+        "发布到小游戏与广告平台",
+        "本地运行游戏工作室"
+      ],
+      "why_hot": {
+        "confidence": "low",
+        "evidence": [
+          "stars",
+          "delta_7d",
+          "delta_24h",
+          "pushed_at"
+        ],
+        "summary": "一周内 Star 增长显著且近期持续更新，README 含较多营销表述，具体驱动事件无证据。"
+      }
+    },
+    "nousresearch/hermes-agent": {
+      "category": "Coding Agent",
+      "from_cache": false,
+      "full_name": "NousResearch/hermes-agent",
+      "maturity": "growing",
+      "problem": "解决 Agent 跨会话记忆、技能积累与多平台部署问题，提供自学习闭环与远程运行能力。",
+      "recommendation_reason": "Agent 架构与自学习机制值得研究，但 open_issues 数量极高需注意。",
+      "recommended_action": "study",
+      "relevance_reason": "直接命中 ai_agents 画像的 AI Agent、Claude Code、Codex 等关键词。",
+      "relevance_score": 90,
+      "summary_zh": "Nous Research 出品的自改进 AI Agent，支持多模型、多平台与技能自学习。",
+      "tech_stack": [
+        "Python",
+        "MCP",
+        "Claude Code",
+        "Codex",
+        "Docker",
+        "SSH"
+      ],
+      "use_cases": [
+        "长期运行的通用 AI 助手",
+        "跨 Telegram/Discord 等平台对话",
+        "定时自动化任务",
+        "批量生成 Agent 轨迹用于训练"
+      ],
+      "why_hot": {
+        "confidence": "low",
+        "evidence": [
+          "stars",
+          "delta_7d",
+          "delta_24h",
+          "pushed_at"
+        ],
+        "summary": "Star 规模极大且一周内仍在增长，近期持续更新，具体增长驱动无证据。"
+      }
+    },
+    "qianyiai/kurocat": {
+      "category": "Productivity",
+      "from_cache": false,
+      "full_name": "qianyiai/KuroCat",
+      "maturity": "growing",
+      "problem": "解决编码 Agent 运行时缺少桌面可视化进度与提醒的问题，并提供桌面宠物娱乐功能。",
+      "recommendation_reason": "MCP 集成方式可参考，但整体与核心兴趣关联有限。",
+      "recommended_action": "watch",
+      "relevance_reason": "命中 MCP、Claude Code、Codex 关键词，但主体是桌面宠物娱乐工具。",
+      "relevance_score": 55,
+      "summary_zh": "Rust+Tauri 的跨平台桌面打字猫与 AI 编程伴侣，内置 MCP 服务。",
+      "tech_stack": [
+        "Rust",
+        "Tauri",
+        "MCP",
+        "Claude Code",
+        "Codex"
+      ],
+      "use_cases": [
+        "桌面显示 Agent 任务进度",
+        "桌面宠物与打字可视化",
+        "OBS 直播叠加",
+        "照片定制宠物皮肤"
+      ],
+      "why_hot": {
+        "confidence": "low",
+        "evidence": [
+          "stars",
+          "delta_24h",
+          "pushed_at"
+        ],
+        "summary": "24 小时 Star 增长明显且近期持续更新，README 含 Trendshift 徽章，具体驱动无证据。"
+      }
+    },
+    "significant-gravitas/autogpt": {
+      "category": "Coding Agent",
+      "from_cache": false,
+      "full_name": "Significant-Gravitas/AutoGPT",
+      "maturity": "mature",
+      "problem": "解决个人或团队希望用自然语言委派重复性业务工作的问题，提供托管平台与自托管两种部署方式。",
+      "recommendation_reason": "生态成熟但重心转向商业平台，与编码代理兴趣相关度中等，观察即可。",
+      "recommended_action": "watch",
+      "relevance_reason": "命中 ai_agents 与 automation、workflow 关键词，但偏业务工作流而非编码代理。",
+      "relevance_score": 72,
+      "summary_zh": "AutoGPT 平台化：以多 AI 专家协作完成研究、内容、销售与运营任务。",
+      "tech_stack": [
+        "Python",
+        "Docker",
+        "MCP",
+        "LLM"
+      ],
+      "use_cases": [
+        "内容与 SEO 工作流",
+        "销售线索研究与外联草稿",
+        "自托管代理平台搭建"
+      ],
+      "why_hot": {
+        "confidence": "low",
+        "evidence": [
+          "stars",
+          "delta_7d",
+          "pushed_at"
+        ],
+        "summary": "老牌项目累计约 18.8 万 Star，7 天新增 88，仍在持续更新；近期热度属常态维护，无特定事件证据。"
+      }
+    }
+  },
+  "date": "2026-12-06",
+  "generated_at": "2026-12-06T15:25:20+08:00",
+  "model": "deepseek-v4-flash",
+  "schema_version": 1,
+  "synthesis": {
+    "headline": "编码 Agent 占据榜单主导，Rust 迁移与逆向分析成为热点方向",
+    "rising_categories": [
+      "Coding Agent",
+      "Developer Tool",
+      "Productivity",
+      "LLM Infrastructure"
+    ],
+    "signals": [
+      "今日 category_distribution 中 Coding Agent 占 8 个，是分布最集中的类别",
+      "hot_today 中多个 Coding Agent 项目 relevance 在 85 以上，包括 hermes-agent 90、rust-anything 88、fast-anything 86",
+      "rust-anything 与 fast-anything 均以编码 Agent 将代码迁移到 Rust 为主题，delta_24h 分别为 334 和 181",
+      "morluto/rea 以 delta_24h 918 进入 hot_today，summary_zh 描述为让编码代理逆向分析应用与二进制",
+      "new_and_rising 中 wrong-nebula/forma 的 delta_24h 为 2091，是汇总中单日增量最高的项目"
+    ],
+    "watch_tomorrow": [
+      "wrong-nebula/forma 的高增量能否延续",
+      "Coding Agent 类别是否继续占据榜单多数",
+      "Rust 迁移类项目 rust-anything 与 fast-anything 的后续走势",
+      "morluto/rea 的逆向分析方向是否出现同类项目聚集",
+      "ersinkoc/phonebox 这类 Productivity 项目能否维持热度"
+    ]
+  },
+  "usage": {
+    "cache_hits": 1,
+    "completion_tokens": 3444,
+    "failed_requests": 0,
+    "prompt_cache_hit_tokens": 2432,
+    "prompt_cache_miss_tokens": 28138,
+    "prompt_tokens": 30570,
+    "repositories_analyzed": 12,
+    "requests": 3,
+    "successful_requests": 3,
+    "total_tokens": 34014
+  }
+}

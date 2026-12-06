@@ -1,14 +1,14 @@
 {
-  "cached_at": "2026-12-05T15:38:31+08:00",
+  "cached_at": "2026-12-06T15:25:20+08:00",
   "full_name": "erkamyaman/rust-anything",
   "model": "deepseek-v4-flash",
-  "repo_pushed_at": "2026-12-05T06:25:02Z",
+  "repo_pushed_at": "2026-12-05T22:27:49Z",
   "schema_version": 1,
   "static": {
     "category": "Coding Agent",
     "maturity": "growing",
-    "problem": "解决用编码 Agent 重写代码后难以确认新实现与原实现行为是否一致的问题，通过录制并回放真实调用进行校验。",
-    "summary_zh": "借助编码 Agent 将应用逐步迁移到 Rust，并用录制用例验证行为一致。",
+    "problem": "解决用编码 Agent 重写代码后难以确认 Rust 版本行为是否与原实现一致的问题，通过录制并回放真实调用做门禁校验。",
+    "summary_zh": "借助编码 Agent 将应用逐函数迁移到 Rust，并用录制用例验证行为一致。",
     "tech_stack": [
       "Rust",
       "MCP",
@@ -20,8 +20,9 @@
     ],
     "use_cases": [
       "将 Python/JS 等应用逐步迁移到 Rust",
-      "用编码 Agent 做代码重写并验证行为等价",
-      "在 CI 中校验 Rust 移植结果"
+      "用录制用例验证迁移后行为一致",
+      "在 CI 中门禁校验 Rust 端口",
+      "为编码 Agent 提供迁移工作流"
     ]
   }
 }

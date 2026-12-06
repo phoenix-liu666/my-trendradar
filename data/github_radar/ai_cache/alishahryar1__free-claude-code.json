@@ -1,27 +1,25 @@
 {
-  "cached_at": "2026-11-13T14:37:38+08:00",
+  "cached_at": "2026-12-06T15:25:20+08:00",
   "full_name": "Alishahryar1/free-claude-code",
   "model": "deepseek-v4-flash",
-  "repo_pushed_at": "2026-11-12T19:36:16Z",
+  "repo_pushed_at": "2026-12-06T02:59:06Z",
   "schema_version": 1,
   "static": {
-    "category": "LLM Infrastructure",
+    "category": "Coding Agent",
     "maturity": "growing",
-    "problem": "解决编码 Agent 的模型与额度绑定问题，通过本地代理在多个 harness 与提供方之间路由，并提供重试、限流与回退。",
-    "summary_zh": "把 Claude Code、Codex 等 12 种编码 harness 路由到 61 家模型提供方的本地代理工具。",
+    "problem": "解决编码代理模型调用成本高、单一提供商额度受限的问题，通过统一路由与回退机制复用免费或低价模型。",
+    "summary_zh": "把 Claude Code、Codex 等 12 种编码代理路由到 61 家模型提供商的免费额度。",
     "tech_stack": [
       "Python",
-      "Whisper",
-      "Discord",
-      "Telegram",
-      "VS Code"
+      "Anthropic Messages API",
+      "OpenAI API",
+      "Gemini API",
+      "Whisper"
     ],
     "use_cases": [
-      "Claude Code 接入第三方模型",
-      "多 API Key 自动回退",
-      "手机端通过 Discord/Telegram 编码",
-      "浏览器内原生 Code 会话",
-      "降低 token 消耗"
+      "用免费额度运行 Claude Code",
+      "多代理多模型统一路由",
+      "终端、IDE、手机端接入编码代理"
     ]
   }
 }

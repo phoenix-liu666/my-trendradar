@@ -1,26 +1,27 @@
 {
-  "cached_at": "2026-12-05T15:38:31+08:00",
+  "cached_at": "2026-12-06T15:25:20+08:00",
   "full_name": "DIYgod/pinky",
   "model": "deepseek-v4-flash",
-  "repo_pushed_at": "2026-12-05T05:37:32Z",
+  "repo_pushed_at": "2026-12-06T05:30:24Z",
   "schema_version": 1,
   "static": {
     "category": "Coding Agent",
     "maturity": "growing",
-    "problem": "解决 AI Agent 操作手机时缺乏安全管控的问题，提供审批网关、敏感应用隔离与操作记录。",
-    "summary_zh": "让任意 MCP Agent 在人工审批下操作真实 iPhone 或 Android 手机。",
+    "problem": "解决 AI 代理无法安全操作真实手机的问题：通过 MCP 网关统一接入手机，并对支付、发送等高风险操作强制人工确认。",
+    "summary_zh": "让任意 MCP 代理远程操控真实 iPhone/Android 手机，关键步骤由用户审批。",
     "tech_stack": [
       "Go",
       "MCP",
-      "Claude Code",
-      "Codex",
       "iOS",
-      "Android"
+      "Android",
+      "macOS",
+      "Windows",
+      "Linux"
     ],
     "use_cases": [
-      "让编码 Agent 在手机上执行任务并人工审批",
-      "远程解锁并操作手机",
-      "录制并导出 Agent 操作报告"
+      "Claude Code 等代理自动操作手机应用",
+      "手机端自动化任务与定时任务",
+      "高风险操作人工审批与录屏审计"
     ]
   }
 }

@@ -1,26 +1,25 @@
 {
-  "cached_at": "2026-12-05T15:38:31+08:00",
+  "cached_at": "2026-12-06T15:25:20+08:00",
   "full_name": "ersinkoc/phonebox",
   "model": "deepseek-v4-flash",
-  "repo_pushed_at": "2026-12-05T02:05:19Z",
+  "repo_pushed_at": "2026-12-06T01:13:48Z",
   "schema_version": 1,
   "static": {
     "category": "Productivity",
     "maturity": "growing",
-    "problem": "让闲置安卓手机充当 PC 状态监控、AI 编码会话配额与权限审批、媒体和自动化的触控面板，无需云服务。",
-    "summary_zh": "把旧安卓手机变成电脑桌面控制面板与触控面板，支持 AI 编码会话监控。",
+    "problem": "解决闲置旧手机浪费、桌面缺少低成本触控副屏的问题，提供 USB 或 Wi-Fi 连接的可视化面板与触控操作。",
+    "summary_zh": "把旧 Android 手机变成电脑桌面控制面板，展示系统状态与 AI 编码会话。",
     "tech_stack": [
       "JavaScript",
-      ".NET",
+      ".NET 10",
       "Android",
       "MQTT",
-      "Webhook"
+      "Home Assistant"
     ],
     "use_cases": [
-      "PC 系统状态监控",
-      "Claude Code/Codex 会话与配额查看",
-      "手机端审批 AI 编码权限",
-      "Home Assistant 控制"
+      "监控 Claude Code、Codex 会话与配额",
+      "系统资源监控与触控快捷键",
+      "Home Assistant 与 Webhook 自动化"
     ]
   }
 }

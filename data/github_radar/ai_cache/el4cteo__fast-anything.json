@@ -1,13 +1,13 @@
 {
-  "cached_at": "2026-12-05T15:38:31+08:00",
+  "cached_at": "2026-12-06T15:25:20+08:00",
   "full_name": "EL4CTEO/fast-anything",
   "model": "deepseek-v4-flash",
-  "repo_pushed_at": "2026-12-04T13:18:47Z",
+  "repo_pushed_at": "2026-12-05T14:09:36Z",
   "schema_version": 1,
   "static": {
     "category": "Coding Agent",
     "maturity": "growing",
-    "problem": "解决整体重写成本高的问题，通过性能分析定位热点函数，仅移植慢的 5% 并用录制调用验证行为一致。",
+    "problem": "解决整体重写成本过高的问题，通过剖析定位慢函数、逐函数移植并验证行为与性能。",
     "summary_zh": "用编码 Agent 只把性能热点函数移植到 Rust，并回放真实调用验证一致。",
     "tech_stack": [
       "Rust",
@@ -19,9 +19,10 @@
       "FFI"
     ],
     "use_cases": [
-      "定位并优化应用性能热点",
-      "用编码 Agent 将热点函数移植到 Rust",
-      "在 CI 中校验移植正确性与性能"
+      "剖析应用性能热点",
+      "将热点函数移植为 Rust 扩展",
+      "在 CI 中校验端口正确性与性能",
+      "多语言应用性能优化"
     ]
   }
 }

@@ -1,14 +1,14 @@
 {
-  "cached_at": "2026-12-05T15:38:31+08:00",
+  "cached_at": "2026-12-06T15:25:20+08:00",
   "full_name": "qianyiai/KuroCat",
   "model": "deepseek-v4-flash",
-  "repo_pushed_at": "2026-12-04T14:44:00Z",
+  "repo_pushed_at": "2026-12-06T06:14:52Z",
   "schema_version": 1,
   "static": {
     "category": "Productivity",
     "maturity": "growing",
-    "problem": "解决编码 Agent 运行时缺乏桌面可视化反馈的问题，通过桌面宠物展示任务状态并支持 MCP 定制。",
-    "summary_zh": "开源 3D 桌面打字猫与 AI 编程伴侣，可实时显示 Agent 任务进度。",
+    "problem": "解决编码 Agent 运行时缺少桌面可视化进度与提醒的问题，并提供桌面宠物娱乐功能。",
+    "summary_zh": "Rust+Tauri 的跨平台桌面打字猫与 AI 编程伴侣，内置 MCP 服务。",
     "tech_stack": [
       "Rust",
       "Tauri",
@@ -17,9 +17,10 @@
       "Codex"
     ],
     "use_cases": [
-      "在桌面实时查看多个 Agent 任务进度",
-      "通过 MCP 定制桌面宠物形象",
-      "OBS 直播叠加桌面宠物"
+      "桌面显示 Agent 任务进度",
+      "桌面宠物与打字可视化",
+      "OBS 直播叠加",
+      "照片定制宠物皮肤"
     ]
   }
 }

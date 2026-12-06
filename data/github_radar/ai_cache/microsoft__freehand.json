@@ -1,0 +1,25 @@
+{
+  "cached_at": "2026-12-06T15:25:20+08:00",
+  "full_name": "microsoft/FreeHand",
+  "model": "deepseek-v4-flash",
+  "repo_pushed_at": "2026-12-06T07:15:03Z",
+  "schema_version": 1,
+  "static": {
+    "category": "Coding Agent",
+    "maturity": "experimental",
+    "problem": "解决传统代理框架对模型决策干预过多的问题，把上下文与工具选择交给前沿模型，并计量上下文、成本与时间。",
+    "summary_zh": "微软开源的极简代理框架：约 200 词提示、单一 bash 工具、模型自管上下文。",
+    "tech_stack": [
+      "Python",
+      "bash",
+      "CLI",
+      "PyPI",
+      "uv"
+    ],
+    "use_cases": [
+      "终端内编码代理",
+      "无头批量任务执行",
+      "代理框架基准对比研究"
+    ]
+  }
+}
