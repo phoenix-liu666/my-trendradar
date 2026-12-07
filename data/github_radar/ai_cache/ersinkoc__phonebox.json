@@ -1,25 +1,26 @@
 {
-  "cached_at": "2026-12-06T15:25:20+08:00",
+  "cached_at": "2026-12-07T15:59:30+08:00",
   "full_name": "ersinkoc/phonebox",
   "model": "deepseek-v4-flash",
-  "repo_pushed_at": "2026-12-06T01:13:48Z",
+  "repo_pushed_at": "2026-12-07T01:19:06Z",
   "schema_version": 1,
   "static": {
-    "category": "Productivity",
+    "category": "Developer Tool",
     "maturity": "growing",
-    "problem": "解决闲置旧手机浪费、桌面缺少低成本触控副屏的问题，提供 USB 或 Wi-Fi 连接的可视化面板与触控操作。",
-    "summary_zh": "把旧 Android 手机变成电脑桌面控制面板，展示系统状态与 AI 编码会话。",
+    "problem": "复用闲置安卓手机作为电脑副屏，显示系统状态、AI 编码会话与触控自动化。",
+    "summary_zh": "把旧 Android 手机变成桌面控制面板，监控系统与 AI 编程会话。",
     "tech_stack": [
       "JavaScript",
-      ".NET 10",
+      ".NET",
       "Android",
       "MQTT",
       "Home Assistant"
     ],
     "use_cases": [
-      "监控 Claude Code、Codex 会话与配额",
-      "系统资源监控与触控快捷键",
-      "Home Assistant 与 Webhook 自动化"
+      "PC 系统监控",
+      "AI 编码会话状态与授权",
+      "触控宏与媒体控制",
+      "Home Assistant 自动化"
     ]
   }
 }

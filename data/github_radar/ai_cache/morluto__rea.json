@@ -1,26 +1,26 @@
 {
-  "cached_at": "2026-12-06T15:25:20+08:00",
+  "cached_at": "2026-12-07T15:59:30+08:00",
   "full_name": "morluto/rea",
   "model": "deepseek-v4-flash",
-  "repo_pushed_at": "2026-12-06T07:21:25Z",
+  "repo_pushed_at": "2026-12-07T07:58:30Z",
   "schema_version": 1,
   "static": {
-    "category": "Developer Tool",
+    "category": "Coding Agent",
     "maturity": "growing",
-    "problem": "解决代理无法理解闭源应用实现细节的问题，提供二进制、Electron、.NET 与网站分析工具并附证据。",
-    "summary_zh": "让编码代理逆向分析应用、游戏与网站，从行为追到原生二进制。",
+    "problem": "帮助 Agent 在无源码情况下理解应用功能实现，并复现到用户项目中。",
+    "summary_zh": "让编码 Agent 逆向分析应用、二进制与网站并给出证据的工具。",
     "tech_stack": [
       "TypeScript",
       "Node.js",
       "MCP",
       "Ghidra",
-      "Hopper",
-      "IDA"
+      "Hopper"
     ],
     "use_cases": [
-      "代理辅助逆向分析闭源应用",
-      "复刻应用功能到自有项目",
-      "二进制与网站行为取证"
+      "二进制逆向分析",
+      "Electron 应用行为追踪",
+      "网站功能分析",
+      "Agent 辅助功能复现"
     ]
   }
 }

@@ -1,25 +1,25 @@
 {
-  "cached_at": "2026-12-06T15:25:20+08:00",
+  "cached_at": "2026-12-07T15:59:30+08:00",
   "full_name": "microsoft/FreeHand",
   "model": "deepseek-v4-flash",
-  "repo_pushed_at": "2026-12-06T07:15:03Z",
+  "repo_pushed_at": "2026-12-06T20:22:24Z",
   "schema_version": 1,
   "static": {
     "category": "Coding Agent",
     "maturity": "experimental",
-    "problem": "解决传统代理框架对模型决策干预过多的问题，把上下文与工具选择交给前沿模型，并计量上下文、成本与时间。",
-    "summary_zh": "微软开源的极简代理框架：约 200 词提示、单一 bash 工具、模型自管上下文。",
+    "problem": "传统编码 Agent harness 规则繁重、成本高；该项目把决策权交给前沿模型，以更低成本获得更高基准分数。",
+    "summary_zh": "微软开源的极简 Agent harness，仅约 200 词提示词和一个 bash 工具，由模型自行管理上下文。",
     "tech_stack": [
       "Python",
-      "bash",
       "CLI",
-      "PyPI",
-      "uv"
+      "bash tool",
+      "PyPI"
     ],
     "use_cases": [
-      "终端内编码代理",
-      "无头批量任务执行",
-      "代理框架基准对比研究"
+      "终端内编码 Agent 会话",
+      "无头模式批量执行任务",
+      "与 Codex/Claude Code 等 harness 对比评测",
+      "桌面端 Agent 工作流"
     ]
   }
 }

@@ -1,29 +1,28 @@
 {
-  "cached_at": "2026-12-06T15:25:20+08:00",
+  "cached_at": "2026-12-07T15:59:30+08:00",
   "full_name": "nexu-io/opengame",
   "model": "deepseek-v4-flash",
-  "repo_pushed_at": "2026-12-06T06:14:26Z",
+  "repo_pushed_at": "2026-12-07T07:58:50Z",
   "schema_version": 1,
   "static": {
     "category": "Coding Agent",
     "maturity": "growing",
-    "problem": "解决从创意到可发布 3D 或小游戏的全流程搭建问题，整合模板、Agent 调用与多平台发布。",
-    "summary_zh": "面向本地编码 Agent 的开源游戏开发与发布流水线，含模板与 MCP 工具。",
+    "problem": "独立开发者缺乏从创意到可发布小游戏/3D 游戏的端到端流水线，该项目用 Agent 串联生成、验证与发布。",
+    "summary_zh": "把本地编码 Agent 变成游戏工作室，从模板生成 3D 与小游戏并发布到多平台。",
     "tech_stack": [
       "TypeScript",
-      "MCP",
-      "Claude Code",
-      "Codex",
+      "Node.js",
       "Three.js",
+      "MCP",
       "Unity",
       "Unreal Engine",
-      "Node.js"
+      "npm"
     ],
     "use_cases": [
-      "用编码 Agent 生成小游戏",
-      "基于模板改款与换皮",
-      "发布到小游戏与广告平台",
-      "本地运行游戏工作室"
+      "用 Claude Code/Codex 生成小游戏",
+      "基于模板快速 remix 游戏",
+      "导出 9:16 可玩广告",
+      "发布到微信、抖音、Telegram 等平台"
     ]
   }
 }

@@ -1,28 +1,27 @@
 {
-  "cached_at": "2026-12-03T05:36:11+08:00",
+  "cached_at": "2026-12-07T15:59:30+08:00",
   "full_name": "affaan-m/ECC",
   "model": "deepseek-v4-flash",
-  "repo_pushed_at": "2026-12-01T22:33:12Z",
+  "repo_pushed_at": "2026-12-07T04:56:18Z",
   "schema_version": 1,
   "static": {
     "category": "Coding Agent",
     "maturity": "growing",
-    "problem": "解决编码 Agent 在技能复用、长期记忆、安全与研究流程上的能力不足，提供统一的 harness 层增强。",
-    "summary_zh": "面向 Claude Code、Codex 等编码 Agent 的 harness 性能优化系统，含技能、记忆与安全。",
+    "problem": "编码 Agent 缺少统一的技能、记忆、安全与研究优先工作流，该项目以插件形式补齐这些能力。",
+    "summary_zh": "面向 Claude Code、Codex 等 Agent harness 的性能优化系统，含技能、记忆、安全与研究流程。",
     "tech_stack": [
       "JavaScript",
       "TypeScript",
       "Python",
       "Go",
-      "Java",
-      "Shell",
-      "MCP"
+      "MCP",
+      "npm"
     ],
     "use_cases": [
-      "增强 Claude Code/Codex 的技能与记忆",
-      "为 Agent 增加安全与审计能力",
-      "构建研究优先的 Agent 开发流程",
-      "跨多个编码 Agent 统一配置"
+      "为 Claude Code 安装技能与记忆插件",
+      "Agent 安全防护",
+      "研究优先的 Agent 开发流程",
+      "多 Agent 工具统一配置"
     ]
   }
 }
