@@ -1,0 +1,26 @@
+{
+  "cached_at": "2026-12-08T18:53:17+08:00",
+  "full_name": "jackwener/OpenCLI",
+  "model": "deepseek-v4-flash",
+  "repo_pushed_at": "2026-12-08T06:47:40Z",
+  "schema_version": 1,
+  "static": {
+    "category": "Developer Tool",
+    "maturity": "growing",
+    "problem": "解决 AI Agent 访问需登录网站与浏览器自动化的问题，无需导出 Cookie 或额外 LLM token。",
+    "summary_zh": "把任意网站转为 CLI，并让 AI Agent 操作已登录 Chrome 的浏览器自动化工具。",
+    "tech_stack": [
+      "JavaScript",
+      "Node.js",
+      "Playwright",
+      "MCP",
+      "Chrome Extension"
+    ],
+    "use_cases": [
+      "Agent 浏览器自动化",
+      "网站转 CLI",
+      "表单填写与数据提取",
+      "登录态网页操作"
+    ]
+  }
+}

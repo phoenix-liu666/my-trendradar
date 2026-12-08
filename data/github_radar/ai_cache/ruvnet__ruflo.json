@@ -1,0 +1,27 @@
+{
+  "cached_at": "2026-12-08T18:53:17+08:00",
+  "full_name": "ruvnet/ruflo",
+  "model": "deepseek-v4-flash",
+  "repo_pushed_at": "2026-12-08T07:38:02Z",
+  "schema_version": 1,
+  "static": {
+    "category": "Coding Agent",
+    "maturity": "growing",
+    "problem": "解决单个编码智能体难以协调多任务、共享记忆与工具的问题，提供多智能体编排与向量检索记忆层。",
+    "summary_zh": "面向 Claude Code 与 Codex 的多智能体编排框架，提供群体协作、记忆与 MCP 服务。",
+    "tech_stack": [
+      "TypeScript",
+      "MCP",
+      "Claude Code",
+      "Codex",
+      "HNSW",
+      "vector search"
+    ],
+    "use_cases": [
+      "多智能体协作编码",
+      "Claude Code 插件扩展",
+      "MCP 服务接入",
+      "项目代码审查与测试生成"
+    ]
+  }
+}

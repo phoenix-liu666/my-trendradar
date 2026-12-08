@@ -1,29 +1,26 @@
 {
-  "cached_at": "2026-12-07T15:59:30+08:00",
+  "cached_at": "2026-12-08T18:53:17+08:00",
   "full_name": "erkamyaman/rust-anything",
   "model": "deepseek-v4-flash",
-  "repo_pushed_at": "2026-12-07T07:55:38Z",
+  "repo_pushed_at": "2026-12-08T10:48:56Z",
   "schema_version": 1,
   "static": {
     "category": "Developer Tool",
     "maturity": "growing",
-    "problem": "用 Agent 重写代码后难以证明新实现行为一致；该项目录制原实现行为并逐例回放校验。",
-    "summary_zh": "借助编码 Agent 将应用逐函数迁移到 Rust，并用录制回放验证行为一致。",
+    "problem": "用编码代理重写 Rust 后难以证明行为等价，缺少可验证的迁移与回放机制。",
+    "summary_zh": "借助编码代理把应用逐函数迁移到 Rust，并用录制用例验证行为一致。",
     "tech_stack": [
       "Rust",
-      "Node.js",
-      "npm",
-      "crates.io",
       "MCP",
-      "FFI",
-      "NAPI",
-      "PyO3"
+      "Claude Code",
+      "Codex",
+      "napi",
+      "pyo3"
     ],
     "use_cases": [
-      "Python/TypeScript 等应用逐步迁移到 Rust",
-      "性能热点函数替换",
-      "迁移结果行为回归验证",
-      "接入 Claude Code/Codex 等 Agent 工作流"
+      "将 Python/TS 应用逐步迁移到 Rust",
+      "用录制用例验证迁移正确性",
+      "在 CI 中校验迁移结果"
     ]
   }
 }

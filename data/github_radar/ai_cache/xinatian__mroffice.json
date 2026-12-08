@@ -1,14 +1,14 @@
 {
-  "cached_at": "2026-12-07T15:59:30+08:00",
+  "cached_at": "2026-12-08T18:53:17+08:00",
   "full_name": "XinaTian/MROffice",
   "model": "deepseek-v4-flash",
-  "repo_pushed_at": "2026-12-07T02:14:54Z",
+  "repo_pushed_at": "2026-12-07T23:04:21Z",
   "schema_version": 1,
   "static": {
     "category": "Productivity",
     "maturity": "growing",
-    "problem": "在浏览器中编辑真实 Word、Excel、PPT、PDF 文件，并让 AI 直接修改文件对象。",
-    "summary_zh": "接近 Microsoft Office 的开源 AI 办公套件编辑器，支持 MCP 与 Copilot。",
+    "problem": "解决浏览器内编辑真实 Word/Excel/PPT/PDF 文件并让 AI 直接修改文档对象的问题。",
+    "summary_zh": "接近 Microsoft Office 的开源 AI 办公套件编辑器，支持 MCP 与 Copilot 编辑真实文件。",
     "tech_stack": [
       "TypeScript",
       "MCP",
@@ -16,9 +16,9 @@
     ],
     "use_cases": [
       "在线文档编辑",
-      "AI 辅助表格与幻灯片",
-      "嵌入自有应用",
-      "MCP 接入 AI 应用"
+      "表格与演示文稿协作",
+      "AI 辅助文档修改",
+      "嵌入自有应用的编辑器"
     ]
   }
 }
