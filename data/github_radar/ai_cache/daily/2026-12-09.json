@@ -1,0 +1,463 @@
+{
+  "analyses": {
+    "anomalyco/opencode": {
+      "category": "Coding Agent",
+      "from_cache": false,
+      "full_name": "anomalyco/opencode",
+      "maturity": "mature",
+      "problem": "解决开发者需要开源、可配置的编码 Agent 来辅助开发与代码探索的问题。",
+      "recommendation_reason": "成熟的开源编码 Agent，值得深入研究其架构与 Agent 设计。",
+      "recommended_action": "study",
+      "relevance_reason": "直接命中 OpenCode、Coding Agent、workflow 关键词，是用户兴趣画像的核心项目。",
+      "relevance_score": 95,
+      "summary_zh": "开源 AI 编码 Agent，提供终端界面与桌面应用，内置 build 与 plan 两种 Agent。",
+      "tech_stack": [
+        "TypeScript",
+        "Node.js",
+        "Bun",
+        "Homebrew"
+      ],
+      "use_cases": [
+        "终端内 AI 编码",
+        "只读代码探索与规划",
+        "多步复杂任务处理",
+        "桌面端编码辅助"
+      ],
+      "why_hot": {
+        "confidence": "low",
+        "evidence": [
+          "stars",
+          "delta_24h",
+          "delta_7d",
+          "forks",
+          "heat_score"
+        ],
+        "summary": "Star 数量极高且持续增长，但无证据确定具体外部驱动事件。"
+      }
+    },
+    "deadinternetstudios/100x-engineer-skill": {
+      "category": "Coding Agent",
+      "from_cache": false,
+      "full_name": "DeadInternetStudios/100x-engineer-skill",
+      "maturity": "experimental",
+      "problem": "解决 Agent 编码「差不多能跑」但难以交付的问题，通过分块形式化验证补齐最后 10%。",
+      "recommendation_reason": "与编码 Agent 工作流直接相关，可实际试用其形式化验证流程。",
+      "recommended_action": "try",
+      "relevance_reason": "直接命中 agentic coding、Claude Code、Codex 等关键词，与 ai_agents 兴趣高度契合。",
+      "relevance_score": 85,
+      "summary_zh": "面向 Claude Code、Cursor、Codex 等编码 Agent 的技能，将任务分块并形式化验证以产出可交付代码。",
+      "tech_stack": [
+        "JavaScript",
+        "Node.js",
+        "Claude Code",
+        "Codex",
+        "Cursor"
+      ],
+      "use_cases": [
+        "为编码 Agent 增加形式化验证流程",
+        "分块规划与测试功能开发",
+        "生成带截图与测试结果的交付报告"
+      ],
+      "why_hot": {
+        "confidence": "low",
+        "evidence": [
+          "stars",
+          "delta_24h",
+          "delta_7d",
+          "heat_score"
+        ],
+        "summary": "近 7 天 Star 增长明显，README 自述获榜单奖项，但无独立证据确认外部驱动。"
+      }
+    },
+    "erkamyaman/rust-anything": {
+      "category": "Coding Agent",
+      "from_cache": false,
+      "full_name": "erkamyaman/rust-anything",
+      "maturity": "growing",
+      "problem": "把现有应用重写为 Rust 时难以证明新实现与原实现行为一致；该项目录制原代码行为并逐例回放校验，通过后才判定迁移完成。",
+      "recommendation_reason": "与 Agent 编码工作流高度相关，可实际用于 Rust 迁移场景验证其回放校验能力。",
+      "recommended_action": "try",
+      "relevance_reason": "直接命中 ai_agents 画像中的 Coding Agent、MCP、Claude Code、Codex 关键词，属于 agent 驱动的代码迁移工具。",
+      "relevance_score": 88,
+      "summary_zh": "借助编码 Agent 将应用逐函数迁移到 Rust，并用录制回放校验行为一致。",
+      "tech_stack": [
+        "Rust",
+        "TypeScript",
+        "JavaScript",
+        "Python",
+        "Go",
+        "Ruby",
+        "Java",
+        "MCP"
+      ],
+      "use_cases": [
+        "将 TypeScript/Python 等应用逐步迁移到 Rust",
+        "用编码 Agent 完成迁移并自动校验行为",
+        "对 CLI 或服务做渐进式 Rust 替换",
+        "为性能热点函数做 FFI 桥接"
+      ],
+      "why_hot": {
+        "confidence": "medium",
+        "evidence": [
+          "stars",
+          "delta_7d",
+          "delta_24h",
+          "forks"
+        ],
+        "summary": "Star 与 7 日增量很高，且 README 自称登上 Trendshift 日榜与周榜第一；但输入 metrics 中没有 trending_rank 字段，无法独立验证榜单说法。"
+      }
+    },
+    "ethanplusai/sellbird": {
+      "category": "Coding Agent",
+      "from_cache": false,
+      "full_name": "ethanplusai/sellbird",
+      "maturity": "growing",
+      "problem": "解决销售外呼中线索发现、邮箱验证、个性化撰写与回复处理的全流程自动化问题。",
+      "recommendation_reason": "agent 化销售流程有参考价值，但领域偏销售，非核心兴趣，先观察。",
+      "recommended_action": "watch",
+      "relevance_reason": "命中 AI Agent、autonomous agent、Claude Code、Codex 等关键词，属于 agent 应用层，与 ai_agents 兴趣相关但偏销售场景。",
+      "relevance_score": 60,
+      "summary_zh": "运行在 Claude/ChatGPT 计划上的开源外呼销售平台，自动找客户、验证邮箱、写并发送冷邮件。",
+      "tech_stack": [
+        "Python",
+        "Claude Code",
+        "Codex",
+        "AGPL-3.0"
+      ],
+      "use_cases": [
+        "自动寻找目标公司与决策人",
+        "批量验证邮箱",
+        "生成个性化冷邮件",
+        "在 Claude/Codex 中查询外呼进展"
+      ],
+      "why_hot": {
+        "confidence": "low",
+        "evidence": [
+          "trending_rank",
+          "stars",
+          "forks"
+        ],
+        "summary": "进入 Trending 榜单且 Star 较高，但无证据表明具体外部事件驱动。"
+      }
+    },
+    "mksglu/context-mode": {
+      "category": "LLM Infrastructure",
+      "from_cache": false,
+      "full_name": "mksglu/context-mode",
+      "maturity": "growing",
+      "problem": "编码 Agent 读取文件与命令输出会迅速占满上下文窗口；该项目在本地沙箱执行并把完整输出存入 SQLite 索引，只回传所需片段。",
+      "recommendation_reason": "解决编码 Agent 上下文膨胀的实际痛点，接入成本低，值得在现有工作流中试用。",
+      "recommended_action": "try",
+      "relevance_reason": "命中 ai_agents 画像中的 Coding Agent、MCP、Claude Code、Codex、OpenCode，属于 Agent 上下文基础设施。",
+      "relevance_score": 85,
+      "summary_zh": "本地插件，把工具输出移出编码 Agent 上下文窗口，用 SQLite FTS5 检索。",
+      "tech_stack": [
+        "JavaScript",
+        "SQLite FTS5",
+        "MCP",
+        "Claude Code Hooks"
+      ],
+      "use_cases": [
+        "降低 Claude Code 等 Agent 的上下文占用",
+        "长会话压缩后恢复上下文",
+        "本地检索历史工具输出",
+        "多 Agent 客户端统一接入"
+      ],
+      "why_hot": {
+        "confidence": "medium",
+        "evidence": [
+          "stars",
+          "trending_rank",
+          "forks",
+          "pushed_at"
+        ],
+        "summary": "Star 总量高且 metrics 显示 trending_rank 为 7；README 提到 Hacker News 与 GitHub Trending 曝光，但输入 metrics 未提供对应字段，无法独立验证。"
+      }
+    },
+    "morluto/rea": {
+      "category": "Coding Agent",
+      "from_cache": false,
+      "full_name": "morluto/rea",
+      "maturity": "growing",
+      "problem": "解决在无源码情况下理解他人应用功能实现、并据此重建的需求，为 Agent 提供逆向工程工具链。",
+      "recommendation_reason": "展示了 Agent 与逆向工具集成的模式，对构建 agent 工具生态有借鉴价值。",
+      "recommended_action": "study",
+      "relevance_reason": "命中 Coding Agent、MCP、Claude Code，属于 agent 工具链扩展，与 ai_agents 兴趣高度相关。",
+      "relevance_score": 80,
+      "summary_zh": "让编码 Agent 逆向分析应用、游戏与网站，从二进制到前端解释功能实现。",
+      "tech_stack": [
+        "TypeScript",
+        "MCP",
+        "Node.js",
+        "Hopper",
+        "Ghidra",
+        "IDA"
+      ],
+      "use_cases": [
+        "Agent 逆向分析原生二进制",
+        "分析 Electron/JS 应用",
+        "分析 .NET 程序集",
+        "从功能反推并重建实现"
+      ],
+      "why_hot": {
+        "confidence": "low",
+        "evidence": [
+          "stars",
+          "delta_24h",
+          "delta_7d",
+          "forks",
+          "heat_score"
+        ],
+        "summary": "Star 与 fork 数量极高、24 小时与 7 天增量显著，但无证据确定具体外部驱动事件。"
+      }
+    },
+    "nexu-io/opengame": {
+      "category": "Coding Agent",
+      "from_cache": false,
+      "full_name": "nexu-io/opengame",
+      "maturity": "growing",
+      "problem": "用 AI 做游戏缺少从生成、校验到发布变现的完整链路；该项目把本地编码 Agent 接入游戏工作室流程，提供模板、MCP 工具与多平台发布。",
+      "recommendation_reason": "Agent 接入方式有参考价值，但游戏领域与用户画像匹配度一般，建议先观察。",
+      "recommended_action": "watch",
+      "relevance_reason": "命中 ai_agents 中的 MCP、Claude Code、Codex 关键词，但应用方向是游戏开发，与用户核心兴趣部分重合。",
+      "relevance_score": 72,
+      "summary_zh": "面向编码 Agent 的游戏开发套件，可从模板生成 3D 与小游戏并发布到多平台。",
+      "tech_stack": [
+        "TypeScript",
+        "Node.js",
+        "MCP",
+        "Three.js",
+        "Unity",
+        "Unreal Engine"
+      ],
+      "use_cases": [
+        "用 Claude Code/Codex 生成并改造小游戏",
+        "基于内置模板快速 remix 游戏",
+        "导出 9:16 可玩广告素材",
+        "发布到微信、抖音、Telegram、itch.io 等平台"
+      ],
+      "why_hot": {
+        "confidence": "low",
+        "evidence": [
+          "stars",
+          "delta_7d",
+          "delta_24h",
+          "pushed_at"
+        ],
+        "summary": "7 日 Star 增量明显、近期持续更新；输入数据中没有可确认的外部驱动事件证据。"
+      }
+    },
+    "nousresearch/hermes-agent": {
+      "category": "Coding Agent",
+      "from_cache": false,
+      "full_name": "NousResearch/hermes-agent",
+      "maturity": "growing",
+      "problem": "通用 Agent 缺少跨会话记忆与技能积累，且被绑定在单一模型或本机环境；该项目提供可自托管、可换模型、带学习闭环的 Agent 运行时。",
+      "recommendation_reason": "体量大、功能面广，适合研究其记忆与技能自学习设计；但 open_issues 数量极高，需评估维护状况。",
+      "recommended_action": "study",
+      "relevance_reason": "命中 ai_agents 画像核心（AI Agent、Claude Code、Codex），且具备 Agent 框架与工具调用能力。",
+      "relevance_score": 92,
+      "summary_zh": "Nous Research 出品的自改进 AI Agent，支持多模型、多平台接入与技能自学习。",
+      "tech_stack": [
+        "Python",
+        "MCP",
+        "SQLite FTS5",
+        "Docker",
+        "SSH",
+        "Modal",
+        "Daytona"
+      ],
+      "use_cases": [
+        "在 VPS 或云沙箱上长期运行个人 Agent",
+        "通过 Telegram/Discord/Slack 远程指挥 Agent",
+        "定时自动化任务与报告",
+        "批量生成 Agent 轨迹用于训练"
+      ],
+      "why_hot": {
+        "confidence": "low",
+        "evidence": [
+          "stars",
+          "delta_7d",
+          "delta_24h",
+          "forks",
+          "pushed_at"
+        ],
+        "summary": "Star 总量与 7 日增量都很高，近期仍在更新；但输入数据中没有可确认的外部驱动事件证据。"
+      }
+    },
+    "qianyiai/kurocat": {
+      "category": "Productivity",
+      "from_cache": false,
+      "full_name": "qianyiai/KuroCat",
+      "maturity": "growing",
+      "problem": "桌面宠物类工具功能单一，且与 AI 编码工作流脱节；该项目把打字可视化、桌面宠物与 Agent 任务进度展示结合。",
+      "recommendation_reason": "与用户核心兴趣（Agent、科研 AI、计算光学）关联较弱，优先级低。",
+      "recommended_action": "skip",
+      "relevance_reason": "仅通过 MCP、Claude Code、Codex 等关键词与 ai_agents 弱相关，主体是桌面宠物与生产力工具。",
+      "relevance_score": 45,
+      "summary_zh": "开源 3D/2D 桌面打字猫与 AI 编程伴侣，支持多平台与 MCP。",
+      "tech_stack": [
+        "Rust",
+        "Tauri",
+        "TypeScript",
+        "MCP"
+      ],
+      "use_cases": [
+        "桌面打字可视化与直播叠加",
+        "展示 AI Agent 任务进度",
+        "作为桌面 AI 伴侣与提醒",
+        "跨 Windows/macOS/Linux/Android 使用"
+      ],
+      "why_hot": {
+        "confidence": "low",
+        "evidence": [
+          "stars",
+          "delta_24h",
+          "pushed_at"
+        ],
+        "summary": "24 小时 Star 有增长、近期仍在更新；输入数据中没有可确认的外部驱动事件证据。"
+      }
+    },
+    "ruvnet/ruflo": {
+      "category": "Coding Agent",
+      "from_cache": false,
+      "full_name": "ruvnet/ruflo",
+      "maturity": "growing",
+      "problem": "单一编码 Agent 难以协调多任务与多智能体协作，也缺少持久记忆与工作流编排；该项目提供 swarm 编排、记忆、向量检索与 MCP 服务。",
+      "recommendation_reason": "多智能体编排与记忆设计值得研究，但 open_issues 较多，采用前需评估稳定性。",
+      "recommended_action": "study",
+      "relevance_reason": "命中 ai_agents 画像中的 MCP、Claude Code、Codex、workflow 与多智能体编排。",
+      "relevance_score": 90,
+      "summary_zh": "面向 Claude Code 与 Codex 的 Agent 元框架，支持多智能体编排、记忆与 MCP。",
+      "tech_stack": [
+        "TypeScript",
+        "MCP",
+        "HNSW",
+        "向量检索",
+        "npm"
+      ],
+      "use_cases": [
+        "在 Claude Code 中编排多 Agent 协作任务",
+        "为项目加入 Agent 记忆与检索",
+        "通过 MCP 接入 Codex 等客户端",
+        "自动化代码审查与测试生成流程"
+      ],
+      "why_hot": {
+        "confidence": "medium",
+        "evidence": [
+          "stars",
+          "delta_24h",
+          "trending_rank",
+          "forks"
+        ],
+        "summary": "Star 总量高、24 小时增量明显，且 metrics 显示 trending_rank 为 6；具体外部驱动事件无证据。"
+      }
+    },
+    "simplexai-labs/linger": {
+      "category": "Coding Agent",
+      "from_cache": false,
+      "full_name": "simplexai-labs/linger",
+      "maturity": "growing",
+      "problem": "解决个人 AI 助手依赖云端、产生 token 费用与数据外泄的问题，让本地模型在消费级 GPU 上运行。",
+      "recommendation_reason": "本地 agent 方向有价值，但项目较新、issue 较多，先观察稳定性。",
+      "recommended_action": "watch",
+      "relevance_reason": "命中 AI Agent、MCP、local-ai 等关键词，属于 agent 应用，与 ai_agents 兴趣相关。",
+      "relevance_score": 70,
+      "summary_zh": "完全运行在个人电脑上的开源个人 Agent，通过模型与框架协同设计在消费级硬件上跑本地大模型。",
+      "tech_stack": [
+        "TypeScript",
+        "MCP",
+        "PolyStrata",
+        "CUDA",
+        "Metal"
+      ],
+      "use_cases": [
+        "本地个人助理与记忆",
+        "本地语音助手",
+        "Agent 团队协作任务",
+        "离线邮件与日程处理"
+      ],
+      "why_hot": {
+        "confidence": "low",
+        "evidence": [
+          "stars",
+          "delta_7d",
+          "delta_24h",
+          "forks"
+        ],
+        "summary": "近 7 天 Star 有增长且 fork 较多，但无证据确定具体外部驱动事件。"
+      }
+    },
+    "xinatian/mroffice": {
+      "category": "Productivity",
+      "from_cache": false,
+      "full_name": "XinaTian/MROffice",
+      "maturity": "growing",
+      "problem": "解决在浏览器中编辑真实 Word/Excel/PPT/PDF 文件并让 AI 直接改动文件对象的需求，替代昂贵的商业 Office 套件。",
+      "recommendation_reason": "项目已迁移到新仓库，当前仓库价值有限，可关注 MRNote 后续进展。",
+      "recommended_action": "watch",
+      "relevance_reason": "命中 MCP、Claude Code、Codex 等 agent 关键词，但核心是 Office 编辑器而非 agent 框架，与 ai_agents 兴趣部分相关。",
+      "relevance_score": 55,
+      "summary_zh": "接近微软 Office 的开源在线编辑器套件，含文档、表格、演示、PDF 与代码，并带 AI 协同编辑。",
+      "tech_stack": [
+        "TypeScript",
+        "MCP",
+        "AGPL-3.0"
+      ],
+      "use_cases": [
+        "在线编辑 Office 文档",
+        "嵌入自有应用的编辑器 SDK",
+        "AI 辅助修改表格与幻灯片",
+        "通过 MCP 让 Claude/Codex 操作文档"
+      ],
+      "why_hot": {
+        "confidence": "low",
+        "evidence": [
+          "stars",
+          "delta_7d",
+          "delta_24h",
+          "forks"
+        ],
+        "summary": "Star 基数较大且近 7 天有增长，但仓库已宣布迁移至 MRNote，热度可能受迁移公告影响，具体外部驱动无证据。"
+      }
+    }
+  },
+  "date": "2026-12-09",
+  "generated_at": "2026-12-09T19:12:40+08:00",
+  "model": "deepseek-v4-flash",
+  "schema_version": 1,
+  "synthesis": {
+    "headline": "Coding Agent 类项目在今日榜单中占据主导，Rust 相关新项目增长明显",
+    "rising_categories": [
+      "Coding Agent",
+      "LLM Infrastructure",
+      "Productivity"
+    ],
+    "signals": [
+      "category_distribution 中 Coding Agent 有 9 个，远多于 LLM Infrastructure 的 1 个和 Productivity 的 2 个",
+      "for_you 前 6 名中有 5 个属于 Coding Agent，relevance 在 80 到 95 之间",
+      "hot_today 中 morluto/rea 的 delta_24h 为 1139，是榜单内 Coding Agent 类中增长最高的",
+      "new_and_rising 中 Rust 语言项目有 4 个（sculta、rust-anything、mcpfs、WinRust），形成小范围聚集",
+      "larpcity/larp 的 delta_24h 为 2649，heat_score 为 88.83，是今日新增增长最高的项目，但未标注 category"
+    ],
+    "watch_tomorrow": [
+      "Coding Agent 类别能否继续在 for_you 和 hot_today 中保持数量优势",
+      "Rust 新项目（sculta、rust-anything、mcpfs、WinRust）的 delta_24h 是否持续",
+      "larpcity/larp 的高增长能否延续，以及其类别归属是否会明确",
+      "microsoft/FreeHand 与 HKUDS/Game-Anything 等非 Coding Agent 项目…",
+      "Coding Agent 技能类项目（100x-engineer-skill、superpowers、skills）的…"
+    ]
+  },
+  "usage": {
+    "cache_hits": 3,
+    "completion_tokens": 3744,
+    "failed_requests": 0,
+    "prompt_cache_hit_tokens": 2432,
+    "prompt_cache_miss_tokens": 28086,
+    "prompt_tokens": 30518,
+    "repositories_analyzed": 12,
+    "requests": 3,
+    "successful_requests": 3,
+    "total_tokens": 34262
+  }
+}

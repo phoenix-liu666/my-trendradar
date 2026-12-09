@@ -1,14 +1,14 @@
 {
-  "cached_at": "2026-12-08T18:53:17+08:00",
+  "cached_at": "2026-12-09T19:12:40+08:00",
   "full_name": "qianyiai/KuroCat",
   "model": "deepseek-v4-flash",
-  "repo_pushed_at": "2026-12-08T02:56:09Z",
+  "repo_pushed_at": "2026-12-09T09:55:00Z",
   "schema_version": 1,
   "static": {
     "category": "Productivity",
     "maturity": "growing",
-    "problem": "为开发者提供桌面宠物式陪伴与 AI Agent 任务进度可视化，兼具打字可视化与娱乐功能。",
-    "summary_zh": "开源 3D/2D 桌面打字猫与 AI 编程伴侣，支持 MCP 显示 Agent 任务进度。",
+    "problem": "桌面宠物类工具功能单一，且与 AI 编码工作流脱节；该项目把打字可视化、桌面宠物与 Agent 任务进度展示结合。",
+    "summary_zh": "开源 3D/2D 桌面打字猫与 AI 编程伴侣，支持多平台与 MCP。",
     "tech_stack": [
       "Rust",
       "Tauri",
@@ -16,10 +16,10 @@
       "MCP"
     ],
     "use_cases": [
-      "桌面打字可视化",
-      "AI Agent 任务进度展示",
-      "OBS 直播素材",
-      "桌面娱乐互动"
+      "桌面打字可视化与直播叠加",
+      "展示 AI Agent 任务进度",
+      "作为桌面 AI 伴侣与提醒",
+      "跨 Windows/macOS/Linux/Android 使用"
     ]
   }
 }

@@ -1,25 +1,26 @@
 {
-  "cached_at": "2026-12-05T15:38:31+08:00",
+  "cached_at": "2026-12-09T19:12:40+08:00",
   "full_name": "simplexai-labs/linger",
   "model": "deepseek-v4-flash",
-  "repo_pushed_at": "2026-12-05T07:20:40Z",
+  "repo_pushed_at": "2026-12-09T10:41:17Z",
   "schema_version": 1,
   "static": {
     "category": "Coding Agent",
     "maturity": "growing",
-    "problem": "让普通电脑本地运行大模型驱动的个人智能体，避免云端费用并保持数据留在本地。",
-    "summary_zh": "完全运行在个人电脑上的开源本地个人智能体，支持本地大模型。",
+    "problem": "解决个人 AI 助手依赖云端、产生 token 费用与数据外泄的问题，让本地模型在消费级 GPU 上运行。",
+    "summary_zh": "完全运行在个人电脑上的开源个人 Agent，通过模型与框架协同设计在消费级硬件上跑本地大模型。",
     "tech_stack": [
       "TypeScript",
       "MCP",
-      "本地 LLM 推理",
-      "MoE"
+      "PolyStrata",
+      "CUDA",
+      "Metal"
     ],
     "use_cases": [
-      "本地个人助理",
-      "邮件与日程自动化",
-      "本地模型推理",
-      "语音交互"
+      "本地个人助理与记忆",
+      "本地语音助手",
+      "Agent 团队协作任务",
+      "离线邮件与日程处理"
     ]
   }
 }

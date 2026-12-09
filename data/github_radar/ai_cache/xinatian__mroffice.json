@@ -1,24 +1,24 @@
 {
-  "cached_at": "2026-12-08T18:53:17+08:00",
+  "cached_at": "2026-12-09T19:12:40+08:00",
   "full_name": "XinaTian/MROffice",
   "model": "deepseek-v4-flash",
-  "repo_pushed_at": "2026-12-07T23:04:21Z",
+  "repo_pushed_at": "2026-12-08T20:46:07Z",
   "schema_version": 1,
   "static": {
     "category": "Productivity",
     "maturity": "growing",
-    "problem": "解决浏览器内编辑真实 Word/Excel/PPT/PDF 文件并让 AI 直接修改文档对象的问题。",
-    "summary_zh": "接近 Microsoft Office 的开源 AI 办公套件编辑器，支持 MCP 与 Copilot 编辑真实文件。",
+    "problem": "解决在浏览器中编辑真实 Word/Excel/PPT/PDF 文件并让 AI 直接改动文件对象的需求，替代昂贵的商业 Office 套件。",
+    "summary_zh": "接近微软 Office 的开源在线编辑器套件，含文档、表格、演示、PDF 与代码，并带 AI 协同编辑。",
     "tech_stack": [
       "TypeScript",
       "MCP",
       "AGPL-3.0"
     ],
     "use_cases": [
-      "在线文档编辑",
-      "表格与演示文稿协作",
-      "AI 辅助文档修改",
-      "嵌入自有应用的编辑器"
+      "在线编辑 Office 文档",
+      "嵌入自有应用的编辑器 SDK",
+      "AI 辅助修改表格与幻灯片",
+      "通过 MCP 让 Claude/Codex 操作文档"
     ]
   }
 }

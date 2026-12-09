@@ -1,0 +1,25 @@
+{
+  "cached_at": "2026-12-09T19:12:40+08:00",
+  "full_name": "ethanplusai/sellbird",
+  "model": "deepseek-v4-flash",
+  "repo_pushed_at": "2026-12-09T11:09:25Z",
+  "schema_version": 1,
+  "static": {
+    "category": "Coding Agent",
+    "maturity": "growing",
+    "problem": "解决销售外呼中线索发现、邮箱验证、个性化撰写与回复处理的全流程自动化问题。",
+    "summary_zh": "运行在 Claude/ChatGPT 计划上的开源外呼销售平台，自动找客户、验证邮箱、写并发送冷邮件。",
+    "tech_stack": [
+      "Python",
+      "Claude Code",
+      "Codex",
+      "AGPL-3.0"
+    ],
+    "use_cases": [
+      "自动寻找目标公司与决策人",
+      "批量验证邮箱",
+      "生成个性化冷邮件",
+      "在 Claude/Codex 中查询外呼进展"
+    ]
+  }
+}

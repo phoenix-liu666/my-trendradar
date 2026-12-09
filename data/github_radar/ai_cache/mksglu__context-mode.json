@@ -1,0 +1,25 @@
+{
+  "cached_at": "2026-12-09T19:12:40+08:00",
+  "full_name": "mksglu/context-mode",
+  "model": "deepseek-v4-flash",
+  "repo_pushed_at": "2026-12-09T03:32:46Z",
+  "schema_version": 1,
+  "static": {
+    "category": "LLM Infrastructure",
+    "maturity": "growing",
+    "problem": "编码 Agent 读取文件与命令输出会迅速占满上下文窗口；该项目在本地沙箱执行并把完整输出存入 SQLite 索引，只回传所需片段。",
+    "summary_zh": "本地插件，把工具输出移出编码 Agent 上下文窗口，用 SQLite FTS5 检索。",
+    "tech_stack": [
+      "JavaScript",
+      "SQLite FTS5",
+      "MCP",
+      "Claude Code Hooks"
+    ],
+    "use_cases": [
+      "降低 Claude Code 等 Agent 的上下文占用",
+      "长会话压缩后恢复上下文",
+      "本地检索历史工具输出",
+      "多 Agent 客户端统一接入"
+    ]
+  }
+}

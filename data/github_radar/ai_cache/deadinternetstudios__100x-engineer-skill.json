@@ -1,14 +1,14 @@
 {
-  "cached_at": "2026-12-07T15:59:30+08:00",
+  "cached_at": "2026-12-09T19:12:40+08:00",
   "full_name": "DeadInternetStudios/100x-engineer-skill",
   "model": "deepseek-v4-flash",
-  "repo_pushed_at": "2026-12-06T18:49:31Z",
+  "repo_pushed_at": "2026-12-09T11:09:29Z",
   "schema_version": 1,
   "static": {
     "category": "Coding Agent",
     "maturity": "experimental",
-    "problem": "解决 Agent 编码「差不多能用」但难以交付的问题，通过分块形式化验证补齐最后 10%。",
-    "summary_zh": "面向编码 Agent 的技能，将任务分块并形式化验证以提升交付质量。",
+    "problem": "解决 Agent 编码「差不多能跑」但难以交付的问题，通过分块形式化验证补齐最后 10%。",
+    "summary_zh": "面向 Claude Code、Cursor、Codex 等编码 Agent 的技能，将任务分块并形式化验证以产出可交付代码。",
     "tech_stack": [
       "JavaScript",
       "Node.js",
@@ -17,10 +17,9 @@
       "Cursor"
     ],
     "use_cases": [
-      "Agent 编码质量提升",
-      "形式化验证小模块",
-      "功能开发与测试报告",
-      "多模型交叉审查"
+      "为编码 Agent 增加形式化验证流程",
+      "分块规划与测试功能开发",
+      "生成带截图与测试结果的交付报告"
     ]
   }
 }

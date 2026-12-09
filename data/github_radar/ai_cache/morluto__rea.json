@@ -1,26 +1,27 @@
 {
-  "cached_at": "2026-12-08T18:53:17+08:00",
+  "cached_at": "2026-12-09T19:12:40+08:00",
   "full_name": "morluto/rea",
   "model": "deepseek-v4-flash",
-  "repo_pushed_at": "2026-12-08T10:52:15Z",
+  "repo_pushed_at": "2026-12-09T11:08:45Z",
   "schema_version": 1,
   "static": {
     "category": "Coding Agent",
     "maturity": "growing",
-    "problem": "解决 Agent 无法理解闭源应用实现细节的问题，提供二进制、JS、.NET 与网站逆向分析能力。",
-    "summary_zh": "让编码 Agent 逆向分析应用、游戏与网站，直至二进制层面的工具集。",
+    "problem": "解决在无源码情况下理解他人应用功能实现、并据此重建的需求，为 Agent 提供逆向工程工具链。",
+    "summary_zh": "让编码 Agent 逆向分析应用、游戏与网站，从二进制到前端解释功能实现。",
     "tech_stack": [
       "TypeScript",
       "MCP",
       "Node.js",
+      "Hopper",
       "Ghidra",
-      "Hopper"
+      "IDA"
     ],
     "use_cases": [
-      "闭源应用行为分析",
-      "二进制逆向",
-      "Electron 应用分析",
-      "功能复刻参考"
+      "Agent 逆向分析原生二进制",
+      "分析 Electron/JS 应用",
+      "分析 .NET 程序集",
+      "从功能反推并重建实现"
     ]
   }
 }
