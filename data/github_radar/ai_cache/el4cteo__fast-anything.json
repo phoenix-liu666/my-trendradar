@@ -1,26 +1,30 @@
 {
-  "cached_at": "2026-12-08T18:53:17+08:00",
+  "cached_at": "2026-12-10T22:24:18+08:00",
   "full_name": "EL4CTEO/fast-anything",
   "model": "deepseek-v4-flash",
-  "repo_pushed_at": "2026-12-07T15:30:09Z",
+  "repo_pushed_at": "2026-12-09T23:38:27Z",
   "schema_version": 1,
   "static": {
     "category": "Developer Tool",
     "maturity": "growing",
-    "problem": "整体重写 Rust 成本高，缺少只优化热点函数并验证行为一致的可逆方案。",
-    "summary_zh": "用编码代理只把性能热点函数移植到 Rust，并通过录制调用回放验证等价性。",
+    "problem": "解决全量重写为 Rust 成本过高的问题：先剖析找出耗时函数，只移植这部分，并验证移植前后结果一致、可回滚。",
+    "summary_zh": "用编码 Agent 只把性能热点函数移植到 Rust，并用真实调用回放验证行为一致。",
     "tech_stack": [
       "Rust",
+      "Node.js",
+      "TypeScript",
+      "Python",
+      "Ruby",
       "MCP",
-      "Claude Code",
-      "Codex",
       "napi-rs",
       "pyo3"
     ],
     "use_cases": [
-      "定位并移植性能热点函数",
-      "在 CI 中校验移植正确性",
-      "对比优化前后性能"
+      "性能剖析与热点定位",
+      "用 Claude Code/Codex 生成 Rust 移植",
+      "移植结果回放验证",
+      "CI 中检查移植正确性与性能",
+      "生成 PR 性能报告"
     ]
   }
 }

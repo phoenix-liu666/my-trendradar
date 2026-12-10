@@ -1,29 +1,25 @@
 {
-  "cached_at": "2026-12-09T19:12:40+08:00",
+  "cached_at": "2026-12-10T22:24:18+08:00",
   "full_name": "erkamyaman/rust-anything",
   "model": "deepseek-v4-flash",
-  "repo_pushed_at": "2026-12-09T10:46:40Z",
+  "repo_pushed_at": "2026-12-10T08:33:37Z",
   "schema_version": 1,
   "static": {
-    "category": "Coding Agent",
+    "category": "Developer Tool",
     "maturity": "growing",
-    "problem": "把现有应用重写为 Rust 时难以证明新实现与原实现行为一致；该项目录制原代码行为并逐例回放校验，通过后才判定迁移完成。",
-    "summary_zh": "借助编码 Agent 将应用逐函数迁移到 Rust，并用录制回放校验行为一致。",
+    "problem": "用 Agent 重写代码后难以证明行为等价，编译通过不等于语义一致。",
+    "summary_zh": "借助编码 Agent 将应用逐函数迁移到 Rust，并用录制用例校验行为一致。",
     "tech_stack": [
       "Rust",
-      "TypeScript",
-      "JavaScript",
-      "Python",
-      "Go",
-      "Ruby",
-      "Java",
-      "MCP"
+      "MCP",
+      "Claude Code",
+      "Codex"
     ],
     "use_cases": [
-      "将 TypeScript/Python 等应用逐步迁移到 Rust",
-      "用编码 Agent 完成迁移并自动校验行为",
-      "对 CLI 或服务做渐进式 Rust 替换",
-      "为性能热点函数做 FFI 桥接"
+      "将 TypeScript/Python 服务逐步迁移到 Rust",
+      "用录制回放验证迁移正确性",
+      "定位性能热点函数并优先移植",
+      "为 Agent 提供迁移与验收流程"
     ]
   }
 }
