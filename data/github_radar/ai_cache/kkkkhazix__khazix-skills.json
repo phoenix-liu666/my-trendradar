@@ -1,0 +1,24 @@
+{
+  "cached_at": "2026-12-11T22:58:03+08:00",
+  "full_name": "KKKKhazix/khazix-skills",
+  "model": "deepseek-v4-flash",
+  "repo_pushed_at": "2026-12-09T21:52:01Z",
+  "schema_version": 1,
+  "static": {
+    "category": "Coding Agent",
+    "maturity": "growing",
+    "problem": "为 Claude Code、Codex 等 Agent 提供可直接加载的结构化技能，覆盖协作、调研与写作。",
+    "summary_zh": "开源的 AI Skills 合集，含多模型协作、目标定义等 7 个 Agent 技能。",
+    "tech_stack": [
+      "Python",
+      "Agent Skills 标准"
+    ],
+    "use_cases": [
+      "多模型协作",
+      "目标拆解",
+      "磁盘清理",
+      "AI 资讯查询",
+      "文档对齐"
+    ]
+  }
+}

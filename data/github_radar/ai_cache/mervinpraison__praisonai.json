@@ -1,0 +1,27 @@
+{
+  "cached_at": "2026-12-11T22:58:03+08:00",
+  "full_name": "MervinPraison/PraisonAI",
+  "model": "deepseek-v4-flash",
+  "repo_pushed_at": "2026-12-11T12:45:06Z",
+  "schema_version": 1,
+  "static": {
+    "category": "Coding Agent",
+    "maturity": "mature",
+    "problem": "为受监管团队提供可自托管、可离线运行的 AI Agent 框架，含团队、工作流、记忆与工具。",
+    "summary_zh": "可完全离线运行的 Python 多 Agent 框架，面向私有化与合规场景。",
+    "tech_stack": [
+      "Python",
+      "Ollama",
+      "vLLM",
+      "MCP",
+      "LM Studio"
+    ],
+    "use_cases": [
+      "多 Agent 编排",
+      "离线私有部署",
+      "终端编码 Agent",
+      "MCP 客户端接入",
+      "模型微调"
+    ]
+  }
+}

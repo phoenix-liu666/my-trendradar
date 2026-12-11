@@ -1,25 +1,23 @@
 {
-  "cached_at": "2026-12-10T22:24:18+08:00",
+  "cached_at": "2026-12-11T22:58:03+08:00",
   "full_name": "DietrichGebert/ponytail",
   "model": "deepseek-v4-flash",
-  "repo_pushed_at": "2026-12-10T13:30:14Z",
+  "repo_pushed_at": "2026-12-11T01:04:04Z",
   "schema_version": 1,
   "static": {
     "category": "Coding Agent",
     "maturity": "growing",
-    "problem": "解决 Agent 过度生成代码、成本与时间偏高的问题：以「只写必要代码」规则约束 Agent 输出。",
-    "summary_zh": "让编码 Agent 遵循 YAGNI、少写代码的 Agent 技能，宣称降低代码量与成本。",
+    "problem": "约束 Agent 只写任务必需的代码，避免过度工程，同时保留校验与安全。",
+    "summary_zh": "让 AI Agent 以极简风格写代码的 Agent 技能，减少代码量与成本。",
     "tech_stack": [
       "JavaScript",
       "Claude Code",
-      "Cursor",
-      "LLM 提示工程"
+      "Cursor"
     ],
     "use_cases": [
-      "约束 Agent 代码量",
+      "减少 Agent 生成代码量",
       "降低 token 与成本",
-      "提升测试覆盖",
-      "接入多种编码 Agent"
+      "代码审查约束"
     ]
   }
 }

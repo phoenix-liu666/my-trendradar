@@ -1,0 +1,26 @@
+{
+  "cached_at": "2026-12-11T22:58:03+08:00",
+  "full_name": "weave-os/router",
+  "model": "deepseek-v4-flash",
+  "repo_pushed_at": "2026-12-11T14:07:46Z",
+  "schema_version": 1,
+  "static": {
+    "category": "LLM Infrastructure",
+    "maturity": "growing",
+    "problem": "在 Claude Code、Codex 等工具中统一接入多模型供应商，并按请求智能路由以节省成本。",
+    "summary_zh": "面向 Agent 系统的模型路由代理，按请求选择模型以降低成本。",
+    "tech_stack": [
+      "Go",
+      "Docker",
+      "Postgres",
+      "OpenTelemetry",
+      "HMM"
+    ],
+    "use_cases": [
+      "多模型 API 路由",
+      "Coding Agent 成本优化",
+      "自托管模型网关",
+      "供应商切换"
+    ]
+  }
+}

@@ -1,26 +1,24 @@
 {
-  "cached_at": "2026-12-10T22:24:18+08:00",
+  "cached_at": "2026-12-11T22:58:03+08:00",
   "full_name": "DeadInternetStudios/100x-engineer-skill",
   "model": "deepseek-v4-flash",
-  "repo_pushed_at": "2026-12-10T12:31:17Z",
+  "repo_pushed_at": "2026-12-11T14:21:35Z",
   "schema_version": 1,
   "static": {
     "category": "Coding Agent",
-    "maturity": "growing",
-    "problem": "解决 Agent 生成代码「差不多能用但无法上线」的问题：分块形式化验证并交叉复核，输出带测试与截图的报告。",
-    "summary_zh": "面向编码 Agent 的技能，将任务拆块并形式化验证，产出可交付代码。",
+    "maturity": "experimental",
+    "problem": "解决 Agent 生成代码「差不多能用」但难以达到可发布质量的问题。",
+    "summary_zh": "面向编码 Agent 的技能，将任务拆块并做形式化验证与交叉审查。",
     "tech_stack": [
       "JavaScript",
       "Node.js",
-      "Claude Code",
-      "Codex",
-      "Cursor"
+      "SKILL.md"
     ],
     "use_cases": [
-      "Agent 编码任务分块验证",
-      "功能开发与自测",
-      "第二模型交叉评审",
-      "生成交付报告"
+      "功能开发的分块验证",
+      "属性测试与模型检查",
+      "第二模型代码审查",
+      "生成带测试结果的交付报告"
     ]
   }
 }

@@ -1,24 +1,24 @@
 {
-  "cached_at": "2026-12-10T22:24:18+08:00",
+  "cached_at": "2026-12-11T22:58:03+08:00",
   "full_name": "INK-Q/agy-fast",
   "model": "deepseek-v4-flash",
-  "repo_pushed_at": "2026-12-09T14:14:27Z",
+  "repo_pushed_at": "2026-12-11T10:13:02Z",
   "schema_version": 1,
   "static": {
     "category": "Developer Tool",
     "maturity": "growing",
-    "problem": "Antigravity 中高频搜索与多文件编辑导致 LLM 轮次多、配额消耗高、上传流量大。",
-    "summary_zh": "面向 Google Antigravity 的本地 MCP 加速插件，批量合并搜索与编辑以降低轮次和 token。",
+    "problem": "解决 Antigravity 编码 Agent 延迟高、token 配额消耗大、工具返回上传流量多的问题。",
+    "summary_zh": "面向 Google Antigravity 的本地 MCP 加速插件，减少轮次、token 配额与上传流量。",
     "tech_stack": [
       "TypeScript",
       "MCP",
       "Node.js"
     ],
     "use_cases": [
-      "减少 Antigravity 的 LLM 调用轮次",
-      "降低 token 配额消耗",
-      "批量执行多文件原子编辑",
-      "在本地完成符号大纲与构建检查"
+      "批量搜索与符号大纲",
+      "多文件原子编辑",
+      "构建与测试批处理",
+      "降低 Agent 延迟与配额消耗"
     ]
   }
 }
