@@ -1,0 +1,23 @@
+{
+  "cached_at": "2026-12-12T00:21:36+08:00",
+  "full_name": "tiann/iDroid",
+  "model": "deepseek-v4-flash",
+  "repo_pushed_at": "2026-12-11T14:28:56Z",
+  "schema_version": 1,
+  "static": {
+    "category": "Other",
+    "maturity": "experimental",
+    "problem": "让 Android 手机无需 root 或刷机即可运行 iOS 系统与部分应用。",
+    "summary_zh": "在 Android 应用内以原生方式运行未修改 iOS 系统的实验性项目。",
+    "tech_stack": [
+      "C++",
+      "Vulkan",
+      "seccomp",
+      "Docker"
+    ],
+    "use_cases": [
+      "在 Android 上体验 iOS 环境",
+      "安装未加密 ipa 应用"
+    ]
+  }
+}

@@ -1,26 +1,24 @@
 {
-  "cached_at": "2026-12-11T22:58:03+08:00",
+  "cached_at": "2026-12-12T00:21:36+08:00",
   "full_name": "morluto/rea",
   "model": "deepseek-v4-flash",
-  "repo_pushed_at": "2026-12-11T14:49:21Z",
+  "repo_pushed_at": "2026-12-11T16:18:45Z",
   "schema_version": 1,
   "static": {
-    "category": "Developer Tool",
+    "category": "Security",
     "maturity": "growing",
-    "problem": "帮助 Agent 在无源码情况下检查原生二进制、Electron 应用与网站，给出带证据的实现分析。",
-    "summary_zh": "让编码 Agent 逆向分析应用、二进制与网站并解释实现原理的工具。",
+    "problem": "想理解他人应用的功能实现时，缺少源码，Agent 难以系统性地检查二进制、Electron 与网页。",
+    "summary_zh": "让编码 Agent 逆向分析应用、二进制与网站，并给出证据与复现方案。",
     "tech_stack": [
       "TypeScript",
       "Node.js",
       "MCP",
-      "Ghidra",
-      "Hopper"
+      "React"
     ],
     "use_cases": [
-      "二进制逆向分析",
-      "Electron 应用分析",
-      "功能实现复刻",
-      "安全研究"
+      "分析原生二进制与 .NET 程序集",
+      "追踪 Electron 应用的功能实现路径",
+      "为自研项目复刻已观察到的功能"
     ]
   }
 }

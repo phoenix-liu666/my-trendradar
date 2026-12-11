@@ -1,25 +1,23 @@
 {
-  "cached_at": "2026-12-11T22:58:03+08:00",
+  "cached_at": "2026-12-12T00:21:36+08:00",
   "full_name": "mksglu/context-mode",
   "model": "deepseek-v4-flash",
-  "repo_pushed_at": "2026-12-11T03:32:43Z",
+  "repo_pushed_at": "2026-12-11T16:04:25Z",
   "schema_version": 1,
   "static": {
-    "category": "LLM Infrastructure",
+    "category": "Coding Agent",
     "maturity": "growing",
-    "problem": "解决编码 Agent 上下文被大量工具输出占满、token 消耗过高的问题。",
-    "summary_zh": "本地插件，将工具输出移出编码 Agent 上下文窗口，用 SQLite 索引按需检索。",
+    "problem": "编码 Agent 读取文件、执行命令产生的完整输出会占满上下文窗口，导致 token 消耗高、长会话难以持续。",
+    "summary_zh": "面向多种编码 Agent 的本地插件，把工具输出移出上下文窗口，用 SQLite FTS5 检索。",
     "tech_stack": [
       "JavaScript",
       "SQLite FTS5",
-      "MCP",
-      "Node.js"
+      "MCP"
     ],
     "use_cases": [
-      "降低 Claude Code 上下文占用",
-      "本地工具输出索引与检索",
-      "多 Agent 统一上下文管理",
-      "离线代码搜索"
+      "降低 Claude Code 等 Agent 的上下文占用",
+      "本地索引并检索历史工具输出",
+      "长会话压缩后恢复上下文"
     ]
   }
 }

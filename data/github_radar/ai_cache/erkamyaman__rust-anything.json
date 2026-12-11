@@ -1,27 +1,25 @@
 {
-  "cached_at": "2026-12-11T22:58:03+08:00",
+  "cached_at": "2026-12-12T00:21:36+08:00",
   "full_name": "erkamyaman/rust-anything",
   "model": "deepseek-v4-flash",
-  "repo_pushed_at": "2026-12-11T14:51:54Z",
+  "repo_pushed_at": "2026-12-11T15:36:29Z",
   "schema_version": 1,
   "static": {
     "category": "Developer Tool",
     "maturity": "growing",
-    "problem": "解决代码重写后行为是否等价难以验证的问题，让迁移以行为一致为完成标准。",
-    "summary_zh": "借助编码 Agent 将应用逐函数迁移到 Rust，并用录制用例验证行为一致。",
+    "problem": "用 Agent 重写代码容易，但难以证明 Rust 版本与原实现行为一致，包括输出、错误和边界情况。",
+    "summary_zh": "借助编码 Agent 把应用逐函数迁移到 Rust，并用录制用例校验行为一致。",
     "tech_stack": [
       "Rust",
-      "Node.js",
+      "MCP",
       "FFI",
       "PyO3",
-      "NAPI",
-      "MCP"
+      "napi"
     ],
     "use_cases": [
-      "Python/TypeScript 热点函数迁移到 Rust",
-      "性能瓶颈函数替换",
-      "大型项目渐进式重写",
-      "迁移结果回归验证"
+      "逐函数把 Python/TypeScript 等代码迁移到 Rust",
+      "用录制回放验证迁移后行为一致",
+      "为性能热点做增量 Rust 重写"
     ]
   }
 }

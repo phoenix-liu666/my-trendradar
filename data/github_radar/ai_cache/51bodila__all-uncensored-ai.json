@@ -1,0 +1,23 @@
+{
+  "cached_at": "2026-12-12T00:21:36+08:00",
+  "full_name": "51bodila/all-uncensored-ai",
+  "model": "deepseek-v4-flash",
+  "repo_pushed_at": "2026-12-10T23:26:39Z",
+  "schema_version": 1,
+  "static": {
+    "category": "LLM Infrastructure",
+    "maturity": "experimental",
+    "problem": "降低本地部署无审查大模型的门槛，自动匹配显存并调整上下文长度。",
+    "summary_zh": "一条命令检测硬件、挑选并安装本地无审查 Ollama 模型的 CLI 工具。",
+    "tech_stack": [
+      "Python",
+      "Ollama",
+      "GGUF"
+    ],
+    "use_cases": [
+      "本地离线大模型部署",
+      "按硬件自动选型",
+      "终端内本地对话"
+    ]
+  }
+}

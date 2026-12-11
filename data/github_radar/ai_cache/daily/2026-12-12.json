@@ -1,0 +1,429 @@
+{
+  "analyses": {
+    "51bodila/all-uncensored-ai": {
+      "category": "LLM Infrastructure",
+      "from_cache": false,
+      "full_name": "51bodila/all-uncensored-ai",
+      "maturity": "experimental",
+      "problem": "降低本地部署无审查大模型的门槛，自动匹配显存并调整上下文长度。",
+      "recommendation_reason": "与用户核心兴趣关联有限，且项目极新、成熟度低。",
+      "recommended_action": "skip",
+      "relevance_reason": "属本地 LLM 部署工具，与 ai_agents 的 tool use 有间接关系，但不涉及 Agent 框架或科研、光学。",
+      "relevance_score": 35,
+      "summary_zh": "一条命令检测硬件、挑选并安装本地无审查 Ollama 模型的 CLI 工具。",
+      "tech_stack": [
+        "Python",
+        "Ollama",
+        "GGUF"
+      ],
+      "use_cases": [
+        "本地离线大模型部署",
+        "按硬件自动选型",
+        "终端内本地对话"
+      ],
+      "why_hot": {
+        "confidence": "low",
+        "evidence": [
+          "stars",
+          "delta_24h",
+          "heat_score",
+          "created_at"
+        ],
+        "summary": "新建仓库 24 小时增量数百，热度分较高，但无证据确定外部驱动事件。"
+      }
+    },
+    "anomalyco/opencode": {
+      "category": "Coding Agent",
+      "from_cache": false,
+      "full_name": "anomalyco/opencode",
+      "maturity": "growing",
+      "problem": "为开发者提供可本地运行、可切换权限模式的开源编码 Agent，替代闭源编码助手。",
+      "recommendation_reason": "与用户 Agent 兴趣高度契合，可研究其 Agent 模式设计与权限控制实现。",
+      "recommended_action": "study",
+      "relevance_reason": "直接命中 ai_agents 画像中的 Coding Agent、OpenCode、agent framework 等关键词。",
+      "relevance_score": 95,
+      "summary_zh": "开源 AI 编码 Agent，提供终端与桌面端，内置 build/plan 两种 Agent 模式。",
+      "tech_stack": [
+        "TypeScript",
+        "Node.js",
+        "npm",
+        "Homebrew",
+        "Nix"
+      ],
+      "use_cases": [
+        "终端内 AI 辅助编码",
+        "只读代码库探索与改动规划",
+        "多步任务子 Agent 调度"
+      ],
+      "why_hot": {
+        "confidence": "medium",
+        "evidence": [
+          "stars",
+          "delta_7d",
+          "pushed_at"
+        ],
+        "summary": "Star 基数极大且 7 日增量明显，近期仍在持续提交，但无证据确定具体外部驱动事件。"
+      }
+    },
+    "dietrichgebert/ponytail": {
+      "category": "Developer Tool",
+      "from_cache": false,
+      "full_name": "DietrichGebert/ponytail",
+      "maturity": "growing",
+      "problem": "Agent 倾向过度实现，写出大量冗余代码，增加成本、时间与维护负担。",
+      "recommendation_reason": "提示词规则类工具，接入成本低，但效果需自行验证，先观察。",
+      "recommended_action": "watch",
+      "relevance_reason": "命中 ai_agents 画像中的 AI Agent、Claude Code 与 productivity 中的 developer tools。",
+      "relevance_score": 78,
+      "summary_zh": "给编码 Agent 注入「最懒资深开发者」风格，减少代码量与 token 消耗。",
+      "tech_stack": [
+        "JavaScript",
+        "Claude Code"
+      ],
+      "use_cases": [
+        "约束 Agent 只写任务必需的代码",
+        "降低编码 Agent 的 token 与时间成本",
+        "在 Claude Code 等 Agent 中复用规则"
+      ],
+      "why_hot": {
+        "confidence": "medium",
+        "evidence": [
+          "stars",
+          "trending_rank",
+          "delta_24h",
+          "pushed_at"
+        ],
+        "summary": "Star 体量极大且处于 Trending 第 10，近期仍在更新；README 自述的基准数据来自不可信文档，未作为事实采信。"
+      }
+    },
+    "erkamyaman/rust-anything": {
+      "category": "Developer Tool",
+      "from_cache": false,
+      "full_name": "erkamyaman/rust-anything",
+      "maturity": "growing",
+      "problem": "用 Agent 重写代码容易，但难以证明 Rust 版本与原实现行为一致，包括输出、错误和边界情况。",
+      "recommendation_reason": "与 Agent 辅助编码相关，但迁移场景较专门，先观察再决定是否试用。",
+      "recommended_action": "watch",
+      "relevance_reason": "命中 ai_agents 画像中的 Coding Agent、MCP、Claude Code、Codex，属于 Agent 驱动的开发工具。",
+      "relevance_score": 80,
+      "summary_zh": "借助编码 Agent 把应用逐函数迁移到 Rust，并用录制用例校验行为一致。",
+      "tech_stack": [
+        "Rust",
+        "MCP",
+        "FFI",
+        "PyO3",
+        "napi"
+      ],
+      "use_cases": [
+        "逐函数把 Python/TypeScript 等代码迁移到 Rust",
+        "用录制回放验证迁移后行为一致",
+        "为性能热点做增量 Rust 重写"
+      ],
+      "why_hot": {
+        "confidence": "medium",
+        "evidence": [
+          "delta_7d",
+          "stars",
+          "pushed_at"
+        ],
+        "summary": "7 天内 Star 增长明显，近期仍在更新；README 自述登上 Trendshift 榜单，但该说法来自不可信文档，未作为事实采信。"
+      }
+    },
+    "mksglu/context-mode": {
+      "category": "Coding Agent",
+      "from_cache": false,
+      "full_name": "mksglu/context-mode",
+      "maturity": "growing",
+      "problem": "编码 Agent 读取文件、执行命令产生的完整输出会占满上下文窗口，导致 token 消耗高、长会话难以持续。",
+      "recommendation_reason": "与用户关注的编码 Agent 上下文管理高度相关，可实际接入验证效果。",
+      "recommended_action": "try",
+      "relevance_reason": "直接命中 ai_agents 画像中的 Coding Agent、MCP、Claude Code、Codex、OpenCode 等关键词。",
+      "relevance_score": 92,
+      "summary_zh": "面向多种编码 Agent 的本地插件，把工具输出移出上下文窗口，用 SQLite FTS5 检索。",
+      "tech_stack": [
+        "JavaScript",
+        "SQLite FTS5",
+        "MCP"
+      ],
+      "use_cases": [
+        "降低 Claude Code 等 Agent 的上下文占用",
+        "本地索引并检索历史工具输出",
+        "长会话压缩后恢复上下文"
+      ],
+      "why_hot": {
+        "confidence": "low",
+        "evidence": [
+          "stars",
+          "trending_rank",
+          "delta_24h",
+          "pushed_at"
+        ],
+        "summary": "从现有 GitHub 数据看，该项目近期关注度明显上升，目前没有足够证据确定具体外部驱动事件。"
+      }
+    },
+    "morluto/rea": {
+      "category": "Security",
+      "from_cache": false,
+      "full_name": "morluto/rea",
+      "maturity": "growing",
+      "problem": "想理解他人应用的功能实现时，缺少源码，Agent 难以系统性地检查二进制、Electron 与网页。",
+      "recommendation_reason": "Agent 工具集成方式可参考，但逆向场景与用户兴趣关联有限。",
+      "recommended_action": "watch",
+      "relevance_reason": "命中 ai_agents 画像中的 Coding Agent、MCP、Claude Code，但核心是逆向工程与安全。",
+      "relevance_score": 70,
+      "summary_zh": "让编码 Agent 逆向分析应用、二进制与网站，并给出证据与复现方案。",
+      "tech_stack": [
+        "TypeScript",
+        "Node.js",
+        "MCP",
+        "React"
+      ],
+      "use_cases": [
+        "分析原生二进制与 .NET 程序集",
+        "追踪 Electron 应用的功能实现路径",
+        "为自研项目复刻已观察到的功能"
+      ],
+      "why_hot": {
+        "confidence": "low",
+        "evidence": [
+          "stars",
+          "delta_7d",
+          "delta_24h",
+          "pushed_at"
+        ],
+        "summary": "Star 体量极大且 7 天增长显著，近期仍在更新；目前没有足够证据确定具体外部驱动事件。"
+      }
+    },
+    "n8n-io/n8n": {
+      "category": "Productivity",
+      "from_cache": false,
+      "full_name": "n8n-io/n8n",
+      "maturity": "mature",
+      "problem": "让用户以低代码方式连接大量系统并编排含 AI 步骤的自动化工作流，可自托管。",
+      "recommendation_reason": "可作为 Agent 工作流编排的参考平台，与用户核心方向部分重叠。",
+      "recommended_action": "watch",
+      "relevance_reason": "命中 productivity 与 ai_agents 中的 MCP、tool use、workflow 关键词，但非编码 Agent 核心。",
+      "relevance_score": 72,
+      "summary_zh": "fair-code 工作流自动化平台，可视化画布结合代码，原生支持 AI Agent 与 MCP。",
+      "tech_stack": [
+        "TypeScript",
+        "Node.js",
+        "Docker",
+        "LangChain"
+      ],
+      "use_cases": [
+        "构建多步 AI 工作流",
+        "系统集成与数据流转自动化",
+        "自托管自动化服务"
+      ],
+      "why_hot": {
+        "confidence": "low",
+        "evidence": [
+          "stars",
+          "delta_7d",
+          "pushed_at"
+        ],
+        "summary": "长期高 Star 项目，7 日仍有数百增量且持续更新，具体驱动事件无证据。"
+      }
+    },
+    "nexu-io/opengame": {
+      "category": "Coding Agent",
+      "from_cache": false,
+      "full_name": "nexu-io/opengame",
+      "maturity": "growing",
+      "problem": "独立开发者从想法到可发布、可变现的游戏需要大量美术、逻辑与发布流程工作。",
+      "recommendation_reason": "Agent 编排与 MCP 集成有参考价值，但游戏领域与用户核心兴趣偏离。",
+      "recommended_action": "watch",
+      "relevance_reason": "命中 ai_agents 画像中的 MCP、Claude Code、Codex，但应用方向是游戏开发。",
+      "relevance_score": 72,
+      "summary_zh": "把本地编码 Agent 变成游戏工作室，生成、重制并发布 3D 与小游戏。",
+      "tech_stack": [
+        "TypeScript",
+        "Node.js",
+        "MCP",
+        "Three.js",
+        "Unity",
+        "Unreal Engine"
+      ],
+      "use_cases": [
+        "用 Claude Code、Codex 等 Agent 生成 3D 小游戏",
+        "基于内置模板重制并换皮游戏",
+        "导出可玩广告并发布到多个平台"
+      ],
+      "why_hot": {
+        "confidence": "low",
+        "evidence": [
+          "delta_7d",
+          "stars",
+          "pushed_at"
+        ],
+        "summary": "7 天内 Star 增长明显，近期仍在更新；目前没有足够证据确定具体外部驱动事件。"
+      }
+    },
+    "nousresearch/hermes-agent": {
+      "category": "Coding Agent",
+      "from_cache": false,
+      "full_name": "NousResearch/hermes-agent",
+      "maturity": "growing",
+      "problem": "通用 Agent 缺少跨会话记忆与技能积累，且难以部署在本地之外的多平台环境中持续运行。",
+      "recommendation_reason": "Agent 框架设计（记忆、技能、子 Agent）值得研究，但 open_issues 数量很高，需谨慎评估稳定性。",
+      "recommended_action": "study",
+      "relevance_reason": "直接命中 ai_agents 画像中的 AI Agent、agent framework、Claude Code、Codex。",
+      "relevance_score": 90,
+      "summary_zh": "Nous Research 的自改进 AI Agent，具备技能生成、记忆与多平台接入能力。",
+      "tech_stack": [
+        "Python",
+        "SQLite FTS5",
+        "Docker",
+        "SSH"
+      ],
+      "use_cases": [
+        "在 VPS 或 GPU 集群上长期运行个人 Agent",
+        "通过 Telegram、Discord 等平台远程指挥 Agent",
+        "生成 Agent 轨迹用于训练工具调用模型"
+      ],
+      "why_hot": {
+        "confidence": "low",
+        "evidence": [
+          "stars",
+          "delta_7d",
+          "pushed_at"
+        ],
+        "summary": "Star 体量极大且 7 天增长明显，近期仍在更新；目前没有足够证据确定具体外部驱动事件。"
+      }
+    },
+    "rmvdesi/obsidian-prism": {
+      "category": "Productivity",
+      "from_cache": false,
+      "full_name": "RMvdesi/obsidian-prism",
+      "maturity": "experimental",
+      "problem": "为 Antigravity 桌面端提供可定制的视觉主题、壁纸与界面增强。",
+      "recommendation_reason": "与 Agent、科研、光学方向无关，仅为界面美化项目。",
+      "recommended_action": "skip",
+      "relevance_reason": "仅因名称含 Obsidian 与 developer tools 关键词被弱命中，实质为 UI 主题，与用户兴趣关联弱。",
+      "relevance_score": 30,
+      "summary_zh": "面向 Google Antigravity 的光学风格 UI 主题套件，含主题、Dock 与动画。",
+      "tech_stack": [
+        "JavaScript",
+        "WebGL2",
+        "Shadow DOM"
+      ],
+      "use_cases": [
+        "Antigravity 界面主题定制",
+        "桌面壁纸与动画美化"
+      ],
+      "why_hot": {
+        "confidence": "low",
+        "evidence": [
+          "stars",
+          "delta_7d",
+          "created_at"
+        ],
+        "summary": "新建仓库 7 日增量较高，但无证据说明具体传播来源。"
+      }
+    },
+    "tensorflow/tensorflow": {
+      "category": "Scientific AI",
+      "from_cache": false,
+      "full_name": "tensorflow/tensorflow",
+      "maturity": "mature",
+      "problem": "为研究与生产提供统一的深度学习训练与部署框架及生态工具。",
+      "recommendation_reason": "成熟通用框架，用户大概率已了解，无需专门跟进。",
+      "recommended_action": "skip",
+      "relevance_reason": "命中 deep_learning 画像，但为通用框架，与 Agent、科研自动化、光学方向无直接关联。",
+      "relevance_score": 55,
+      "summary_zh": "Google 开源端到端机器学习框架，提供 Python/C++ 等稳定 API。",
+      "tech_stack": [
+        "C++",
+        "Python",
+        "CUDA"
+      ],
+      "use_cases": [
+        "神经网络训练与推理",
+        "深度学习研究与教学",
+        "模型部署"
+      ],
+      "why_hot": {
+        "confidence": "low",
+        "evidence": [
+          "stars",
+          "delta_24h",
+          "delta_7d"
+        ],
+        "summary": "Star 基数庞大但近期增量很小，24 小时甚至为负，属长期存量项目而非当下热点。"
+      }
+    },
+    "tiann/idroid": {
+      "category": "Other",
+      "from_cache": false,
+      "full_name": "tiann/iDroid",
+      "maturity": "experimental",
+      "problem": "让 Android 手机无需 root 或刷机即可运行 iOS 系统与部分应用。",
+      "recommendation_reason": "与用户兴趣画像不相关。",
+      "recommended_action": "skip",
+      "relevance_reason": "系统虚拟化项目，与用户 AI Agent、科研、光学兴趣均无关联。",
+      "relevance_score": 10,
+      "summary_zh": "在 Android 应用内以原生方式运行未修改 iOS 系统的实验性项目。",
+      "tech_stack": [
+        "C++",
+        "Vulkan",
+        "seccomp",
+        "Docker"
+      ],
+      "use_cases": [
+        "在 Android 上体验 iOS 环境",
+        "安装未加密 ipa 应用"
+      ],
+      "why_hot": {
+        "confidence": "low",
+        "evidence": [
+          "stars",
+          "delta_24h",
+          "heat_score",
+          "created_at"
+        ],
+        "summary": "新建仓库 24 小时增量较高，热度分高，但无证据确定具体传播来源。"
+      }
+    }
+  },
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12T00:21:36+08:00",
+  "model": "deepseek-v4-flash",
+  "schema_version": 1,
+  "synthesis": {
+    "headline": "编码 Agent 生态占据热度主线，配套工具与安全分析同步升温",
+    "rising_categories": [
+      "Coding Agent",
+      "Developer Tool",
+      "LLM Infrastructure",
+      "Security",
+      "Productivity"
+    ],
+    "signals": [
+      "今日类别分布中 Coding Agent 出现 4 次，为最多类别，Developer Tool 与 Productivity 各 2 次。",
+      "for_you 前三位均为 Coding Agent，relevance 分别为 92、90、95。",
+      "hot_today 中 mksglu/context-mode 与 DietrichGebert/ponytail 均围绕编码 Agent 的上下文与输出优化。",
+      "new_and_rising 中 51bodila/all-uncensored-ai 的 delta_24h 为 366，tiann/iDroid 为 239，为当日增量最高两项。",
+      "Security 类 morluto/rea 同时出现在 for_you 与 hot_today，relevance 为 70。"
+    ],
+    "watch_tomorrow": [
+      "Coding Agent 类别的 context-mode、hermes-agent、opencode 是否延续热度",
+      "Developer Tool 中 rust-anything 与 ponytail 的后续增长",
+      "LLM Infrastructure 中 all-uncensored-ai 的高增量能否持续",
+      "Security 类 rea 与 cloudflare/security-audit-skill 的走向",
+      "new_and_rising 中 iDroid 等新项目的后续表现"
+    ]
+  },
+  "usage": {
+    "cache_hits": 8,
+    "completion_tokens": 3245,
+    "failed_requests": 0,
+    "prompt_cache_hit_tokens": 2304,
+    "prompt_cache_miss_tokens": 25564,
+    "prompt_tokens": 27868,
+    "repositories_analyzed": 12,
+    "requests": 3,
+    "successful_requests": 3,
+    "total_tokens": 31113
+  }
+}

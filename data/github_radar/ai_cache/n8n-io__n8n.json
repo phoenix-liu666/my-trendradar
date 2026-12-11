@@ -1,26 +1,24 @@
 {
-  "cached_at": "2026-12-02T00:34:51+08:00",
+  "cached_at": "2026-12-12T00:21:36+08:00",
   "full_name": "n8n-io/n8n",
   "model": "deepseek-v4-flash",
-  "repo_pushed_at": "2026-12-01T16:34:47Z",
+  "repo_pushed_at": "2026-12-11T16:20:42Z",
   "schema_version": 1,
   "static": {
     "category": "Productivity",
     "maturity": "mature",
-    "problem": "用可视化画布加自定义代码连接系统与模型，构建可上生产的自动化与 AI 工作流。",
-    "summary_zh": "可视化工作流自动化平台，原生支持 AI Agent、工具调用与 1500+ 集成。",
+    "problem": "让用户以低代码方式连接大量系统并编排含 AI 步骤的自动化工作流，可自托管。",
+    "summary_zh": "fair-code 工作流自动化平台，可视化画布结合代码，原生支持 AI Agent 与 MCP。",
     "tech_stack": [
       "TypeScript",
       "Node.js",
       "Docker",
-      "LangChain",
-      "MCP"
+      "LangChain"
     ],
     "use_cases": [
-      "搭建多步 AI 工作流",
-      "连接 SaaS 系统自动化",
-      "自托管内部集成平台",
-      "带人工审批的 Agent 流程"
+      "构建多步 AI 工作流",
+      "系统集成与数据流转自动化",
+      "自托管自动化服务"
     ]
   }
 }
