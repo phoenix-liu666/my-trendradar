@@ -1,30 +1,25 @@
 {
-  "cached_at": "2026-12-10T22:24:18+08:00",
+  "cached_at": "2026-12-13T21:20:19+08:00",
   "full_name": "EL4CTEO/fast-anything",
   "model": "deepseek-v4-flash",
-  "repo_pushed_at": "2026-12-09T23:38:27Z",
+  "repo_pushed_at": "2026-12-13T01:03:27Z",
   "schema_version": 1,
   "static": {
     "category": "Developer Tool",
     "maturity": "growing",
-    "problem": "解决全量重写为 Rust 成本过高的问题：先剖析找出耗时函数，只移植这部分，并验证移植前后结果一致、可回滚。",
-    "summary_zh": "用编码 Agent 只把性能热点函数移植到 Rust，并用真实调用回放验证行为一致。",
+    "problem": "定位并验证性能瓶颈耗时，改动是否真正提速缺少可复现的证据。",
+    "summary_zh": "面向编码 Agent 的性能优化工具，分析慢命令并在副本中验证提速效果。",
     "tech_stack": [
       "Rust",
-      "Node.js",
-      "TypeScript",
-      "Python",
-      "Ruby",
       "MCP",
-      "napi-rs",
-      "pyo3"
+      "Node.js",
+      "pyo3",
+      "napi-rs"
     ],
     "use_cases": [
-      "性能剖析与热点定位",
-      "用 Claude Code/Codex 生成 Rust 移植",
-      "移植结果回放验证",
-      "CI 中检查移植正确性与性能",
-      "生成 PR 性能报告"
+      "分析慢命令并给出优化补丁",
+      "对比原语言优化与移植方案",
+      "通过 MCP 让 Agent 调用性能分析"
     ]
   }
 }

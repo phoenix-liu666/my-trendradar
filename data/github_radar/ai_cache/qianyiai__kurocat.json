@@ -1,25 +1,25 @@
 {
-  "cached_at": "2026-12-11T22:58:03+08:00",
+  "cached_at": "2026-12-13T21:20:19+08:00",
   "full_name": "qianyiai/KuroCat",
   "model": "deepseek-v4-flash",
-  "repo_pushed_at": "2026-12-11T09:42:11Z",
+  "repo_pushed_at": "2026-12-13T03:13:23Z",
   "schema_version": 1,
   "static": {
     "category": "Productivity",
     "maturity": "growing",
-    "problem": "为桌面提供可视化打字反馈与陪伴，并通过 MCP 展示 AI Agent 任务进度，替代 Bongo Cat。",
-    "summary_zh": "开源 3D/2D 桌面打字猫宠物，兼作 AI 编程伴侣，Rust/Tauri 跨平台。",
+    "problem": "为桌面用户提供可视化键盘输入反馈与直播叠加，并通过 MCP 展示 AI Agent 任务进度。",
+    "summary_zh": "Rust/Tauri 打造的跨平台 3D 桌面打字猫宠物，兼作 AI 编程伴侣。",
     "tech_stack": [
       "Rust",
-      "Tauri v2",
+      "Tauri",
       "TypeScript",
       "MCP"
     ],
     "use_cases": [
       "桌面打字可视化",
-      "AI Agent 任务进度展示",
       "OBS 直播透明叠加",
-      "桌面宠物陪伴"
+      "显示 Claude Code/Cursor 任务进度",
+      "桌面宠物与皮肤定制"
     ]
   }
 }

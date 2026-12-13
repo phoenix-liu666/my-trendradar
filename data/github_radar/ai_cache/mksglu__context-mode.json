@@ -1,22 +1,22 @@
 {
-  "cached_at": "2026-12-12T00:21:36+08:00",
+  "cached_at": "2026-12-13T21:20:19+08:00",
   "full_name": "mksglu/context-mode",
   "model": "deepseek-v4-flash",
-  "repo_pushed_at": "2026-12-11T16:04:25Z",
+  "repo_pushed_at": "2026-12-13T13:11:10Z",
   "schema_version": 1,
   "static": {
     "category": "Coding Agent",
     "maturity": "growing",
-    "problem": "编码 Agent 读取文件、执行命令产生的完整输出会占满上下文窗口，导致 token 消耗高、长会话难以持续。",
-    "summary_zh": "面向多种编码 Agent 的本地插件，把工具输出移出上下文窗口，用 SQLite FTS5 检索。",
+    "problem": "编码 Agent 读取文件、执行命令产生的输出占满上下文窗口，导致 token 消耗高、会话易被压缩。",
+    "summary_zh": "面向多种编码 Agent 的本地插件，把工具输出移出上下文窗口并用 SQLite 检索。",
     "tech_stack": [
       "JavaScript",
       "SQLite FTS5",
       "MCP"
     ],
     "use_cases": [
-      "降低 Claude Code 等 Agent 的上下文占用",
-      "本地索引并检索历史工具输出",
+      "减少 Claude Code 等 Agent 的上下文占用",
+      "本地索引并检索工具输出",
       "长会话压缩后恢复上下文"
     ]
   }

@@ -1,27 +1,26 @@
 {
-  "cached_at": "2026-12-11T22:58:03+08:00",
+  "cached_at": "2026-12-13T21:20:19+08:00",
   "full_name": "MervinPraison/PraisonAI",
   "model": "deepseek-v4-flash",
-  "repo_pushed_at": "2026-12-11T12:45:06Z",
+  "repo_pushed_at": "2026-12-13T10:50:49Z",
   "schema_version": 1,
   "static": {
     "category": "Coding Agent",
-    "maturity": "mature",
-    "problem": "为受监管团队提供可自托管、可离线运行的 AI Agent 框架，含团队、工作流、记忆与工具。",
-    "summary_zh": "可完全离线运行的 Python 多 Agent 框架，面向私有化与合规场景。",
+    "maturity": "growing",
+    "problem": "为受监管团队或注重隐私的用户提供自托管、可离线运行的 Agent 框架与配套工具。",
+    "summary_zh": "可完全离线运行的 Python 多 Agent 框架，含 Bot、Code、MCP 与训练组件。",
     "tech_stack": [
       "Python",
       "Ollama",
       "vLLM",
-      "MCP",
-      "LM Studio"
+      "LM Studio",
+      "MCP"
     ],
     "use_cases": [
-      "多 Agent 编排",
-      "离线私有部署",
-      "终端编码 Agent",
-      "MCP 客户端接入",
-      "模型微调"
+      "本地离线 Agent",
+      "多 Agent 团队与工作流",
+      "接入 Telegram/Slack 的常驻 Bot",
+      "在 Cursor/Claude Desktop 中暴露工具"
     ]
   }
 }

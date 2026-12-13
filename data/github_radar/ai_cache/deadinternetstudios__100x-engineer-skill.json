@@ -1,24 +1,23 @@
 {
-  "cached_at": "2026-12-11T22:58:03+08:00",
+  "cached_at": "2026-12-13T21:20:19+08:00",
   "full_name": "DeadInternetStudios/100x-engineer-skill",
   "model": "deepseek-v4-flash",
-  "repo_pushed_at": "2026-12-11T14:21:35Z",
+  "repo_pushed_at": "2026-12-13T11:47:37Z",
   "schema_version": 1,
   "static": {
     "category": "Coding Agent",
     "maturity": "experimental",
-    "problem": "解决 Agent 生成代码「差不多能用」但难以达到可发布质量的问题。",
-    "summary_zh": "面向编码 Agent 的技能，将任务拆块并做形式化验证与交叉审查。",
+    "problem": "Agent 生成的代码常「差不多能用」但难以直接上线，缺少可验证的完成标准。",
+    "summary_zh": "面向编码 Agent 的技能，将任务拆块并做形式化验证以提升交付质量。",
     "tech_stack": [
       "JavaScript",
       "Node.js",
       "SKILL.md"
     ],
     "use_cases": [
-      "功能开发的分块验证",
-      "属性测试与模型检查",
-      "第二模型代码审查",
-      "生成带测试结果的交付报告"
+      "为编码 Agent 增加分块验证流程",
+      "功能开发后自动生成验证报告",
+      "多模型交叉审查代码"
     ]
   }
 }

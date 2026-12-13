@@ -1,14 +1,14 @@
 {
-  "cached_at": "2026-12-08T18:53:17+08:00",
+  "cached_at": "2026-12-13T21:20:19+08:00",
   "full_name": "Significant-Gravitas/AutoGPT",
   "model": "deepseek-v4-flash",
-  "repo_pushed_at": "2026-12-08T10:17:42Z",
+  "repo_pushed_at": "2026-12-13T12:57:07Z",
   "schema_version": 1,
   "static": {
     "category": "Coding Agent",
     "maturity": "mature",
-    "problem": "解决重复性业务工作自动化问题，通过多专家智能体协作完成内容、销售与研究任务。",
-    "summary_zh": "AutoGPT 平台，提供多角色 AI 专家团队用于研究、内容、销售与运营自动化。",
+    "problem": "让用户用自然语言组建内容、销售、研究等专家 Agent 团队并编排重复性工作流。",
+    "summary_zh": "老牌自主 Agent 平台，提供托管服务与自托管的多专家 Agent 团队。",
     "tech_stack": [
       "Python",
       "Docker",
@@ -16,10 +16,10 @@
       "LLM"
     ],
     "use_cases": [
-      "内容生成",
-      "销售线索研究",
-      "运营自动化",
-      "自托管智能体平台"
+      "多专家 Agent 协作",
+      "内容与销售流程自动化",
+      "自托管 Agent 平台",
+      "定时例行任务"
     ]
   }
 }

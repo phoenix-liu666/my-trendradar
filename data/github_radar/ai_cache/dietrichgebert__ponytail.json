@@ -1,22 +1,25 @@
 {
-  "cached_at": "2026-12-12T00:21:36+08:00",
+  "cached_at": "2026-12-13T21:20:19+08:00",
   "full_name": "DietrichGebert/ponytail",
   "model": "deepseek-v4-flash",
-  "repo_pushed_at": "2026-12-11T16:02:30Z",
+  "repo_pushed_at": "2026-12-13T04:58:39Z",
   "schema_version": 1,
   "static": {
-    "category": "Developer Tool",
+    "category": "Coding Agent",
     "maturity": "growing",
-    "problem": "Agent 倾向过度实现，写出大量冗余代码，增加成本、时间与维护负担。",
-    "summary_zh": "给编码 Agent 注入「最懒资深开发者」风格，减少代码量与 token 消耗。",
+    "problem": "抑制 Agent 过度生成代码与依赖，在保留校验、安全与可访问性的前提下减少代码量与成本。",
+    "summary_zh": "给编码 Agent 注入「最懒资深工程师」风格，用最少代码完成任务。",
     "tech_stack": [
       "JavaScript",
-      "Claude Code"
+      "npm",
+      "Claude Code",
+      "Cursor"
     ],
     "use_cases": [
-      "约束 Agent 只写任务必需的代码",
-      "降低编码 Agent 的 token 与时间成本",
-      "在 Claude Code 等 Agent 中复用规则"
+      "约束 Agent 输出代码量",
+      "降低 token 与时间成本",
+      "作为 Claude Code 插件使用",
+      "统一团队编码风格"
     ]
   }
 }
