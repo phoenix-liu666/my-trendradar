@@ -1,14 +1,14 @@
 {
-  "cached_at": "2026-12-06T15:25:20+08:00",
+  "cached_at": "2026-12-14T21:57:08+08:00",
   "full_name": "Alishahryar1/free-claude-code",
   "model": "deepseek-v4-flash",
-  "repo_pushed_at": "2026-12-06T02:59:06Z",
+  "repo_pushed_at": "2026-12-14T05:39:40Z",
   "schema_version": 1,
   "static": {
     "category": "Coding Agent",
     "maturity": "growing",
-    "problem": "解决编码代理模型调用成本高、单一提供商额度受限的问题，通过统一路由与回退机制复用免费或低价模型。",
-    "summary_zh": "把 Claude Code、Codex 等 12 种编码代理路由到 61 家模型提供商的免费额度。",
+    "problem": "编码 Agent 受限于单一模型提供方与配额，用户希望跨提供方切换并降低 token 成本。",
+    "summary_zh": "将 Claude Code、Codex、OpenCode 等 12 种编码 Agent 路由到 61 家模型提供方的代理工具。",
     "tech_stack": [
       "Python",
       "Anthropic Messages API",
@@ -17,9 +17,9 @@
       "Whisper"
     ],
     "use_cases": [
-      "用免费额度运行 Claude Code",
-      "多代理多模型统一路由",
-      "终端、IDE、手机端接入编码代理"
+      "为 Claude Code 切换模型提供方",
+      "多 Agent 统一接入多模型",
+      "通过 Discord、Telegram 远程使用编码 Agent"
     ]
   }
 }

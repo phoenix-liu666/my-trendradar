@@ -1,27 +1,26 @@
 {
-  "cached_at": "2026-12-13T21:20:19+08:00",
+  "cached_at": "2026-12-14T21:57:08+08:00",
   "full_name": "morluto/rea",
   "model": "deepseek-v4-flash",
-  "repo_pushed_at": "2026-12-13T07:46:58Z",
+  "repo_pushed_at": "2026-12-14T13:57:09Z",
   "schema_version": 1,
   "static": {
-    "category": "Developer Tool",
+    "category": "Security",
     "maturity": "growing",
-    "problem": "帮助 Agent 在无源码情况下理解目标应用功能实现，并附上可核查的证据与局限说明。",
-    "summary_zh": "让编码 Agent 逆向分析应用、二进制与网站并给出证据的 MCP 工具集。",
+    "problem": "Agent 难以在无源码情况下理解应用行为与二进制实现，缺少可验证的逆向分析工具链。",
+    "summary_zh": "让编码 Agent 通过 MCP 工具逆向分析原生二进制、Electron 应用与网站。",
     "tech_stack": [
       "TypeScript",
       "Node.js",
       "MCP",
+      "Hopper",
       "Ghidra",
-      "IDA",
-      "Hopper"
+      "IDA"
     ],
     "use_cases": [
-      "二进制逆向分析",
-      "Electron/JS 应用行为追踪",
-      "网站功能还原",
-      "为 Agent 提供逆向工具"
+      "逆向分析原生二进制",
+      "分析 Electron 与 .NET 应用",
+      "从网站提取功能实现证据"
     ]
   }
 }

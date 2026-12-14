@@ -1,0 +1,25 @@
+{
+  "cached_at": "2026-12-14T21:57:08+08:00",
+  "full_name": "clipy-recorder/clipy",
+  "model": "deepseek-v4-flash",
+  "repo_pushed_at": "2026-12-10T23:04:33Z",
+  "schema_version": 1,
+  "static": {
+    "category": "Developer Tool",
+    "maturity": "growing",
+    "problem": "编码 Agent 难以直接理解屏幕操作与视频内容，用户需手动截图和描述问题。",
+    "summary_zh": "开源 AI 原生录屏工具，把录屏转成转录、关键时刻与截图供编码 Agent 读取。",
+    "tech_stack": [
+      "Rust",
+      "TypeScript",
+      "Tauri",
+      "MCP",
+      "npm"
+    ],
+    "use_cases": [
+      "录屏后交给 Claude Code 或 Codex 分析",
+      "把视频转为 Agent 可读上下文",
+      "录制 Bug 复现流程"
+    ]
+  }
+}
