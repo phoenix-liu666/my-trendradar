@@ -1,22 +1,23 @@
 {
-  "cached_at": "2026-12-14T21:57:08+08:00",
+  "cached_at": "2026-12-16T03:29:34+08:00",
   "full_name": "DeadInternetStudios/100x-engineer-skill",
   "model": "deepseek-v4-flash",
-  "repo_pushed_at": "2026-12-13T21:16:32Z",
+  "repo_pushed_at": "2026-12-14T22:52:48Z",
   "schema_version": 1,
   "static": {
     "category": "Coding Agent",
     "maturity": "experimental",
-    "problem": "编码 Agent 产出常「差不多能用」但未达可发布状态，缺少验证与收尾环节。",
-    "summary_zh": "面向编码 Agent 的技能，将任务拆块并做形式化验证与交叉审查。",
+    "problem": "解决编码 Agent 产出「差不多能用」但难以达到可交付质量的问题。",
+    "summary_zh": "面向编码 Agent 的技能，将任务拆块并做形式化验证以提升代码交付质量。",
     "tech_stack": [
       "JavaScript",
-      "Node.js"
+      "Node.js",
+      "SKILL.md"
     ],
     "use_cases": [
-      "为 Claude Code/Codex 增加验证流程",
+      "Claude Code/Codex 技能增强",
       "形式化验证与属性测试",
-      "Agent 代码审查"
+      "代码审查与交付报告"
     ]
   }
 }

@@ -1,23 +1,27 @@
 {
-  "cached_at": "2026-12-14T21:57:08+08:00",
+  "cached_at": "2026-12-16T03:29:34+08:00",
   "full_name": "mksglu/context-mode",
   "model": "deepseek-v4-flash",
-  "repo_pushed_at": "2026-12-14T11:57:34Z",
+  "repo_pushed_at": "2026-12-15T19:18:14Z",
   "schema_version": 1,
   "static": {
     "category": "Coding Agent",
     "maturity": "growing",
-    "problem": "编码 Agent 读取文件、执行命令后，大量原始输出挤占上下文窗口，导致成本上升与上下文被压缩。",
+    "problem": "编码 Agent 读取文件、执行命令后大量输出挤占上下文窗口，导致 token 消耗高、会话易被压缩。",
     "summary_zh": "本地插件，把工具输出移出编码 Agent 上下文窗口，用沙箱与 SQLite FTS5 检索。",
     "tech_stack": [
       "JavaScript",
       "SQLite FTS5",
-      "MCP"
+      "MCP",
+      "Claude Code",
+      "Codex",
+      "OpenCode"
     ],
     "use_cases": [
-      "降低 Claude Code/Codex 上下文占用",
+      "降低编码 Agent 上下文占用",
       "本地检索历史工具输出",
-      "多 Agent 插件集成"
+      "多 Agent 统一接入",
+      "离线沙箱执行"
     ]
   }
 }

@@ -1,24 +1,30 @@
 {
-  "cached_at": "2026-12-14T21:57:08+08:00",
+  "cached_at": "2026-12-16T03:29:34+08:00",
   "full_name": "NousResearch/hermes-agent",
   "model": "deepseek-v4-flash",
-  "repo_pushed_at": "2026-12-14T13:57:00Z",
+  "repo_pushed_at": "2026-12-15T19:29:29Z",
   "schema_version": 1,
   "static": {
     "category": "Coding Agent",
     "maturity": "growing",
-    "problem": "Agent 缺少跨会话记忆与经验积累，且难以在云端或远程环境长期运行。",
-    "summary_zh": "Nous Research 的自改进 AI Agent，含技能自生成、记忆与多平台接入。",
+    "problem": "解决通用 Agent 缺乏跨会话记忆、技能沉淀与多端持续运行能力的问题。",
+    "summary_zh": "Nous Research 开源的自我改进型 AI Agent，支持多模型、多平台网关与技能自学习。",
     "tech_stack": [
       "Python",
-      "SQLite FTS5",
+      "TUI",
+      "Telegram",
+      "Discord",
+      "Slack",
       "Docker",
-      "SSH"
+      "SSH",
+      "FTS5"
     ],
     "use_cases": [
-      "长期运行的自主 Agent",
-      "跨平台对话与自动化任务",
-      "Agent 轨迹数据生成"
+      "个人助理与自动化任务",
+      "跨平台对话网关",
+      "定时报告与备份",
+      "子 Agent 并行任务",
+      "轨迹数据生成"
     ]
   }
 }

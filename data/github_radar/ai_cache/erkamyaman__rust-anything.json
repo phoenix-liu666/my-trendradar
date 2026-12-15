@@ -1,25 +1,26 @@
 {
-  "cached_at": "2026-12-14T21:57:08+08:00",
+  "cached_at": "2026-12-16T03:29:34+08:00",
   "full_name": "erkamyaman/rust-anything",
   "model": "deepseek-v4-flash",
-  "repo_pushed_at": "2026-12-14T12:58:17Z",
+  "repo_pushed_at": "2026-12-15T19:12:42Z",
   "schema_version": 1,
   "static": {
     "category": "Developer Tool",
     "maturity": "growing",
-    "problem": "代码迁移到 Rust 时难以判断哪些行为必须保持一致，测试覆盖不足会漏掉差异。",
-    "summary_zh": "把应用逐步改写为 Rust，并在每一步用原始程序录制行为做对比校验。",
+    "problem": "解决跨语言迁移到 Rust 时难以确认行为一致性与测试覆盖不足的问题。",
+    "summary_zh": "用编码 Agent 将应用逐步改写为 Rust，并逐步对照原程序行为做校验的工具。",
     "tech_stack": [
       "Rust",
       "MCP",
-      "FFI",
-      "PyO3",
-      "NAPI"
+      "CLI",
+      "Cargo",
+      "npm"
     ],
     "use_cases": [
       "TypeScript/Python 等迁移到 Rust",
       "行为差异回归校验",
-      "Agent 辅助代码移植"
+      "Agent 辅助代码移植",
+      "性能敏感模块重写"
     ]
   }
 }
