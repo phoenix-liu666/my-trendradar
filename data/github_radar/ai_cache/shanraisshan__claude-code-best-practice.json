@@ -1,0 +1,24 @@
+{
+  "cached_at": "2026-12-17T13:45:55+08:00",
+  "full_name": "shanraisshan/claude-code-best-practice",
+  "model": "deepseek-v4-flash",
+  "repo_pushed_at": "2026-12-17T03:37:48Z",
+  "schema_version": 1,
+  "static": {
+    "category": "Coding Agent",
+    "maturity": "growing",
+    "problem": "帮助开发者系统掌握 Claude Code 的 agentic 编码能力，减少配置与工作流摸索成本。",
+    "summary_zh": "Claude Code 实践指南，整理子代理、命令、技能、MCP 与工作流等最佳实践。",
+    "tech_stack": [
+      "Claude Code",
+      "MCP",
+      "HTML"
+    ],
+    "use_cases": [
+      "Claude Code 配置参考",
+      "子代理与技能设计",
+      "Agentic 工作流搭建",
+      "团队编码规范沉淀"
+    ]
+  }
+}

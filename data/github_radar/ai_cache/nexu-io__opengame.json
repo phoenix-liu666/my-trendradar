@@ -1,27 +1,28 @@
 {
-  "cached_at": "2026-12-16T03:29:34+08:00",
+  "cached_at": "2026-12-17T13:45:55+08:00",
   "full_name": "nexu-io/opengame",
   "model": "deepseek-v4-flash",
-  "repo_pushed_at": "2026-12-15T18:13:28Z",
+  "repo_pushed_at": "2026-12-17T05:11:35Z",
   "schema_version": 1,
   "static": {
     "category": "Coding Agent",
     "maturity": "growing",
-    "problem": "独立开发者从想法到可发布游戏流程长，需在多个引擎、平台与广告网络间反复适配。",
-    "summary_zh": "面向编码 Agent 的游戏生成与发布工具，支持 Unity/Unreal 与多平台小游戏。",
+    "problem": "解决从创意到可玩 3D/小游戏、测试与多平台发布流程割裂的问题。",
+    "summary_zh": "OpenGame 是面向游戏开发的 Super Game Agent，支持多种编码 Agent 与游戏发布。",
     "tech_stack": [
       "TypeScript",
+      "Claude Code",
+      "Codex",
       "MCP",
-      "Unity",
-      "Unreal Engine",
       "Three.js",
-      "Node.js"
+      "Unity",
+      "Unreal Engine"
     ],
     "use_cases": [
-      "用编码 Agent 生成 3D 游戏",
+      "AI 生成 3D 游戏",
       "小游戏模板二次创作",
-      "多平台发布与变现",
-      "可玩广告导出"
+      "可玩广告制作",
+      "多平台游戏发布"
     ]
   }
 }

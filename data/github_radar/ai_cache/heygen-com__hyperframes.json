@@ -1,27 +1,26 @@
 {
-  "cached_at": "2026-12-16T03:29:34+08:00",
+  "cached_at": "2026-12-17T13:45:55+08:00",
   "full_name": "heygen-com/hyperframes",
   "model": "deepseek-v4-flash",
-  "repo_pushed_at": "2026-12-15T19:27:20Z",
+  "repo_pushed_at": "2026-12-17T05:30:41Z",
   "schema_version": 1,
   "static": {
-    "category": "Other",
+    "category": "Developer Tool",
     "maturity": "growing",
-    "problem": "解决视频制作与编辑门槛高、难以被 Agent 直接驱动生成可编辑项目的问题。",
-    "summary_zh": "HeyGen 开源的 AI 视频编辑器，用 HTML/CSS/JS 编写并渲染为 MP4，支持编码 Agent。",
+    "problem": "让用户和编码代理通过描述或 HTML 生成可逐帧编辑的视频，替代传统视频编辑流程。",
+    "summary_zh": "开源 AI 视频编辑器，用 HTML/CSS/JS 编写并渲染确定性 MP4，面向代理使用。",
     "tech_stack": [
       "TypeScript",
       "Node.js",
       "FFmpeg",
       "Puppeteer",
-      "GSAP",
       "MCP"
     ],
     "use_cases": [
-      "HTML 渲染视频",
-      "Agent 生成与编辑视频",
+      "HTML 转视频渲染",
+      "代理生成与修改视频",
       "动效与字幕制作",
-      "视频重制"
+      "CLI 批量渲染"
     ]
   }
 }

@@ -1,25 +1,25 @@
 {
-  "cached_at": "2026-12-16T03:29:34+08:00",
+  "cached_at": "2026-12-17T13:45:55+08:00",
   "full_name": "walidboulanouar/freefall",
   "model": "deepseek-v4-flash",
-  "repo_pushed_at": "2026-12-15T19:29:12Z",
+  "repo_pushed_at": "2026-12-16T21:40:52Z",
   "schema_version": 1,
   "static": {
     "category": "Coding Agent",
     "maturity": "experimental",
-    "problem": "解决 macOS 上通过语音与屏幕理解实现 computer use 自动化操作的问题。",
-    "summary_zh": "macOS 语音与屏幕 Agent，可接入任意模型，通过语音指令操作电脑。",
+    "problem": "让用户用语音和屏幕上下文直接驱动桌面操作，并支持自选模型与本地模型，避免绑定单一厂商。",
+    "summary_zh": "macOS 语音与屏幕代理，可接入任意模型，边说边执行鼠标键盘操作。",
     "tech_stack": [
       "Python",
       "Swift",
       "SwiftUI",
-      "MCP",
-      "macOS"
+      "MCP"
     ],
     "use_cases": [
-      "语音控制电脑操作",
-      "屏幕理解与点击自动化",
-      "多模型接入的桌面 Agent"
+      "语音控制桌面应用",
+      "屏幕理解与自动点击",
+      "多模型代理接入",
+      "本地模型离线使用"
     ]
   }
 }
