@@ -1,25 +1,26 @@
 {
-  "cached_at": "2026-12-17T13:45:55+08:00",
+  "cached_at": "2026-12-18T13:14:20+08:00",
   "full_name": "walidboulanouar/freefall",
   "model": "deepseek-v4-flash",
-  "repo_pushed_at": "2026-12-16T21:40:52Z",
+  "repo_pushed_at": "2026-12-18T03:17:15Z",
   "schema_version": 1,
   "static": {
     "category": "Coding Agent",
-    "maturity": "experimental",
-    "problem": "让用户用语音和屏幕上下文直接驱动桌面操作，并支持自选模型与本地模型，避免绑定单一厂商。",
-    "summary_zh": "macOS 语音与屏幕代理，可接入任意模型，边说边执行鼠标键盘操作。",
+    "maturity": "growing",
+    "problem": "让用户用语音或屏幕指令驱动桌面自动化，并避免绑定单一模型或闭源方案。",
+    "summary_zh": "开源语音+屏幕桌面代理，可接任意模型，在 macOS/Windows/Linux 上执行点击与操作。",
     "tech_stack": [
       "Python",
       "Swift",
       "SwiftUI",
-      "MCP"
+      "MCP",
+      "Ollama"
     ],
     "use_cases": [
       "语音控制桌面应用",
       "屏幕理解与自动点击",
-      "多模型代理接入",
-      "本地模型离线使用"
+      "接入自有或本地模型",
+      "MCP 工具调用"
     ]
   }
 }

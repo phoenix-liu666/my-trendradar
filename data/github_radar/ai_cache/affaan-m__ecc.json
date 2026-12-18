@@ -1,26 +1,29 @@
 {
-  "cached_at": "2026-12-17T13:45:55+08:00",
+  "cached_at": "2026-12-18T13:14:20+08:00",
   "full_name": "affaan-m/ECC",
   "model": "deepseek-v4-flash",
-  "repo_pushed_at": "2026-12-16T02:51:03Z",
+  "repo_pushed_at": "2026-12-17T16:35:03Z",
   "schema_version": 1,
   "static": {
     "category": "Coding Agent",
     "maturity": "growing",
-    "problem": "为多种编码代理提供统一的技能、记忆、安全与研究优先开发能力，提升代理执行效果。",
-    "summary_zh": "面向 Claude Code、Codex 等代理的 harness 性能优化系统，含技能、记忆与安全。",
+    "problem": "为多种编码代理提供统一的技能、记忆、安全与研究优先开发增强。",
+    "summary_zh": "面向 Claude Code、Codex、OpenCode 等的 agent harness 性能优化系统，含技能、记忆与安全。",
     "tech_stack": [
       "JavaScript",
       "TypeScript",
       "Python",
-      "Shell",
-      "MCP"
+      "Go",
+      "MCP",
+      "Claude Code",
+      "Codex",
+      "OpenCode"
     ],
     "use_cases": [
-      "编码代理技能管理",
-      "代理记忆与安全加固",
-      "多代理工具链统一",
-      "开发者效率提升"
+      "增强编码代理能力",
+      "管理代理记忆与技能",
+      "代理安全防护",
+      "跨代理工具链集成"
     ]
   }
 }

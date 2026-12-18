@@ -1,26 +1,29 @@
 {
-  "cached_at": "2026-12-17T13:45:55+08:00",
+  "cached_at": "2026-12-18T13:14:20+08:00",
   "full_name": "NousResearch/hermes-agent",
   "model": "deepseek-v4-flash",
-  "repo_pushed_at": "2026-12-17T05:43:47Z",
+  "repo_pushed_at": "2026-12-18T05:08:40Z",
   "schema_version": 1,
   "static": {
     "category": "Coding Agent",
     "maturity": "growing",
-    "problem": "提供可跨终端与消息平台运行、能自我积累技能和记忆的通用代理，并支持任意模型。",
-    "summary_zh": "Nous Research 的自改进 AI 代理，具备技能学习、记忆与多平台接入能力。",
+    "problem": "提供可跨平台运行、能积累技能与记忆并支持多模型的自改进代理。",
+    "summary_zh": "Nous Research 的自改进 AI Agent，具备学习闭环、记忆、多平台网关与子代理并行能力。",
     "tech_stack": [
       "Python",
+      "Claude Code",
+      "Codex",
       "Docker",
       "SSH",
-      "Telegram",
-      "Discord"
+      "Modal",
+      "Daytona"
     ],
     "use_cases": [
-      "跨平台个人代理",
+      "跨平台代理网关",
+      "自主技能创建与记忆",
       "定时自动化任务",
-      "子代理并行工作",
-      "轨迹数据生成"
+      "子代理并行工作流",
+      "轨迹生成用于训练"
     ]
   }
 }

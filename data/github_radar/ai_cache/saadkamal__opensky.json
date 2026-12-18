@@ -1,25 +1,26 @@
 {
-  "cached_at": "2026-12-17T13:45:55+08:00",
+  "cached_at": "2026-12-18T13:14:20+08:00",
   "full_name": "saadkamal/opensky",
   "model": "deepseek-v4-flash",
-  "repo_pushed_at": "2026-12-17T05:31:18Z",
+  "repo_pushed_at": "2026-12-18T01:23:30Z",
   "schema_version": 1,
   "static": {
     "category": "Coding Agent",
-    "maturity": "experimental",
-    "problem": "让用户通过语音或文本控制桌面应用与操作，并支持离线本地模型运行。",
-    "summary_zh": "跨平台开源桌面代理，支持语音或文本控制桌面，可接 ChatGPT、Gemini 或本地模型。",
+    "maturity": "growing",
+    "problem": "提供可离线或自带密钥的桌面语音/文本自动化，替代闭源桌面代理。",
+    "summary_zh": "开源桌面代理，用语音或文本控制 macOS/Windows/Linux，可接 ChatGPT、Gemini 或本地 Ollama。",
     "tech_stack": [
       "JavaScript",
       "Electron",
       "Ollama",
-      "Whisper"
+      "Whisper",
+      "Gemini Live"
     ],
     "use_cases": [
-      "语音控制桌面",
-      "跨窗口自动化操作",
-      "离线本地模型运行",
-      "多语言语音交互"
+      "语音打开应用与点击",
+      "跨窗口文本输入",
+      "本地离线语音控制",
+      "桌面自动化脚本"
     ]
   }
 }

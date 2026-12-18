@@ -1,24 +1,26 @@
 {
-  "cached_at": "2026-12-17T13:45:55+08:00",
+  "cached_at": "2026-12-18T13:14:20+08:00",
   "full_name": "INK-Q/agy-fast",
   "model": "deepseek-v4-flash",
-  "repo_pushed_at": "2026-12-16T13:41:03Z",
+  "repo_pushed_at": "2026-12-18T05:08:51Z",
   "schema_version": 1,
   "static": {
     "category": "LLM Infrastructure",
     "maturity": "growing",
-    "problem": "解决编码 Agent 高频搜索与多文件编辑导致的延迟、token 配额与上传流量开销。",
-    "summary_zh": "面向 Google Antigravity 的本地 MCP 加速插件，减少 LLM 轮次与 token 消耗。",
+    "problem": "编码 Agent 高频搜索与多文件编辑导致轮次多、token 消耗高、延迟大；该项目以本地批量调用与工作区快照降低开销，且不修改客户端。",
+    "summary_zh": "面向 Google Antigravity 的本地 MCP 加速插件，通过批量本地调用减少 LLM 轮次、token 配额与上传流量。",
     "tech_stack": [
       "TypeScript",
+      "Node.js",
       "MCP",
-      "Node.js"
+      "Google Antigravity",
+      "Gemini"
     ],
     "use_cases": [
-      "Antigravity 编码加速",
-      "token 配额优化",
-      "批量多文件编辑",
-      "构建与测试批处理"
+      "降低 Antigravity 编码 Agent 的 token 与延迟开销",
+      "批量搜索与多语言符号大纲",
+      "原子化多文件编辑",
+      "构建与测试检查批处理"
     ]
   }
 }

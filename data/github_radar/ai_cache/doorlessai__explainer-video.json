@@ -1,0 +1,29 @@
+{
+  "cached_at": "2026-12-18T13:14:20+08:00",
+  "full_name": "doorlessai/explainer-video",
+  "model": "deepseek-v4-flash",
+  "repo_pushed_at": "2026-12-17T12:02:51Z",
+  "schema_version": 1,
+  "static": {
+    "category": "Other",
+    "maturity": "growing",
+    "problem": "AI 视频模型成本高且文字图表易出错；该项目用确定性代码模板生成解说视频，避免幻觉并降低费用。",
+    "summary_zh": "用纯 Three.js 与 Canvas 代码复刻 100+ 热门 YouTube 解说视频风格，供编码 Agent 生成 1080p 视频。",
+    "tech_stack": [
+      "Three.js",
+      "WebGL",
+      "Canvas",
+      "HTML",
+      "MCP",
+      "Claude Code",
+      "Codex",
+      "Cursor"
+    ],
+    "use_cases": [
+      "用编码 Agent 生成解说类视频",
+      "复刻 Vox、Kurzgesagt 等视觉风格",
+      "SaaS 产品发布与 CLI 演示视频",
+      "数据可视化动画"
+    ]
+  }
+}

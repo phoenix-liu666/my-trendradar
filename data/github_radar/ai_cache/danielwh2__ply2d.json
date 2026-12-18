@@ -1,0 +1,29 @@
+{
+  "cached_at": "2026-12-18T13:14:20+08:00",
+  "full_name": "danielwh2/ply2d",
+  "model": "deepseek-v4-flash",
+  "repo_pushed_at": "2026-12-17T23:12:35Z",
+  "schema_version": 1,
+  "static": {
+    "category": "Other",
+    "maturity": "growing",
+    "problem": "在无 WebGL 环境下渲染伪 3D 像素精灵较困难；该项目用纯 2D canvas 实现精灵堆叠渲染，并提供多格式导入与引擎适配。",
+    "summary_zh": "零 WebGL 的 2.5D 像素风渲染引擎，支持模型导入、React 组件、引擎适配器与编码 Agent 技能。",
+    "tech_stack": [
+      "TypeScript",
+      "Canvas",
+      "React",
+      "Godot",
+      "Phaser",
+      "Unity",
+      "glTF",
+      "Aseprite"
+    ],
+    "use_cases": [
+      "在无 WebGL 环境渲染 2.5D 像素精灵",
+      "导入 glb、obj、vox、aseprite 模型",
+      "接入 React、Godot、Phaser、Unity 项目",
+      "用编码 Agent 技能辅助像素风游戏开发"
+    ]
+  }
+}
