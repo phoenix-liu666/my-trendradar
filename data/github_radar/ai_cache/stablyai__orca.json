@@ -1,14 +1,14 @@
 {
-  "cached_at": "2026-12-18T13:14:20+08:00",
+  "cached_at": "2026-12-19T13:03:15+08:00",
   "full_name": "stablyai/orca",
   "model": "deepseek-v4-flash",
-  "repo_pushed_at": "2026-12-18T05:13:17Z",
+  "repo_pushed_at": "2026-12-19T05:01:43Z",
   "schema_version": 1,
   "static": {
     "category": "Coding Agent",
     "maturity": "growing",
-    "problem": "解决多代理并行编排、跨机器运行与人工介入审查的问题。",
-    "summary_zh": "在桌面/移动端编排 Claude Code、Codex 等代理的 Agent IDE，支持多机与远程运行。",
+    "problem": "解决多个编码代理并行协作、跨机器运行和结果审阅的问题，让用户用自己的订阅运行代理集群。",
+    "summary_zh": "面向 Claude Code、Codex 等代理的编排 IDE，支持多代理并行与远程运行。",
     "tech_stack": [
       "TypeScript",
       "Claude Code",
@@ -18,9 +18,9 @@
     ],
     "use_cases": [
       "多代理并行编排",
-      "Slack/手机触发修复任务",
-      "远程 SSH 或云端运行代理",
-      "审查 AI 生成的 diff"
+      "远程或云端运行代理",
+      "移动端接收代理通知",
+      "审阅 AI 生成的代码差异"
     ]
   }
 }

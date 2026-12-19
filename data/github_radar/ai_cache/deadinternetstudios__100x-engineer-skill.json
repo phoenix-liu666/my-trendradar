@@ -1,29 +1,29 @@
 {
-  "cached_at": "2026-12-18T13:14:20+08:00",
+  "cached_at": "2026-12-19T13:03:15+08:00",
   "full_name": "DeadInternetStudios/100x-engineer-skill",
   "model": "deepseek-v4-flash",
-  "repo_pushed_at": "2026-12-18T00:07:47Z",
+  "repo_pushed_at": "2026-12-18T21:54:24Z",
   "schema_version": 1,
   "static": {
     "category": "Coding Agent",
     "maturity": "growing",
-    "problem": "编码 Agent 常声称任务完成但实际功能不可用；该项目通过规划、构建、试跑与形式化验证的闭环，让 Agent 持续迭代直到功能真正可用。",
-    "summary_zh": "面向编码 Agent 的技能包，用形式化验证与属性测试把提示词变成可验证的生产级代码。",
+    "problem": "编码 Agent 常声称任务完成但功能实际不可用；该项目通过规划、构建、验证与形式化方法提升交付可靠性。",
+    "summary_zh": "面向编码 Agent 的 Skill，强调形式化验证与属性测试，让 Agent 交付可验证的代码。",
     "tech_stack": [
       "JavaScript",
       "Node.js",
       "Claude Code",
       "Codex",
       "Cursor",
-      "Windsurf",
       "formal verification",
       "property-based testing"
     ],
     "use_cases": [
-      "为 Claude Code/Codex 安装技能以提升代码交付质量",
-      "在编码 Agent 工作流中引入形式化验证",
-      "对生成代码做属性测试与模型检查",
-      "代码审查与验证自动化"
+      "编码 Agent 任务规划与验证",
+      "AI 代码审查",
+      "形式化验证工作流",
+      "属性测试生成",
+      "提升 Agent 交付质量"
     ]
   }
 }

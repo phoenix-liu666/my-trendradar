@@ -1,25 +1,29 @@
 {
-  "cached_at": "2026-12-17T13:45:55+08:00",
+  "cached_at": "2026-12-19T13:03:15+08:00",
   "full_name": "qianyiai/KuroCat",
   "model": "deepseek-v4-flash",
-  "repo_pushed_at": "2026-12-16T13:37:34Z",
+  "repo_pushed_at": "2026-12-18T14:40:33Z",
   "schema_version": 1,
   "static": {
     "category": "Productivity",
     "maturity": "growing",
-    "problem": "为开发者提供桌面宠物式交互与 AI Agent 任务进度可视化，并支持 OBS 透明直播。",
-    "summary_zh": "KuroCat 是开源 3D/2D 桌面打字猫与 AI 编程伴侣，内置 MCP 任务联动。",
+    "problem": "桌面宠物类工具多为娱乐向且缺少与编码 Agent 的联动；该项目在桌面宠物基础上接入 MCP 展示 Agent 任务进度。",
+    "summary_zh": "Rust/Tauri 打造的跨平台 3D 桌面打字猫与 AI 编程伴侣，内置 MCP 任务联动。",
     "tech_stack": [
       "Rust",
       "Tauri",
       "TypeScript",
-      "MCP"
+      "MCP",
+      "Claude Code",
+      "Codex",
+      "Android"
     ],
     "use_cases": [
       "桌面打字可视化",
-      "AI Agent 进度展示",
-      "OBS 直播叠加",
-      "桌面宠物与皮肤扩展"
+      "AI Agent 任务进度展示",
+      "OBS 直播叠加层",
+      "桌面宠物与皮肤定制",
+      "密码输入隐私遮挡"
     ]
   }
 }

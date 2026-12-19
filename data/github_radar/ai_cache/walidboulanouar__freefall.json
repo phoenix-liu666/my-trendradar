@@ -1,14 +1,14 @@
 {
-  "cached_at": "2026-12-18T13:14:20+08:00",
+  "cached_at": "2026-12-19T13:03:15+08:00",
   "full_name": "walidboulanouar/freefall",
   "model": "deepseek-v4-flash",
-  "repo_pushed_at": "2026-12-18T03:17:15Z",
+  "repo_pushed_at": "2026-12-18T07:10:27Z",
   "schema_version": 1,
   "static": {
     "category": "Coding Agent",
-    "maturity": "growing",
-    "problem": "让用户用语音或屏幕指令驱动桌面自动化，并避免绑定单一模型或闭源方案。",
-    "summary_zh": "开源语音+屏幕桌面代理，可接任意模型，在 macOS/Windows/Linux 上执行点击与操作。",
+    "maturity": "experimental",
+    "problem": "让用户用语音直接操作桌面应用，并支持接入 OpenAI、Anthropic、Gemini 或本地模型，避免绑定单一厂商。",
+    "summary_zh": "macOS 语音与屏幕代理，可接入任意模型，通过语音控制桌面操作。",
     "tech_stack": [
       "Python",
       "Swift",
@@ -19,8 +19,8 @@
     "use_cases": [
       "语音控制桌面应用",
       "屏幕理解与自动点击",
-      "接入自有或本地模型",
-      "MCP 工具调用"
+      "接入本地或云端大模型",
+      "macOS 桌面自动化"
     ]
   }
 }

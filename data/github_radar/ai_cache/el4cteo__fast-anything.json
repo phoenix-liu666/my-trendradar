@@ -1,29 +1,29 @@
 {
-  "cached_at": "2026-12-18T13:14:20+08:00",
+  "cached_at": "2026-12-19T13:03:15+08:00",
   "full_name": "EL4CTEO/fast-anything",
   "model": "deepseek-v4-flash",
-  "repo_pushed_at": "2026-12-18T01:22:47Z",
+  "repo_pushed_at": "2026-12-19T00:08:31Z",
   "schema_version": 1,
   "static": {
     "category": "Developer Tool",
     "maturity": "growing",
-    "problem": "定位并修复代码中少数慢路径成本高；该项目自动剖析、在隔离副本中尝试改动，并用基准对比证明时间与内存收益后再应用补丁。",
-    "summary_zh": "给编码 Agent 用的性能优化工具：剖析慢命令、在私有副本中试改并验证耗时与内存收益。",
+    "problem": "性能优化缺少可复现的验证手段；该项目自动剖析、在隔离副本中试改并量化时间收益与内存代价。",
+    "summary_zh": "定位性能瓶颈、在私有副本中测试修复并给出耗时与内存对比的 CLI/MCP 工具。",
     "tech_stack": [
       "Rust",
       "TypeScript",
       "Node.js",
-      "Python",
       "MCP",
-      "napi-rs",
-      "pyo3",
-      "profiler"
+      "CLI",
+      "Claude Code",
+      "Codex"
     ],
     "use_cases": [
-      "为慢命令自动定位性能瓶颈",
-      "让编码 Agent 通过 MCP 调用性能优化流程",
-      "跨语言性能移植与对比（如重写为 Rust）",
-      "在应用补丁前验证性能与内存收益"
+      "性能瓶颈定位",
+      "性能回归测试",
+      "Agent 驱动的代码优化",
+      "多语言函数剖析",
+      "补丁收益验证"
     ]
   }
 }
