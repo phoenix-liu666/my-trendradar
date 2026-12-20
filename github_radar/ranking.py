@@ -37,7 +37,7 @@ from typing import Dict, Iterable, List, Optional, Tuple
 
 from .history import StarDelta
 from .models import RepoRecord
-from .timeutils import age_in_days
+from .timeutils import age_in_days, shift_date_str
 
 # 基础权重（总和为 1.0，实际使用时按可用指标重新归一化）
 WEIGHTS: Dict[str, float] = {
@@ -164,6 +164,40 @@ def trending_score(rank: Optional[int], max_rank: int) -> Optional[float]:
 # 排名
 # ----------------------------------------------------------------------
 @dataclass
+class PeriodStats:
+    """整期覆盖与实际可比的星数区间，不能把部分观测当作 15 天净增。"""
+
+    start: str
+    end: str
+    seen_days: int
+    last_seen: str
+    trending_days: int
+    change: Optional[int] = None
+    change_start: str = ""
+    change_end: str = ""
+    coverage_days: int = 0
+
+    @property
+    def full_change(self) -> Optional[int]:
+        if self.change_start == shift_date_str(self.start, -1) and self.change_end == self.end:
+            return self.change
+        return None
+
+    def facts(self) -> dict:
+        data = {
+            "period_start": self.start, "period_end": self.end,
+            "seen_days": self.seen_days, "last_seen": self.last_seen,
+            "trending_days": self.trending_days, "coverage_days": self.coverage_days,
+        }
+        if self.full_change is not None:
+            data["delta_15d"] = self.full_change
+        elif self.change is not None:
+            data.update(observed_delta=self.change, observed_from=self.change_start,
+                        observed_until=self.change_end)
+        return data
+
+
+@dataclass
 class ScoredRepo:
     """带评分与增量的仓库"""
 
@@ -175,6 +209,7 @@ class ScoredRepo:
     age_days: Optional[float] = None
     rising_speed: Optional[float] = None
     rising_speed_estimated: bool = False
+    period: Optional[PeriodStats] = None
 
     @property
     def full_name(self) -> str:

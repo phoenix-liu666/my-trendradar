@@ -72,34 +72,24 @@
 
 ## 🛰️ GitHub Daily Radar
 
-> 本 Fork 在 TrendRadar 之外新增的独立功能，与原有的新闻 / RSS 推送互不影响。
+本功能独立于 TrendRadar 的新闻和 RSS 推送。每天采集 GitHub 项目，**每 15 个自然日发一封汇总邮件**，跨月、跨年都按北京时间连续计算。
 
-每天早上把 GitHub 上「正在变热」的项目送到邮箱：自动收集候选仓库、维护每日 Star 快照，
-用快照差值算出真实的 24h / 7d 增长，再按 Heat Score 排出 Top20。
+从上次成功发送的日报次日计第 1 天。比如 12 月 20 日收到最后一封日报，首期为 12 月 21 日至 1 月 4 日，下一期为 1 月 5 日至 19 日。全新安装从第一份快照开始计数。普通采集日不调用 DeepSeek。
 
-### 功能
-
-- 🔥 **Hot Today Top20**：当天综合热度最高的 20 个仓库
-- 🌱 **New & Rising Top10**：30 天内创建、正在快速涨星的新项目
-- 📈 **Star 历史快照**：每天一份 JSON 提交回仓库，天然积累出增长曲线数据
-- 📧 **HTML 邮件日报**：移动端友好，安卓 QQ 邮箱可直接阅读，附纯文本 fallback
-- ☁️ **全部跑在 GitHub Actions**：电脑关机也照常工作，不需要服务器、数据库或任何付费服务
-- 🤖 **AI Intelligence（可选）**：DeepSeek 中文解读、项目分类、技术栈、
-  🎯 For You 个性化推荐、📡 每日技术趋势总结 —— 详见 [AI Intelligence](#ai-intelligence)
-
-邮件结构：
+邮件保留 HTML 和纯文本两种格式。开启 AI 后增加下列标有 AI 的栏目，配置见 [AI Intelligence](#ai-intelligence)。
 
 ```text
-🛰️ GitHub Daily Radar
-📡 今日 GitHub 技术信号      ← AI
+🛰️ GitHub Radar · 15 天汇总
+本期概览
+📡 本期 GitHub 技术信号      ← AI
 🎯 For You Top10             ← AI
-🔥 Hot Today Top20
+🔥 Hot 15 Days Top20
 🌱 New & Rising Top10
 📊 AI 使用情况               ← AI
 📌 数据说明
 ```
 
-不开 AI 时，三个 AI 区块整块隐藏，日报就是原来的样子。
+取本期所有日快照的并集，按仓库全名忽略大小写去重。每天按原公式独立评分，本期热度取仓库入选各日的均值。即使项目已下榜也能进入本期排名。数据不全时邮件列出实际覆盖天数。15 天净增使用本期末与上期末的 Star 差值，缺任一端时单列实际观测日期与变化。24h 和 7d 指标截至项目最后采集日。
 
 ### 数据源
 
@@ -111,11 +101,11 @@
 
 去重后每天约 50~100 个候选仓库，整个流程只消耗几次 API 请求。
 Trending 页面上的 `stars today` 只作为辅助信息记录，**不会**被当成 24h 增长使用。
-若 Trending 改版导致解析失败，会记 warning 并继续用 API 候选生成日报。
+若 Trending 改版导致解析失败，会记 warning 并继续用 API 候选生成汇总。
 
 ### Top20 / New & Rising 的含义
 
-**🔥 Hot Today Top20** = Heat Score 最高的 20 个仓库。Heat Score 是 0~100 的可解释分数：
+**🔥 Hot 15 Days Top20** = Heat Score 最高的 20 个仓库。Heat Score 是 0~100 的可解释分数：
 
 | 维度 | 权重 | 说明 |
 | --- | --- | --- |
@@ -130,7 +120,7 @@ Star 类指标先做 `log1p()` 压缩，再在当日候选池内做 min-max 归�
 这也是首日没有增量数据时仍能公平排序的原因。
 
 **🌱 New & Rising Top10** = 创建时间 ≤ 30 天、Star ≥ 50 的项目，按成长速度（★/天）排序。
-有历史数据时用真实 24h 增量；没有时用 `总 Star / 项目年龄` 估算，报告中会标注「估算」。
+有可比数据时用实际观测区间的平均日增；没有时用 `总 Star / 项目年龄` 估算，报告中会标注「估算」。
 
 ### Star 增量怎么算
 
@@ -143,20 +133,20 @@ average_daily_growth_7d = delta_stars_7d / 7
 只用**精确日期**的快照。如果某天 workflow 没跑成功，第二天的 24h 增量会显示 `—`，
 而不是拿前天的数据冒充 24 小时增长。缺数据就显示 `—`，绝不用总 Star 假装成增量。
 
-- **第 1 天**：还没有任何历史快照，24h / 7d 都显示 `—`，日报会写明「首次运行，24h/7d Star 增长将在积累历史数据后启用。」
+- **第 1 天**：还没有任何历史快照，24h / 7d 都显示 `—`，汇总会写明「首次运行，24h/7d Star 增长将在积累历史数据后启用。」
 - **第 2 天**：开始有 24h 增长
 - **第 8 天起**：开始有完整的 7d 增长与 7 日平均日增
 
 <h3 id="ai-intelligence">AI Intelligence</h3>
 
 用 **DeepSeek V4 Flash** 把「GitHub 排行榜」升级成「GitHub 技术情报系统」。
-**默认关闭**，不配置就完全不会调用 AI，日报和以前一模一样。
+**默认关闭**，不配置就完全不会调用 AI，汇总和以前一模一样。
 
 #### AI 增强了什么
 
 | 位置 | 增强内容 |
 | --- | --- |
-| 📡 今日 GitHub 技术信号 | 一句话主线判断 + 最多 5 条信号 + 升温方向 + 明日关注 |
+| 📡 本期 GitHub 技术信号 | 一句话主线判断 + 最多 5 条信号 + 升温方向 + 明日关注 |
 | 🎯 For You Top10 | 按 Personal Score 排序的个性化推荐，含「为什么与你相关」「推荐动作」 |
 | 🔥 Hot20 / 🌱 Rising10 | 每个项目追加：中文一句话、分类、为什么值得关注、推荐动作 |
 | 📊 AI 使用情况 | 模型、分析仓库数、仓库缓存命中、请求数、Token（含缓存命中/未命中）、预估费用 |
@@ -205,14 +195,14 @@ created_at / pushed_at / Heat Score）。只能确认「涨得快、排名靠前
 
 #### 失败自动降级
 
-DeepSeek 挂了不影响你收日报 —— 这是硬性要求：
+DeepSeek 挂了不影响你收汇总 —— 这是硬性要求：
 
 | 情况 | 结果 |
 | --- | --- |
 | API Key 缺失 / 超时 / 429 / 5xx / 返回的不是 JSON | 该批次退回基础数据 |
-| 部分 batch 失败 | 部分增强日报，其余项目显示基础条目 |
-| 全部 batch 失败 | **原始基础日报照常发送** |
-| 趋势总结失败 | 那一块显示「AI 趋势总结今日不可用」，邮件照发 |
+| 部分 batch 失败 | 部分增强汇总，其余项目显示基础条目 |
+| 全部 batch 失败 | **原始基础汇总照常发送** |
+| 趋势总结失败 | 那一块显示「AI 趋势总结本期不可用」，邮件照发 |
 
 snapshot、历史、Heat Score、榜单、邮件、幂等状态、git commit **全都不受影响**，
 workflow 也不会因为 AI 失败而变红。
@@ -239,14 +229,14 @@ workflow 也不会因为 AI 失败而变红。
 
 #### 成本控制
 
-每天的调用量有硬上限，不会因为某天候选变多就失控：
+每期的调用量有硬上限，不会因为某天候选变多就失控：
 
 | 限制 | 默认值 | 说明 |
 | --- | --- | --- |
-| AI repo limit | **30** | 每天最多分析 30 个 unique repositories（仓库变量 `RADAR_AI_REPO_LIMIT` 可调） |
+| AI repo limit | **30** | 每期最多分析 30 个 unique repositories（仓库变量 `RADAR_AI_REPO_LIMIT` 可调） |
 | README 长度 | 6000 字符 | 超出截断；且**只给最终 AI 候选**读 README，不会给 100 个候选全读 |
 | batch 大小 | 6（≤8） | 30 个仓库 = 5 次请求，不是 30 次 |
-| 每日请求数 | 通常 ≤7 | 5 次仓库分析 + 1 次趋势总结 |
+| 每期请求数 | 通常 ≤7 | 5 次仓库分析 + 1 次趋势总结 |
 | JSON 重试 | ≤1 次 | 第二次还不是合法 JSON 就退回基础数据 |
 | 输入总字符 | 120,000 | `GITHUB_RADAR_AI_MAX_INPUT_CHARS`，达到上限就停止后续批次 |
 | Thinking | **明确关闭** | 请求体固定带 `"thinking": {"type": "disabled"}`，不依赖模型默认行为 |
@@ -280,7 +270,7 @@ estimated_cost = cache_hit_tokens   / 1,000,000 × 0.02
 └─ 缓存未命中：22,431
 输出 Tokens：11,283
 总 Tokens：93,714
-预估今日费用：约 ¥0.0462（预估）
+预估本期费用：约 ¥0.0462（预估）
 ```
 
 > ⚠️ **关于价格**
@@ -305,14 +295,14 @@ DEEPSEEK_OUTPUT_PRICE_PER_1M=2.00
 `data/github_radar/ai_cache/` 缓存**相对静态**的字段（中文一句话、解决什么问题、分类、
 技术栈、应用场景、成熟度），随快照一起提交回仓库，所以第二天还能命中：
 
-- 缓存命中的仓库**不再读 README**，也不让模型重复产出静态字段，只算当日上下文
-- `why_hot` / `relevance_score` / `PersonalScore` **绝不缓存** —— 它们属于每天的上下文
+- 缓存命中的仓库**不再读 README**，也不让模型重复产出静态字段，只算本期上下文
+- `why_hot` / `relevance_score` / `PersonalScore` **绝不缓存** —— 它们属于各期独立的上下文
 - 失效条件：仓库 `pushed_at` 变化、超过 7 天 TTL、schema 版本变化
 - 缓存损坏一律 fail-open（当作没有缓存，重新分析），绝不会因此报错
 
-`data/github_radar/ai_cache/daily/YYYY-MM-DD.json` 另存当天已经算好的 AI 结果：
+`data/github_radar/ai_cache/digest/daily/YYYY-MM-DD.json` 另存本期已生成的 AI 结果：
 4 次兜底 cron 里的第 2~4 次直接复用它，**一次 API 都不会重复调用**，
-这也是「每天最多 30 个 unique repositories」能真正成立的原因（`force_run` 会重算）。
+这也是「每期最多 30 个 unique repositories」能真正成立的原因（`force_run` 会重算）。
 
 #### README 是不可信输入
 
@@ -327,23 +317,9 @@ README 是任何人都能写的内容，因此被当成**数据**而不是指令
 
 每天 **北京时间 08:17 / 08:37 / 08:57 / 09:17** 各触发一次，共 4 次。
 
-为什么要 4 次？GitHub 官方明确说明 `schedule` 在平台高负载时**可能被延迟、甚至直接丢弃**
-（2026-08-23 08:10 那次就完全没有产生 workflow run）。一天只留一个触发机会，
-意味着平台一抖动当天的日报就彻底没了，所以排了 4 次兜底。
+每天保留 4 次兜底触发，按 `data/github_radar/state/YYYY-MM-DD.json` 判断当天是否已完成。非发送日只采集一次（`email=not_due`）。到期后发信成功才推进周期。失败时复用正式快照和本期 AI 结果，跨日重试仍补发原期，后续周期不漂移。若长期停机跨过多期，仅恢复最近一个到期窗口。
 
-重复触发**不会**重复发信 —— 每天有一份幂等状态文件
-`data/github_radar/state/YYYY-MM-DD.json`，记录 `snapshot_completed` / `email_sent` /
-`completed_at`：
-
-| 当天已有状态 | 后续触发的行为 |
-| --- | --- |
-| 快照 ✅ + 邮件 ✅ | 直接正常退出（`status=skipped`），不重复发送、不重复采集 |
-| 快照 ✅ + 邮件 ❌ | 继续补发邮件，且**不覆盖**当天已有的正式快照 |
-| 快照 ❌ | 完整重跑 |
-
-判断「今天是否已经发过信」只看状态里的 `email_sent`，**不会**用「快照文件是否存在」推断 ——
-否则邮件失败的那天永远补不上。状态文件缺失或损坏时一律按「今天什么都没做」处理：
-宁可多发一封，也不要因为一个坏掉的小文件让当天彻底收不到日报。
+手动调试可用 `--no-email` 预览最近 15 天，`--force-run` 会忽略周期并立即重发，成功后从次日重新计数。旧的单日入口保留为 `--daily`，自动任务不使用此参数。
 
 对应 `.github/workflows/github-radar.yml` 里的 4 条 `cron` + `timezone: "Asia/Shanghai"`。
 `timezone` 是 GitHub Actions 现已支持的官方字段，可以直接写北京时间、不必手工换算 UTC；
@@ -355,10 +331,10 @@ Asia/Shanghai 不实行夏令时，全年恒为 UTC+8。定时任务只在**默�
 
 | 开关 | 默认 | 说明 |
 | --- | --- | --- |
-| `强制运行`（`force_run`） | 关 | 保持关闭时，手动运行同样遵守每日幂等（当天已发过就跳过）；确实要重跑并**重复发一封**时才勾选 |
+| `强制运行`（`force_run`） | 关 | 默认遵守周期和每日幂等；确实要重跑并**重复发一封**时才勾选 |
 | `只跑数据、不发邮件` | 关 | 调试用 |
 | `不把快照提交回仓库` | 关 | 调试用 |
-| `跳过 AI`（`skip_ai`） | 关 | 完全跳过 DeepSeek，只出基础日报，用来验证旧功能 |
+| `跳过 AI`（`skip_ai`） | 关 | 完全跳过 DeepSeek，只出基础汇总，用来验证旧功能 |
 
 **在本地**（只需要 `requests`，不需要配置邮箱）：
 
@@ -376,7 +352,7 @@ python -m github_radar --date 2026-08-22 --no-email        # 指定日期
 python -m github_radar --top 30 --new-top 15 --no-email    # 调整榜单长度
 python -m github_radar --force-run                         # 忽略当天状态，强制重跑一遍
 python -m github_radar --no-state --no-email               # 完全不读写状态文件（关闭幂等）
-python -m github_radar --no-email --skip-ai                # 跳过 DeepSeek，只出基础日报
+python -m github_radar --no-email --skip-ai                # 跳过 DeepSeek，只出基础汇总
 ```
 
 跑测试（不访问网络、不消耗任何 AI 配额）：
@@ -409,7 +385,7 @@ python -m unittest discover -s tests -t .
 | --- | --- | --- | --- |
 | `RADAR_AI_ENABLED` | 未设置 = 关 | 设为 `true` 才启用 AI | `GITHUB_RADAR_AI_ENABLED` |
 | `DEEPSEEK_MODEL` | `deepseek-v4-flash` | 换模型时改这里 | `DEEPSEEK_MODEL` |
-| `RADAR_AI_REPO_LIMIT` | `30` | 每天最多分析多少个仓库 | `GITHUB_RADAR_AI_REPO_LIMIT` |
+| `RADAR_AI_REPO_LIMIT` | `30` | 每期最多分析多少个仓库 | `GITHUB_RADAR_AI_REPO_LIMIT` |
 
 全部不配置也能正常跑（代码内部有默认值）。
 
@@ -431,8 +407,9 @@ data/github_radar/YYYY-MM-DD.json            每日 Star 快照（自动提交�
 data/github_radar/latest.json                最新一天的副本，便于快速查看
 data/github_radar/state/YYYY-MM-DD.json      当天运行状态（幂等用，几百字节，同样提交回仓库）
 data/github_radar/ai_cache/<owner>__<repo>.json   AI 静态分析缓存（7 天 TTL，30 天后清理）
-data/github_radar/ai_cache/daily/YYYY-MM-DD.json  当天已算好的 AI 结果（供兜底触发复用）
-output/github_radar/YYYY-MM-DD.html          当天 HTML 日报（不提交，仅本地/Actions 产物）
+data/github_radar/ai_cache/digest/daily/YYYY-MM-DD.json  期末 AI 结果，供补发复用
+data/github_radar/ai_cache/daily/YYYY-MM-DD.json  单日兼容模式的 AI 结果（供兜底触发复用）
+output/github_radar/YYYY-MM-DD.html          本期 HTML 汇总（不提交，仅本地/Actions 产物）
 output/github_radar/YYYY-MM-DD.txt           纯文本版
 ```
 
@@ -460,23 +437,24 @@ github_radar/            独立模块（与 trendradar/ 解耦，运行只依赖
 ├── github_api.py        GitHub REST API 客户端（重试 / 限流 / 容错）
 ├── trending.py          Trending 页面抓取与解析
 ├── history.py           每日快照读写、保留策略、Star 增量
-├── state.py             每日运行状态（幂等：一天最多一封日报、一个正式快照）
+├── digest.py            15 天周期、跨日去重、热度与增长汇总
+├── state.py             每日快照、发信状态与报告截止日
 ├── ranking.py           Heat Score 与榜单筛选（AI 绝不参与）
-├── report.py            HTML 邮件日报 + 纯文本 fallback
+├── report.py            HTML 邮件汇总 + 纯文本 fallback
 ├── mailer.py            SMTP 适配器（复用 TrendRadar 的服务商识别表）
 ├── cli.py               命令行入口
 └── ai/                  AI Intelligence（可选，失败自动降级）
     ├── config.py        环境变量 → AIConfig（独立开关 GITHUB_RADAR_AI_ENABLED）
     ├── profile.py       兴趣画像加载 + deterministic keyword score
-    ├── selector.py      AI 候选选择（优先级 + 每天最多 30 个）
+    ├── selector.py      AI 候选选择（优先级 + 每期最多 30 个）
     ├── readme.py        README 获取与截断（只给最终候选）
     ├── prompts.py       prompt 构造 + prompt injection 防御
     ├── client.py        DeepSeek 客户端（thinking disabled / 重试 / usage）
     ├── schemas.py       输出校验、消毒、幻觉控制
     ├── analyzer.py      批量分析编排（5~8 个/批）
-    ├── cache.py         静态字段缓存 + 当日结果复用
+    ├── cache.py         静态字段缓存 + 本期结果复用
     ├── scoring.py       Personal Score + For You Top10
-    ├── synthesis.py     每日趋势总结
+    ├── synthesis.py     本期趋势总结
     ├── pricing.py       价格表与费用估算
     ├── result.py        报告层使用的结果对象
     └── pipeline.py      AI 总入口（永远不抛异常）

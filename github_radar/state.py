@@ -84,6 +84,7 @@ class DailyState:
     runs: int = 0
     last_run_at: Optional[str] = None
     last_status: str = ""
+    digest_end: Optional[str] = None  # 跨日补发时不同于实际发信日
 
     # ------------------------------------------------------------------
     # 查询
@@ -161,6 +162,7 @@ class DailyState:
             "runs": self.runs,
             "last_run_at": self.last_run_at,
             "last_status": self.last_status,
+            "digest_end": self.digest_end,
         }
 
     @classmethod
@@ -183,6 +185,7 @@ class DailyState:
             runs=_as_int(payload.get("runs")),
             last_run_at=_as_str(payload.get("last_run_at")),
             last_status=_as_str(payload.get("last_status")) or "",
+            digest_end=_as_str(payload.get("digest_end")),
         )
 
 

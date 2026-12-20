@@ -2,7 +2,7 @@ name: GitHub Daily Radar
 
 # ════════════════════════════════════════════════════════════════════════
 # 每天自动发现 GitHub 热门 / 快速增长项目，维护 Star 历史快照，
-# 生成 Top20 日报并推送到邮箱。
+# 每日保存候选快照，每 15 个自然日推送一封 Top20 汇总。
 #
 # 与 TrendRadar 原有的 "Get Hot News" (crawler.yml) 完全独立：
 # 互不影响，单独启用/停用。
@@ -17,10 +17,11 @@ on:
     # GitHub 官方文档明确说明：schedule 事件在平台高负载时**可能被延迟，
     # 甚至直接丢弃**（"may be delayed or dropped"）。
     # 2026-08-23 08:10 那次就完全没有产生 workflow run。
-    # 一天只有一个触发机会 = 那天的日报直接没了，所以改成 4 次。
+    # 一天只有一个触发机会 = 那天的快照可能缺失，所以改成 4 次。
     #
     # 重复触发不会重复发信：github_radar 有每日幂等状态
     # （data/github_radar/state/YYYY-MM-DD.json，见 github_radar/state.py）
+    #   - 非发送日只采集，无需生成报告或调用 AI，后续触发直接跳过
     #   - 快照 + 邮件都成功 → 后面 3 次直接正常退出（status=skipped）
     #   - 快照成功但邮件失败 → 后面几次继续补发邮件，且不覆盖当天快照
     #
@@ -45,7 +46,7 @@ on:
   workflow_dispatch:
     inputs:
       force_run:
-        description: "强制运行：忽略当天已完成状态，重跑并**重复发送**邮件（不勾选则同样遵守每日幂等）"
+        description: "强制运行：立即发送最近 15 天汇总并重新计算周期，可能重复发信（默认遵守周期）"
         type: boolean
         default: false
       skip_email:
@@ -57,7 +58,7 @@ on:
         type: boolean
         default: false
       skip_ai:
-        description: "完全跳过 DeepSeek AI 增强，只出基础日报（用于验证旧功能）"
+        description: "完全跳过 DeepSeek AI 增强，只出基础汇总（用于验证旧功能）"
         type: boolean
         default: false
 
@@ -106,7 +107,7 @@ jobs:
           EMAIL_SMTP_PORT: ${{ secrets.EMAIL_SMTP_PORT }}
           # ── AI Intelligence（DeepSeek V4 Flash）──────────────────────
           # 全部可以不配置：
-          #   RADAR_AI_ENABLED 未设为 true → AI 关闭，基础日报照常发送
+          #   RADAR_AI_ENABLED 未设为 true → AI 关闭，基础汇总照常发送
           #   设了 true 但没有 DEEPSEEK_API_KEY  → 只 warning，AI 本次禁用，
           #                                        workflow **不会失败**
           #   其余变量未配置                     → 代码内部使用默认值
@@ -147,7 +148,7 @@ jobs:
 
           # 手动勾选 skip_ai 才会跳过 AI；自动 schedule 一律按环境变量配置决定
           if [ "${{ inputs.skip_ai }}" = "true" ]; then
-            echo "::notice::skip_ai：本次完全跳过 DeepSeek，只出基础日报"
+            echo "::notice::skip_ai：本次完全跳过 DeepSeek，只出基础汇总"
             ARGS="${ARGS} --skip-ai"
           fi
 
@@ -234,14 +235,16 @@ jobs:
             echo "| 快照日期 | ${{ steps.radar.outputs.snapshot_date || '-' }} |"
             echo "| 候选仓库数 | ${{ steps.radar.outputs.repo_count || '-' }} |"
             echo "| 快照 | ${{ steps.radar.outputs.snapshot || '-' }} |"
+            echo "| 汇总到期日 | ${{ steps.radar.outputs.due_date || '-' }} |"
             echo "| 邮件 | ${{ steps.radar.outputs.email || '-' }} |"
             echo "| AI | ${{ steps.radar.outputs.ai || '-' }} |"
             echo "| AI Tokens | ${{ steps.radar.outputs.ai_tokens || '-' }} |"
             echo "| 当日完成时间 | ${{ steps.radar.outputs.completed_at || '-' }} |"
             echo ""
+            echo "邮件为 not_due 表示当天只采集，未到 15 天发送日。"
             echo "状态含义：\`ok\` 本次完成 · \`skipped\` 当天已完成、兜底触发正常退出 ·"
             echo "\`email_failed\` 快照已存、邮件待下次兜底补发 · \`failed\` 采集失败"
             echo ""
             echo "AI 含义：\`ok\` 全部成功 · \`partial\` 部分批次失败（其余项目显示基础数据）·"
-            echo "\`failed\` AI 全部失败（自动退回基础日报）· \`disabled\` 未启用或 skip_ai"
+            echo "\`failed\` AI 全部失败（自动退回基础汇总）· \`disabled\` 未启用或 skip_ai"
           } >> "$GITHUB_STEP_SUMMARY"

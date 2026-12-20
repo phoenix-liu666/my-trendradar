@@ -88,6 +88,10 @@ LEN_SIGNAL = 120
 # 中英两套写法都认，模型用哪种都能对上。
 EVIDENCE_KEYS: Dict[str, Sequence[str]] = {
     "stars": ("stars", "star", "星标", "总星"),
+    "delta_15d": ("delta_15d", "15 日", "15天", "15 天"),
+    "observed_delta": ("observed_delta", "观测期"),
+    "seen_days": ("seen_days", "入选天数"),
+    "trending_days": ("trending_days", "上榜天数"),
     "delta_24h": ("delta_24h", "24h", "24 小时", "日增"),
     "delta_7d": ("delta_7d", "7d", "7 日", "7日", "周增"),
     "trending_rank": ("trending_rank", "trending", "趋势榜", "排名"),

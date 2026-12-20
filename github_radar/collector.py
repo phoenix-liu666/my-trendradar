@@ -28,7 +28,7 @@ from .models import (
     RepoRecord,
     dedupe_records,
 )
-from .timeutils import DEFAULT_TIMEZONE, age_in_days, now, shift_date_str
+from .timeutils import DEFAULT_TIMEZONE, age_in_days, now, parse_github_time, shift_date_str
 from .trending import collect_trending
 
 # --- 默认参数 -----------------------------------------------------------
@@ -55,6 +55,7 @@ class CollectionResult:
     trending_ok: bool = False
     search_ok: bool = False
     warnings: List[str] = field(default_factory=list)
+    collection_date: str = ""
 
     @property
     def api_candidate_count(self) -> int:
@@ -68,8 +69,9 @@ class CollectionResult:
     def new_repo_count(self, *, max_age_days: int = DEFAULT_NEW_WINDOW_DAYS) -> int:
         """候选池中「新项目」数量（创建时间在窗口内）"""
         count = 0
+        reference = parse_github_time(self.collection_date)
         for record in self.repositories:
-            age = age_in_days(record.created_at)
+            age = age_in_days(record.created_at, reference)
             if age is not None and age <= max_age_days:
                 count += 1
         return count
@@ -139,7 +141,7 @@ def collect_candidates(
     Returns:
         CollectionResult
     """
-    result = CollectionResult()
+    result = CollectionResult(collection_date=today)
 
     # ---------- A. GitHub Trending ----------
     collector = trending_collector or collect_trending

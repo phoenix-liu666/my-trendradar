@@ -86,7 +86,7 @@ def responder(names_by_call=None, *, synthesis=True):
     """
     def handler(url, payload):
         text = "\n".join(str(m.get("content") or "") for m in payload.get("messages", []))
-        if "今天 GitHub Daily Radar 的结构化汇总" in text or "hot_today" in text:
+        if "今天 GitHub Daily Radar 的结构化汇总" in text or "hot_today" in text or "hot_15d" in text:
             if not synthesis:
                 return error_response(500)
             return chat_response(synthesis_payload(), prompt_tokens=800, completion_tokens=120)
@@ -382,6 +382,7 @@ class CliIntegrationTest(unittest.TestCase):
             search_ok=True,
         )
         args = [
+            "--daily",  # 原单日兼容模式，15 天周期单独测试
             "--date", date,
             "--timezone", "Asia/Shanghai",
             "--data-dir", str(self.data_dir),

@@ -71,6 +71,20 @@ class ReportSummary:
     matched_7d: int = 0
     history_days: int = 0
     notes: List[str] = field(default_factory=list)
+    period_days: int = 0
+    matched_15d: int = 0
+
+    @property
+    def label(self) -> str:
+        return "本期" if self.period_days else "今日"
+
+    @property
+    def hot_label(self) -> str:
+        return "Hot 15 Days" if self.period_days else "Hot Today"
+
+    @property
+    def title(self) -> str:
+        return "GitHub Radar · 15 天汇总" if self.period_days else "GitHub Daily Radar"
 
 
 @dataclass
@@ -157,7 +171,7 @@ def delta_color(value: Optional[int]) -> str:
     return COLOR_MUTED
 
 
-def build_subject(date: str, top_count: int) -> str:
+def build_subject(date: str, top_count: int, *, digest: bool = False) -> str:
     """
     邮件主题
 
@@ -165,7 +179,8 @@ def build_subject(date: str, top_count: int) -> str:
         >>> build_subject("2026-08-22", 20)
         '🔥 GitHub Daily Radar | 2026-08-22 | Top20'
     """
-    return f"🔥 GitHub Daily Radar | {date} | Top{top_count}"
+    title = "GitHub Radar · 15 天汇总" if digest else "GitHub Daily Radar"
+    return f"🔥 {title} | {date} | Top{top_count}"
 
 
 # ----------------------------------------------------------------------
@@ -173,6 +188,15 @@ def build_subject(date: str, top_count: int) -> str:
 # ----------------------------------------------------------------------
 def _overview_rows(summary: ReportSummary) -> List[str]:
     """今日概览的条目（HTML 与纯文本共用文案）"""
+    if summary.period_days:
+        return [
+            f"快照覆盖：{summary.period_days}/15 天",
+            f"候选仓库数量（去重）：{summary.candidate_count}",
+            f"进入过 Trending 的仓库：{summary.trending_count}",
+            f"新项目数量（采集时创建不超过 {summary.new_window_days} 天）：{summary.new_repo_count}",
+            f"可比仓库：15 天 {summary.matched_15d} 个，7 天 {summary.matched_7d} 个，"
+            f"24 小时 {summary.matched_24h} 个",
+        ]
     history_24h = (
         f"是（{summary.matched_24h} 个仓库可比）" if summary.has_24h_history else "否（暂无昨日快照）"
     )
@@ -234,6 +258,25 @@ def _render_ai_block(analysis: Optional[RepoAnalysis]) -> str:
     )
 
 
+def _period_line(item: ScoredRepo) -> str:
+    period = item.period
+    if not period:
+        return ""
+    parts = [f"入选 {period.seen_days} 天", f"最后采集 {period.last_seen}"]
+    if period.trending_days:
+        parts.append(f"Trending {period.trending_days} 天，最高 #{item.record.trending_rank}")
+    parts.append(f"15 天净增 {fmt_delta(period.full_change)}")
+    if period.full_change is None and period.change is not None:
+        parts.append(f"{period.change_start} 至 {period.change_end} 变化 {fmt_delta(period.change)}")
+    return " · ".join(parts)
+
+
+PERIOD_NOTES = [
+    "热度为入选各日 Heat Score 的平均值，沿用原有权重。成长速度按可比区间的日均涨幅计算。",
+    "15 天净增对比上期末和本期末。总 Stars、24h、7d 均截至该项目最后采集日，缺少基准显示 —。",
+]
+
+
 def _render_repo_card(
     item: ScoredRepo,
     rank: int,
@@ -273,7 +316,9 @@ def _render_repo_card(
         f" &nbsp;·&nbsp; Forks: {esc(fmt_int(record.forks))}"
         f" &nbsp;·&nbsp; Heat Score: <strong style=\"color:{COLOR_TEXT};\">{esc(fmt_float(item.score))}</strong>"
     )
-    if record.trending_rank:
+    if item.period:
+        meta_line += "<br>" + esc(_period_line(item))
+    elif record.trending_rank:
         meta_line += f" &nbsp;·&nbsp; Trending #{int(record.trending_rank)}"
 
     return f"""
@@ -355,7 +400,7 @@ def _render_section(
     </tr>"""
 
 
-def _signal_lines(ai: AIReportData) -> List[str]:
+def _signal_lines(ai: AIReportData, label: str = "今日") -> List[str]:
     """📡 今日 GitHub 技术信号 的条目（HTML 与纯文本共用）"""
     if not ai.synthesis_available:
         return []
@@ -364,23 +409,23 @@ def _signal_lines(ai: AIReportData) -> List[str]:
     if synthesis.rising_categories:
         lines.append("升温方向：" + "、".join(synthesis.rising_categories))
     if synthesis.watch_tomorrow:
-        lines.append("明日关注：" + "、".join(synthesis.watch_tomorrow))
+        lines.append(("下期关注：" if label == "本期" else "明日关注：") + "、".join(synthesis.watch_tomorrow))
     return lines
 
 
-def _render_signals_section(ai: Optional[AIReportData]) -> str:
+def _render_signals_section(ai: Optional[AIReportData], label: str = "今日") -> str:
     """📡 今日 GitHub 技术信号（synthesis 失败时显示「不可用」，绝不阻断邮件）"""
     if ai is None or not ai.should_render:
         return ""
 
     if ai.synthesis_available:
-        headline = ai.synthesis.headline or "今日趋势总结"
+        headline = ai.synthesis.headline or f"{label}趋势总结"
         items = "".join(
-            f'<li style="margin:4px 0;">{esc(line)}</li>' for line in _signal_lines(ai)
+            f'<li style="margin:4px 0;">{esc(line)}</li>' for line in _signal_lines(ai, label)
         )
         body = (
             f'<div style="font-size:15px;font-weight:600;color:{COLOR_TEXT};'
-            f'line-height:1.6;">今日主线：{esc(headline)}</div>'
+            f'line-height:1.6;">{label}主线：{esc(headline)}</div>'
             + (
                 f'<ul style="margin:10px 0 0 0;padding-left:18px;font-size:14px;'
                 f'color:{COLOR_TEXT};line-height:1.7;">{items}</ul>'
@@ -391,13 +436,13 @@ def _render_signals_section(ai: Optional[AIReportData]) -> str:
     else:
         body = (
             f'<div style="font-size:14px;color:{COLOR_MUTED};line-height:1.6;">'
-            f"{esc(SYNTHESIS_UNAVAILABLE_TEXT)}</div>"
+            f"{esc(SYNTHESIS_UNAVAILABLE_TEXT.replace('今日', label))}</div>"
         )
 
     return f"""
     <tr>
       <td style="padding:24px 0 12px 0;font-size:18px;font-weight:600;color:{COLOR_TEXT};
-                 font-family:{FONT_STACK};">📡 今日 GitHub 技术信号</td>
+                 font-family:{FONT_STACK};">📡 {label} GitHub 技术信号</td>
     </tr>
     <tr>
       <td>
@@ -483,7 +528,7 @@ def _render_for_you_card(entry: ForYouEntry, rank: int) -> str:
       </tr>"""
 
 
-def _render_for_you_section(ai: Optional[AIReportData]) -> str:
+def _render_for_you_section(ai: Optional[AIReportData], label: str = "今日") -> str:
     """🎯 For You Top10"""
     if ai is None or not ai.should_render:
         return ""
@@ -499,7 +544,7 @@ def _render_for_you_section(ai: Optional[AIReportData]) -> str:
         <td style="padding:0 0 12px 0;">
           <div style="background-color:{COLOR_CARD_BG};border:1px dashed {COLOR_BORDER};
                       border-radius:8px;padding:16px;font-size:14px;color:{COLOR_MUTED};
-                      font-family:{FONT_STACK};">今日暂无 AI 个性化推荐（AI 分析不可用或没有匹配项目）。</div>
+                      font-family:{FONT_STACK};">{label}暂无 AI 个性化推荐（AI 分析不可用或没有匹配项目）。</div>
         </td>
       </tr>"""
 
@@ -518,7 +563,7 @@ def _render_for_you_section(ai: Optional[AIReportData]) -> str:
     </tr>"""
 
 
-def _usage_rows(ai: AIReportData) -> List[tuple]:
+def _usage_rows(ai: AIReportData, label: str = "今日") -> List[tuple]:
     """
     📊 AI 使用情况 的条目（HTML 与纯文本共用）
 
@@ -544,20 +589,21 @@ def _usage_rows(ai: AIReportData) -> List[tuple]:
     if usage.failed_requests:
         rows.append(("失败请求", str(usage.failed_requests)))
     if ai.cost is not None:
-        rows.append(("预估今日费用", ai.cost.format_total()))
+        rows.append((f"预估{label}费用", ai.cost.format_total()))
     if ai.reused:
-        rows.append(("说明", "本次直接复用当天已生成的 AI 结果，未新增 API 调用"))
+        when = "本期" if label == "本期" else "当天"
+        rows.append(("说明", f"本次直接复用{when}已生成的 AI 结果，未新增 API 调用"))
     return rows
 
 
-def _render_ai_usage_section(ai: Optional[AIReportData]) -> str:
+def _render_ai_usage_section(ai: Optional[AIReportData], label: str = "今日") -> str:
     """📊 AI 使用情况"""
     if ai is None or not ai.should_render:
         return ""
 
     items = "".join(
         f'<li style="margin:4px 0;">{esc(label)}：{esc(value)}</li>'
-        for label, value in _usage_rows(ai)
+        for label, value in _usage_rows(ai, label)
     )
     return f"""
     <tr>
@@ -625,24 +671,24 @@ def render_html(context: ReportContext) -> str:
           <ul style="margin:0;padding-left:18px;">{note_items}</ul>
         </div>"""
 
-    signals_section = _render_signals_section(context.ai)
-    for_you_section = _render_for_you_section(context.ai)
+    signals_section = _render_signals_section(context.ai, summary.label)
+    for_you_section = _render_for_you_section(context.ai, summary.label)
     hot_section = _render_section(
-        f"🔥 Hot Today Top{len(context.hot) or 20}",
+        f"🔥 {summary.hot_label} Top{len(context.hot) or 20}",
         context.hot,
-        empty_text="今日没有可用的候选仓库。",
+        empty_text=f"{summary.label}没有可用的候选仓库。",
         context=context,
     )
     new_section = _render_section(
         f"🌱 New & Rising Top{len(context.new_rising) or 10}",
         context.new_rising,
         empty_text=(
-            f"今日没有符合条件的新项目（{summary.new_window_days} 天内创建且已有一定 Star）。"
+            f"{summary.label}没有符合条件的新项目（{summary.new_window_days} 天内创建且已有一定 Star）。"
         ),
         show_speed=True,
         context=context,
     )
-    ai_usage_section = _render_ai_usage_section(context.ai)
+    ai_usage_section = _render_ai_usage_section(context.ai, summary.label)
 
     explain = [
         "24h / 7d Star 增长来自每日快照的差值（不是 GitHub 页面上的 stars today）。",
@@ -652,6 +698,8 @@ def render_html(context: ReportContext) -> str:
         "而是对可用指标重新归一化。",
         "数据来源：GitHub Trending 页面 + GitHub REST API 搜索。",
     ]
+    if summary.period_days:
+        explain = PERIOD_NOTES + explain[2:]
     explain.extend(_ai_explain_lines(context.ai))
     explain_items = "".join(
         f'<li style="margin:4px 0;">{esc(line)}</li>' for line in explain
@@ -662,7 +710,7 @@ def render_html(context: ReportContext) -> str:
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>GitHub Daily Radar {esc(summary.date)}</title>
+<title>{summary.title} {esc(summary.date)}</title>
 </head>
 <body style="margin:0;padding:0;background-color:{COLOR_PAGE_BG};">
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"
@@ -673,7 +721,7 @@ def render_html(context: ReportContext) -> str:
              style="max-width:640px;width:100%;">
         <tr>
           <td style="padding:4px 0 0 0;font-size:22px;font-weight:700;color:{COLOR_TEXT};
-                     font-family:{FONT_STACK};">🛰️ GitHub Daily Radar</td>
+                     font-family:{FONT_STACK};">🛰️ {summary.title}</td>
         </tr>
         <tr>
           <td style="padding:4px 0 0 0;font-size:14px;color:{COLOR_MUTED};font-family:{FONT_STACK};">
@@ -687,7 +735,7 @@ def render_html(context: ReportContext) -> str:
                           border-radius:8px;width:100%;">
               <tr>
                 <td style="padding:14px 16px;font-family:{FONT_STACK};">
-                  <div style="font-size:16px;font-weight:600;color:{COLOR_TEXT};">今日概览</div>
+                  <div style="font-size:16px;font-weight:600;color:{COLOR_TEXT};">{summary.label}概览</div>
                   <ul style="margin:8px 0 0 0;padding-left:18px;font-size:14px;
                              color:{COLOR_TEXT};line-height:1.6;">{overview_items}</ul>
                   {notes_html}
@@ -752,6 +800,8 @@ def _render_text_item(
     if show_speed and item.rising_speed is not None:
         suffix = "（估算）" if item.rising_speed_estimated else ""
         lines.append(f"    成长速度: {fmt_float(item.rising_speed)} ★/天{suffix}")
+    if item.period:
+        lines.append(f"    {_period_line(item)}")
     lines.append(f"    {record.display_description}")
     for label, value in _ai_lines(analysis):
         lines.append(f"    {label}: {value}")
@@ -777,11 +827,12 @@ def _render_text_for_you(entry: ForYouEntry, rank: int) -> str:
 def render_text(context: ReportContext) -> str:
     """渲染纯文本 fallback（用于不支持 HTML 的邮件客户端）"""
     summary = context.summary
+    label = summary.label
     lines: List[str] = [
-        "GitHub Daily Radar",
+        summary.title,
         summary.date,
         "",
-        "今日概览",
+        f"{label}概览",
         "-" * 40,
     ]
     lines.extend(f"- {row}" for row in _overview_rows(summary))
@@ -793,12 +844,12 @@ def render_text(context: ReportContext) -> str:
     ai = context.ai if context.ai_enabled else None
 
     if ai is not None:
-        lines.extend(["", "📡 今日 GitHub 技术信号", "-" * 40])
+        lines.extend(["", f"📡 {label} GitHub 技术信号", "-" * 40])
         if ai.synthesis_available:
-            lines.append(f"今日主线：{ai.synthesis.headline}")
-            lines.extend(f"• {line}" for line in _signal_lines(ai))
+            lines.append(f"{label}主线：{ai.synthesis.headline}")
+            lines.extend(f"• {line}" for line in _signal_lines(ai, label))
         else:
-            lines.append(SYNTHESIS_UNAVAILABLE_TEXT)
+            lines.append(SYNTHESIS_UNAVAILABLE_TEXT.replace("今日", label))
 
         lines.extend(["", f"🎯 For You Top{len(ai.for_you) or 10}", "-" * 40])
         if ai.has_for_you:
@@ -806,15 +857,15 @@ def render_text(context: ReportContext) -> str:
                 lines.append(_render_text_for_you(entry, index))
                 lines.append("")
         else:
-            lines.extend(["今日暂无 AI 个性化推荐（AI 分析不可用或没有匹配项目）。", ""])
+            lines.extend([f"{label}暂无 AI 个性化推荐（AI 分析不可用或没有匹配项目）。", ""])
 
-    lines.extend(["", f"🔥 Hot Today Top{len(context.hot) or 20}", "-" * 40])
+    lines.extend(["", f"🔥 {summary.hot_label} Top{len(context.hot) or 20}", "-" * 40])
     if context.hot:
         for index, item in enumerate(context.hot, 1):
             lines.append(_render_text_item(item, index, analysis=context.analysis_for(item)))
             lines.append("")
     else:
-        lines.extend(["今日没有可用的候选仓库。", ""])
+        lines.extend([f"{label}没有可用的候选仓库。", ""])
 
     lines.extend([f"🌱 New & Rising Top{len(context.new_rising) or 10}", "-" * 40])
     if context.new_rising:
@@ -828,14 +879,14 @@ def render_text(context: ReportContext) -> str:
     else:
         lines.extend(
             [
-                f"今日没有符合条件的新项目（{summary.new_window_days} 天内创建且已有一定 Star）。",
+                f"{summary.label}没有符合条件的新项目（{summary.new_window_days} 天内创建且已有一定 Star）。",
                 "",
             ]
         )
 
     if ai is not None:
         lines.extend(["📊 AI 使用情况", "-" * 40])
-        lines.extend(f"{label}：{value}" for label, value in _usage_rows(ai))
+        lines.extend(f"{label}：{value}" for label, value in _usage_rows(ai, label))
         lines.append("费用按 DeepSeek 当前官方定价本地估算，仅供参考，不代表最终账单。")
         lines.append("")
 
@@ -843,8 +894,10 @@ def render_text(context: ReportContext) -> str:
         [
             "数据说明",
             "-" * 40,
-            "24h / 7d Star 增长来自每日快照差值，不是 GitHub 页面的 stars today。",
-            "缺少对应日期快照时显示 —，不会用总 Star 冒充增量。",
+            *(PERIOD_NOTES if summary.period_days else [
+                "24h / 7d Star 增长来自每日快照差值，不是 GitHub 页面的 stars today。",
+                "缺少对应日期快照时显示 —，不会用总 Star 冒充增量。",
+            ]),
             "Heat Score = 24h增长45% + 7日均增20% + Trending排名15% + 新鲜度10% + 总Star10%，",
             "缺失指标会对剩余指标重新归一化，而不是按 0 惩罚。",
         ]

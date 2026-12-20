@@ -45,6 +45,8 @@ def _repo_summary(
         entry["stars"] = item.record.stars
     if item.delta.delta_stars_24h is not None:
         entry["delta_24h"] = item.delta.delta_stars_24h
+    if item.period:
+        entry.update(item.period.facts())
     if item.record.language:
         entry["language"] = item.record.language
     if analysis is not None:
@@ -88,6 +90,14 @@ def build_summary_payload(
     }
 
     # 类别分布：让模型能看出「哪一类今天扎堆」，而不是靠单个项目下结论
+    first = hot[0] if hot else rising[0] if rising else for_you[0].scored if for_you else None
+    if first and first.period:
+        period = first.period
+        payload["period"] = {"start": period.start, "end": period.end, "coverage_days": period.coverage_days}
+        payload["hot_15d"] = payload.pop("hot_today")
+        for row, entry in zip(payload["for_you"], for_you):
+            if entry.scored.period:
+                row.update(entry.scored.period.facts())
     distribution: Dict[str, int] = {}
     for analysis in analyses.values():
         distribution[analysis.category] = distribution.get(analysis.category, 0) + 1

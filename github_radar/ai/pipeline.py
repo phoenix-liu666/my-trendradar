@@ -104,7 +104,9 @@ def run_ai_enhancement(
     log(config.describe())
 
     cache_dir = default_cache_dir(data_dir)
-    daily_store = DailyResultStore(cache_dir)
+    is_digest = bool(scored and scored[0].period)
+    # 同一日期旧日报的趋势总结不能当成整期分析复用。仓库静态缓存仍然共享。
+    daily_store = DailyResultStore(cache_dir / "digest" if is_digest else cache_dir)
 
     # ---------- 0. 当天已经算过就直接复用 ----------
     #
@@ -127,7 +129,7 @@ def run_ai_enhancement(
                 usage=usage,
                 env=env,
                 reused=True,
-                notes=[] if synthesis else ["AI 趋势总结今日不可用。"],
+                notes=[] if synthesis else ["AI 趋势总结本期不可用。" if is_digest else "AI 趋势总结今日不可用。"],
                 status=STATUS_OK if synthesis else STATUS_PARTIAL,
             )
 
@@ -150,7 +152,7 @@ def run_ai_enhancement(
             usage=AIUsage(),
             env=env,
             reused=False,
-            notes=["今日没有符合条件的 AI 候选仓库。"],
+            notes=["没有符合条件的 AI 候选仓库。"],
             status=STATUS_FAILED,
         )
 
@@ -219,6 +221,8 @@ def run_ai_enhancement(
     # ---------- 8. 统计 + 缓存落盘 ----------
     usage = _collect_usage(client, cache_hits=cache.stats.hits, analyzed=len(outcome.analyses))
 
+    if is_digest:
+        notes = [note.replace("今日", "本期").replace("基础日报", "基础汇总") for note in notes]
     if outcome.analyses:
         daily_store.save(
             date,

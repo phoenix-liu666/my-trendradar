@@ -4,13 +4,14 @@ GitHub Daily Radar 命令行入口
 
 用法::
 
-    python -m github_radar                 # 完整流程（采集 → 快照 → 报告 → 邮件）
+    python -m github_radar                 # 每日采集，到期生成 15 天汇总并发信
     python -m github_radar --no-email      # 本地测试：不发邮件
     python -m github_radar --force-run     # 忽略当天状态，强制重跑一遍
-    python -m github_radar --skip-ai       # 跳过 DeepSeek 增强，只出基础日报
+    python -m github_radar --skip-ai       # 跳过 DeepSeek 增强，只出基础汇总
     python -m github_radar --date 2026-08-22 --no-email --no-snapshot
 
 每日幂等（配合 workflow 的 4 次兜底 cron，见 ``state.py``）：
+    - 非发送日只保存快照，到期后汇总连续 15 天，成功发信后推进周期
     - 当天「快照完成 + 邮件已发」 → 直接正常退出，退出码 0，status=skipped
     - 当天「快照完成但邮件失败」 → 继续重试邮件，且**不覆盖**当天已有的正式快照
 
@@ -34,6 +35,7 @@ from .collector import (
     collect_candidates,
     summarize_sources,
 )
+from .digest import DAYS, build_digest, next_due
 from .github_api import GitHubAPIClient
 from .history import (
     DEFAULT_DATA_DIR,
@@ -119,9 +121,10 @@ def build_parser() -> argparse.ArgumentParser:
     """构造命令行参数解析器"""
     parser = argparse.ArgumentParser(
         prog="python -m github_radar",
-        description="GitHub Daily Radar - 每日 GitHub 热门/快速增长项目日报",
+        description="GitHub Daily Radar - 每日采集，每 15 天发送一次 GitHub 热门/快速增长项目汇总",
     )
     parser.add_argument("--version", action="version", version=f"GitHub Daily Radar {__version__}")
+    parser.add_argument("--daily", action="store_true", help="使用旧版单日模式（仅用于兼容和调试）")
     parser.add_argument("--date", default="", help="指定日期 YYYY-MM-DD（默认取配置时区的今天）")
     parser.add_argument("--timezone", default="", help="时区名（默认读取 config/config.yaml）")
     parser.add_argument("--data-dir", default="", help=f"快照目录（默认 {DEFAULT_DATA_DIR}）")
@@ -176,7 +179,7 @@ def build_parser() -> argparse.ArgumentParser:
     parser.add_argument(
         "--skip-ai",
         action="store_true",
-        help="完全跳过 DeepSeek AI 增强（只出基础日报，便于验证旧功能）",
+        help="完全跳过 DeepSeek AI 增强（只出基础汇总，便于验证旧功能）",
     )
     parser.add_argument(
         "--token",
@@ -230,7 +233,7 @@ def main(argv: Optional[List[str]] = None) -> int:
     # ---------- 0. 每日幂等检查（必须在任何网络请求之前） ----------
     #
     # workflow 每天排了 4 次兜底 cron（GitHub 的 schedule 会延迟甚至丢弃），
-    # 这里保证「日报每天最多一封、快照每天只有一个正式版本」。
+    # 非发送日完成快照即可跳过，发送日还需邮件成功。
     data_dir = _resolve_path(args.data_dir, DEFAULT_DATA_DIR)
     store = SnapshotStore(data_dir)
     state_store = StateStore(
@@ -239,7 +242,14 @@ def main(argv: Optional[List[str]] = None) -> int:
     use_state = not args.no_state
     state = state_store.load(date) if use_state else DailyState(date=date)
     state.timezone = timezone
-    wants_email = not args.no_email
+    due = date
+    if not args.daily and use_state and not args.force_run:
+        due = next_due(date, store, state_store)
+    if not args.daily and 0 < args.retention_days < DAYS + 6:
+        args.retention_days = DAYS + 6  # 第一天计算 7d 所需的最早快照
+    collecting_only = date < due and not args.no_email
+    wants_email = not args.no_email and not collecting_only
+    report_end = date if args.no_email else due
 
     if use_state:
         log(state.describe())
@@ -247,7 +257,7 @@ def main(argv: Optional[List[str]] = None) -> int:
         log("daily state disabled (--no-state)")
 
     if use_state and not args.force_run and state.should_skip(needs_email=wants_email):
-        log(f"{date} 今日任务已完成（快照 + 邮件），本次触发正常退出，不重复发送。")
+        log(f"{date} 今日任务已完成，本次触发正常退出，不重复发送。")
         log("需要重跑：手动运行 workflow 并勾选 force_run，或本地加 --force-run。")
         _write_github_output(
             {
@@ -255,6 +265,7 @@ def main(argv: Optional[List[str]] = None) -> int:
                 "snapshot_date": date,
                 "snapshot": "kept",
                 "email": "already_sent" if state.email_sent else "skipped",
+                "due_date": due,
                 "completed_at": state.completed_at or "",
             }
         )
@@ -273,7 +284,7 @@ def main(argv: Optional[List[str]] = None) -> int:
         state.last_status = run_status
         if use_state:
             state_store.save(state)
-        payload = {"status": run_status, "snapshot_date": date}
+        payload = {"status": run_status, "snapshot_date": date, "due_date": due}
         payload.update(outputs)
         _write_github_output(payload)
         return exit_code
@@ -323,6 +334,7 @@ def main(argv: Optional[List[str]] = None) -> int:
                 generated_at=timestamp,
                 timezone=timezone,
                 write_latest=not args.no_latest,
+                include_metadata=not args.daily,
             )
             log(f"snapshot saved: {snapshot_path} ({len(records)} repositories)")
             snapshot_status = "written"
@@ -335,14 +347,33 @@ def main(argv: Optional[List[str]] = None) -> int:
     if use_state:
         state_store.prune(args.retention_days, date)
 
-    # ---------- 3. 历史与增量 ----------
-    yesterday_repos, week_ago_repos, status = load_history(store, date, records)
-    log(status.describe())
-    deltas = compute_deltas(records, yesterday_repos, week_ago_repos)
+    if collecting_only:
+        log(f"仅采集快照，下次汇总日期 {due}")
+        if not state.snapshot_completed:
+            return finish("failed", EXIT_FAILED, {"snapshot": snapshot_status})
+        return finish("ok", EXIT_OK, {
+            "snapshot": snapshot_status, "email": "not_due",
+            "repo_count": str(len(records)), "ai": "not_due",
+        })
+
+    # ---------- 3. 计算原有每日指标，汇总整个周期 ----------
+    digest = None
+    if args.daily:
+        yesterday, week_ago, status = load_history(store, date, records)
+        scored = rank_repositories(records, compute_deltas(records, yesterday, week_ago),
+                                   reference_time=generated_at)
+    else:
+        # 补发时读取同一份正式快照，不把补发日或重复触发时的新数据混入本期。
+        live = report_end == date and (snapshot_status != "kept" or args.force_run)
+        digest = build_digest(store, report_end, current=records if live else None,
+                              generated_at=generated_at)
+        scored = digest.scored
+        if not scored:
+            error(f"{digest.start} 至 {digest.end} 无可用快照，暂不发信")
+            return finish("failed", EXIT_FAILED, {"snapshot": snapshot_status})
+        log(f"digest: {digest.start} ~ {digest.end}, {digest.coverage}/{DAYS} days")
 
     # ---------- 4. 排名 ----------
-    log("ranking...")
-    scored = rank_repositories(records, deltas, reference_time=generated_at)
     hot = select_hot_today(scored, top_n=args.top)
     new_rising = select_new_and_rising(
         scored,
@@ -350,7 +381,7 @@ def main(argv: Optional[List[str]] = None) -> int:
         min_stars=args.new_min_stars,
         top_n=args.new_top,
     )
-    log(f"hot today: {len(hot)} | new & rising: {len(new_rising)}")
+    log(f"hot: {len(hot)} | new & rising: {len(new_rising)}")
 
     # ---------- 4.5 AI 增强（可选，失败必须降级） ----------
     #
@@ -363,7 +394,7 @@ def main(argv: Optional[List[str]] = None) -> int:
         env=env,
         skip_ai=args.skip_ai,
         data_dir=data_dir,
-        date=date,
+        date=report_end,
         github_client=client,
         force=args.force_run,
         now_iso=timestamp,
@@ -371,36 +402,48 @@ def main(argv: Optional[List[str]] = None) -> int:
 
     # ---------- 5. 报告 ----------
     notes: List[str] = []
-    if status.is_first_run:
-        notes.append(FIRST_RUN_NOTICE)
-    elif not status.has_week_ago:
-        notes.append("7 日 Star 增长需要连续运行 7 天后才会显示。")
-    if not collection.trending_ok:
-        notes.append("本次未能获取 GitHub Trending 数据，榜单仅基于 GitHub API 候选。")
-    if not collection.search_ok:
-        notes.append("本次 GitHub Search API 不可用，榜单仅基于 Trending 候选。")
-    if client.rate_limited:
-        notes.append("本次运行触发了 GitHub API 限流，部分仓库数据可能不完整。")
-
-    summary = ReportSummary(
-        date=date,
-        generated_at_display=generated_at.strftime("%Y-%m-%d %H:%M"),
-        candidate_count=len(records),
-        trending_count=collection.trending_count,
-        new_repo_count=collection.new_repo_count(max_age_days=args.new_window_days),
-        new_window_days=args.new_window_days,
-        has_24h_history=status.has_yesterday,
-        has_7d_history=status.has_week_ago,
-        matched_24h=status.matched_24h,
-        matched_7d=status.matched_7d,
-        history_days=status.available_days,
-        notes=notes,
-    )
+    if digest:
+        if digest.coverage < DAYS:
+            notes.append(f"本期有 {DAYS - digest.coverage} 天缺少快照，仅统计实际采集的数据。")
+        summary = ReportSummary(
+            date=f"{digest.start} 至 {digest.end}",
+            period_days=digest.coverage,
+            candidate_count=len(scored),
+            trending_count=sum(bool(item.record.trending_rank) for item in scored),
+            new_repo_count=sum(item.age_days is not None and item.age_days <= args.new_window_days
+                               for item in scored),
+            matched_15d=sum(item.period.full_change is not None for item in scored),
+            matched_24h=sum(item.delta.has_24h for item in scored),
+            matched_7d=sum(item.delta.has_7d for item in scored),
+        )
+    else:
+        if status.is_first_run:
+            notes.append(FIRST_RUN_NOTICE)
+        elif not status.has_week_ago:
+            notes.append("7 日 Star 增长需要连续运行 7 天后才会显示。")
+        summary = ReportSummary(
+            date=date, candidate_count=len(records),
+            trending_count=collection.trending_count,
+            new_repo_count=collection.new_repo_count(max_age_days=args.new_window_days),
+            has_24h_history=status.has_yesterday, has_7d_history=status.has_week_ago,
+            matched_24h=status.matched_24h, matched_7d=status.matched_7d,
+            history_days=status.available_days,
+        )
+    if date == report_end:
+        if not collection.trending_ok:
+            notes.append("本次采集未能获取 GitHub Trending 数据。")
+        if not collection.search_ok:
+            notes.append("本次采集未能获取 GitHub Search API 数据。")
+        if client.rate_limited:
+            notes.append("本次运行触发了 GitHub API 限流，部分仓库数据可能不完整。")
+    summary.new_window_days = args.new_window_days
+    summary.generated_at_display = generated_at.strftime("%Y-%m-%d %H:%M")
+    summary.notes = notes
     context = ReportContext(summary=summary, hot=hot, new_rising=new_rising, ai=ai_data)
 
     html_body = render_html(context)
     text_body = render_text(context)
-    subject = build_subject(date, len(hot))
+    subject = build_subject(summary.date, len(hot), digest=bool(digest))
     log(f"report generated: {subject}")
 
     if not args.no_report_files:
@@ -443,6 +486,7 @@ def main(argv: Optional[List[str]] = None) -> int:
             )
         email_status = "sent"
         state.mark_email_sent(timestamp)
+        state.digest_end = report_end if digest else None
         log("email sent.")
 
     log(client.describe())
@@ -451,7 +495,7 @@ def main(argv: Optional[List[str]] = None) -> int:
         "ok",
         EXIT_OK,
         {
-            "repo_count": str(len(records)),
+            "repo_count": str(len(scored)),
             "snapshot_path": str(snapshot_path) if snapshot_path else "",
             "snapshot": snapshot_status,
             "email": email_status,

@@ -72,6 +72,7 @@ class PipelineTestCase(unittest.TestCase):
     def run_cli(self, records, date, extra_args=(), env=None, send_result=True):
         collection = fake_collection(records)
         args = [
+            "--daily",  # 原单日兼容模式，15 天周期单独测试
             "--date", date,
             "--timezone", "Asia/Shanghai",
             "--data-dir", str(self.data_dir),

@@ -169,6 +169,7 @@ class SnapshotStore:
         generated_at: str,
         timezone: str = DEFAULT_TIMEZONE,
         write_latest: bool = True,
+        include_metadata: bool = False,
     ) -> Path:
         """
         写入当天快照
@@ -189,7 +190,14 @@ class SnapshotStore:
         for record in records:
             if not record or not record.full_name:
                 continue
-            repositories[record.full_name] = record.to_snapshot_dict()
+            entry = record.to_snapshot_dict()
+            # 汇总时已下榜的仓库仍需描述和主题，用于邮件与兴趣匹配。
+            if include_metadata:
+                if record.description:
+                    entry["description"] = record.description
+                if record.topics:
+                    entry["topics"] = list(record.topics)
+            repositories[record.full_name] = entry
 
         payload = {
             "schema_version": SCHEMA_VERSION,
