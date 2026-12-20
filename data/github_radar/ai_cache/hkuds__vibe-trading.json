@@ -1,0 +1,26 @@
+{
+  "cached_at": "2026-12-20T12:53:37+08:00",
+  "full_name": "HKUDS/Vibe-Trading",
+  "model": "deepseek-v4-flash",
+  "repo_pushed_at": "2026-12-19T05:01:04Z",
+  "schema_version": 1,
+  "static": {
+    "category": "Research Tool",
+    "maturity": "growing",
+    "problem": "个人量化研究与交易流程分散在数据、回测与执行环节；该项目用代理整合研究、回测与交易能力。",
+    "summary_zh": "个人交易代理，提供量化研究、回测与交易能力，并支持 API 与 MCP 接入。",
+    "tech_stack": [
+      "Python",
+      "FastAPI",
+      "React",
+      "MCP",
+      "LLM"
+    ],
+    "use_cases": [
+      "量化策略研究与回测",
+      "多代理交易分析",
+      "通过 MCP 接入交易工具",
+      "论文证据与交易记录核对"
+    ]
+  }
+}

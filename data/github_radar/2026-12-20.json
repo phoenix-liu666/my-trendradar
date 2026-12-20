@@ -1,0 +1,738 @@
+{
+  "date": "2026-12-20",
+  "generated_at": "2026-12-20T12:53:37+08:00",
+  "repositories": {
+    "0x4m4/hexstrike-ai": {
+      "created_at": "2025-07-10T17:53:18Z",
+      "forks": 3280,
+      "language": "Python",
+      "open_issues": 138,
+      "pushed_at": "2026-08-03T14:33:09Z",
+      "stars": 15831,
+      "trending_rank": 10,
+      "trending_stars_today": 299
+    },
+    "4lwayz/portwatch-vi": {
+      "created_at": "2026-11-21T23:16:41Z",
+      "forks": 306,
+      "language": "JavaScript",
+      "open_issues": 406,
+      "pushed_at": "2026-12-11T19:53:09Z",
+      "stars": 9241
+    },
+    "51bodila/all-uncensored-ai": {
+      "created_at": "2026-12-10T16:25:28Z",
+      "forks": 880,
+      "language": "Python",
+      "open_issues": 68,
+      "pushed_at": "2026-12-18T20:22:39Z",
+      "stars": 8159
+    },
+    "51bodila/quant-trading-math": {
+      "created_at": "2026-12-09T22:03:13Z",
+      "forks": 893,
+      "language": "Python",
+      "open_issues": 8,
+      "pushed_at": "2026-12-10T17:31:23Z",
+      "stars": 4110
+    },
+    "ACE-Music/ACE-Music-V1-Flash": {
+      "created_at": "2026-12-11T04:21:45Z",
+      "forks": 312,
+      "language": "Python",
+      "open_issues": 82,
+      "pushed_at": "2026-12-19T12:25:33Z",
+      "stars": 5739
+    },
+    "AFK-surf/xnulinux": {
+      "created_at": "2026-11-20T10:18:31Z",
+      "forks": 409,
+      "language": "C",
+      "open_issues": 64,
+      "pushed_at": "2026-12-17T15:24:44Z",
+      "stars": 6704
+    },
+    "Avaneesh-Inamdar/Stream-Tube-Desktop": {
+      "created_at": "2026-11-22T18:50:17Z",
+      "forks": 322,
+      "language": "Rust",
+      "open_issues": 189,
+      "pushed_at": "2026-12-13T19:30:42Z",
+      "stars": 3019
+    },
+    "Covex-Code/covex-neuron": {
+      "created_at": "2026-12-05T14:06:06Z",
+      "forks": 1790,
+      "language": "Python",
+      "open_issues": 15,
+      "pushed_at": "2026-12-19T12:54:00Z",
+      "stars": 3464
+    },
+    "DeadInternetStudios/100x-engineer-skill": {
+      "created_at": "2026-11-23T11:06:07Z",
+      "forks": 555,
+      "language": "JavaScript",
+      "open_issues": 0,
+      "pushed_at": "2026-12-19T09:13:59Z",
+      "stars": 8118
+    },
+    "EL4CTEO/fast-anything": {
+      "created_at": "2026-11-21T14:40:27Z",
+      "forks": 636,
+      "language": "Rust",
+      "open_issues": 6,
+      "pushed_at": "2026-12-19T00:08:31Z",
+      "stars": 7967
+    },
+    "HKUDS/Game-Anything": {
+      "created_at": "2026-12-06T05:12:35Z",
+      "forks": 829,
+      "language": "JavaScript",
+      "open_issues": 11,
+      "pushed_at": "2026-12-19T12:27:08Z",
+      "stars": 8579
+    },
+    "HKUDS/Vibe-Trading": {
+      "created_at": "2026-04-01T09:52:20Z",
+      "forks": 6580,
+      "language": "Python",
+      "open_issues": 27,
+      "pushed_at": "2026-12-19T05:01:04Z",
+      "stars": 40801,
+      "trending_rank": 14,
+      "trending_stars_today": 78
+    },
+    "HiveForensics-AI/knolo-core": {
+      "created_at": "2025-08-24T20:27:08Z",
+      "forks": 279,
+      "language": "JavaScript",
+      "open_issues": 1125,
+      "pushed_at": "2026-12-19T19:53:41Z",
+      "stars": 512,
+      "trending_rank": 4,
+      "trending_stars_today": 21
+    },
+    "Leonxlnx/cinetic": {
+      "created_at": "2026-09-28T22:57:22Z",
+      "forks": 356,
+      "language": "TypeScript",
+      "open_issues": 16,
+      "pushed_at": "2026-12-19T21:40:49Z",
+      "stars": 5531,
+      "trending_rank": 2,
+      "trending_stars_today": 1319
+    },
+    "LewisOrton/tailremote": {
+      "created_at": "2026-12-02T11:33:28Z",
+      "forks": 1007,
+      "language": "C",
+      "open_issues": 54,
+      "pushed_at": "2026-12-19T14:05:45Z",
+      "stars": 11848
+    },
+    "MiniMax-AI/MFlashKV": {
+      "created_at": "2026-12-05T06:13:39Z",
+      "forks": 366,
+      "language": "C++",
+      "open_issues": 22,
+      "pushed_at": "2026-12-15T18:33:23Z",
+      "stars": 3357
+    },
+    "Misakago/langcore-live2d-studio": {
+      "created_at": "2026-12-09T12:17:22Z",
+      "forks": 429,
+      "language": "TypeScript",
+      "open_issues": 90,
+      "pushed_at": "2026-12-19T07:50:24Z",
+      "stars": 3727
+    },
+    "NVIDIA/physicsnemo": {
+      "created_at": "2023-01-26T20:34:45Z",
+      "forks": 910,
+      "language": "Python",
+      "open_issues": 160,
+      "pushed_at": "2026-12-19T18:06:23Z",
+      "stars": 4164,
+      "trending_rank": 8,
+      "trending_stars_today": 304
+    },
+    "NousResearch/hermes-agent": {
+      "created_at": "2025-07-22T22:22:28Z",
+      "forks": 62749,
+      "language": "Python",
+      "open_issues": 57739,
+      "pushed_at": "2026-12-20T04:25:58Z",
+      "stars": 274639
+    },
+    "Nwflower/Reims-Go": {
+      "created_at": "2026-11-28T10:38:22Z",
+      "forks": 403,
+      "language": "Go",
+      "open_issues": 88,
+      "pushed_at": "2026-12-19T19:34:42Z",
+      "stars": 4890
+    },
+    "QwenLM/Qwen-SVG": {
+      "created_at": "2026-12-08T14:10:15Z",
+      "forks": 150,
+      "open_issues": 8,
+      "pushed_at": "2026-12-11T06:28:27Z",
+      "stars": 3521
+    },
+    "Reukix/Reloc": {
+      "created_at": "2026-11-25T17:29:48Z",
+      "forks": 1684,
+      "language": "Swift",
+      "open_issues": 0,
+      "pushed_at": "2026-11-30T07:42:12Z",
+      "stars": 5640
+    },
+    "RitOnchain/awesome-claude-trading": {
+      "created_at": "2026-12-08T10:52:45Z",
+      "forks": 705,
+      "language": "Python",
+      "open_issues": 24,
+      "pushed_at": "2026-12-09T10:21:23Z",
+      "stars": 4737
+    },
+    "RitOnchain/awesome-free-ai-apis": {
+      "created_at": "2026-12-10T15:21:20Z",
+      "forks": 392,
+      "language": "Python",
+      "open_issues": 15,
+      "pushed_at": "2026-12-10T21:54:21Z",
+      "stars": 3247
+    },
+    "Significant-Gravitas/AutoGPT": {
+      "created_at": "2023-03-16T09:21:07Z",
+      "forks": 45773,
+      "language": "Python",
+      "open_issues": 877,
+      "pushed_at": "2026-12-20T04:50:31Z",
+      "stars": 188629
+    },
+    "affaan-m/ECC": {
+      "created_at": "2026-01-18T00:51:51Z",
+      "forks": 47565,
+      "language": "JavaScript",
+      "open_issues": 206,
+      "pushed_at": "2026-12-19T10:14:38Z",
+      "stars": 325237
+    },
+    "alesha-pro/llm.asm": {
+      "created_at": "2026-11-25T07:28:51Z",
+      "forks": 1358,
+      "language": "Assembly",
+      "open_issues": 70,
+      "pushed_at": "2026-12-19T19:35:55Z",
+      "stars": 9049
+    },
+    "anomalyco/opencode": {
+      "created_at": "2025-04-30T20:08:00Z",
+      "forks": 32271,
+      "language": "Rust",
+      "open_issues": 4506,
+      "pushed_at": "2026-12-20T04:48:59Z",
+      "stars": 234571
+    },
+    "anshpay/simbox": {
+      "created_at": "2026-12-08T11:49:20Z",
+      "forks": 340,
+      "language": "Python",
+      "open_issues": 9,
+      "pushed_at": "2026-12-20T04:53:23Z",
+      "stars": 3706
+    },
+    "anthropics/rattle": {
+      "created_at": "2026-12-17T15:10:54Z",
+      "forks": 1556,
+      "language": "Rust",
+      "open_issues": 273,
+      "pushed_at": "2026-12-17T18:59:46Z",
+      "stars": 21769
+    },
+    "antirez/ds4": {
+      "created_at": "2026-05-06T17:17:05Z",
+      "forks": 2448,
+      "language": "C",
+      "open_issues": 957,
+      "pushed_at": "2026-12-19T11:08:59Z",
+      "stars": 24896,
+      "trending_rank": 9,
+      "trending_stars_today": 77
+    },
+    "avelino/awesome-go": {
+      "created_at": "2014-07-06T13:42:15Z",
+      "forks": 13869,
+      "language": "Go",
+      "open_issues": 72,
+      "pushed_at": "2026-12-19T23:20:18Z",
+      "stars": 200584
+    },
+    "awesome-selfhosted/awesome-selfhosted": {
+      "created_at": "2015-06-01T02:33:17Z",
+      "forks": 16215,
+      "open_issues": 0,
+      "pushed_at": "2026-12-19T10:32:48Z",
+      "stars": 347881
+    },
+    "azakhary/humanoit": {
+      "created_at": "2026-12-15T16:09:30Z",
+      "forks": 660,
+      "language": "JavaScript",
+      "open_issues": 27,
+      "pushed_at": "2026-12-18T23:24:22Z",
+      "stars": 4346
+    },
+    "baidu/Unlimited-SVG": {
+      "created_at": "2026-11-25T03:33:15Z",
+      "forks": 479,
+      "language": "Python",
+      "open_issues": 33,
+      "pushed_at": "2026-12-16T06:53:11Z",
+      "stars": 5789
+    },
+    "beautifulrem/tdl-next": {
+      "created_at": "2026-11-26T17:00:03Z",
+      "forks": 65,
+      "language": "Rust",
+      "open_issues": 2,
+      "pushed_at": "2026-12-16T08:29:22Z",
+      "stars": 3031
+    },
+    "clipy-recorder/clipy": {
+      "created_at": "2026-11-22T16:08:49Z",
+      "forks": 4844,
+      "language": "Rust",
+      "open_issues": 121,
+      "pushed_at": "2026-12-10T23:04:33Z",
+      "stars": 4283
+    },
+    "commaai/openpilot": {
+      "created_at": "2016-11-24T01:33:30Z",
+      "forks": 11642,
+      "language": "Python",
+      "open_issues": 234,
+      "pushed_at": "2026-12-20T04:50:27Z",
+      "stars": 66253,
+      "trending_rank": 6,
+      "trending_stars_today": 382
+    },
+    "danielwh2/ply2d": {
+      "created_at": "2026-11-20T14:32:43Z",
+      "forks": 233,
+      "language": "TypeScript",
+      "open_issues": 4,
+      "pushed_at": "2026-12-17T23:12:35Z",
+      "stars": 2917
+    },
+    "doorlessai/explainer-video": {
+      "created_at": "2026-12-06T11:32:02Z",
+      "forks": 605,
+      "language": "HTML",
+      "open_issues": 2,
+      "pushed_at": "2026-12-18T05:23:44Z",
+      "stars": 4004
+    },
+    "fastrepl/anarlog": {
+      "created_at": "2024-12-09T02:51:21Z",
+      "forks": 910,
+      "language": "Rust",
+      "open_issues": 20,
+      "pushed_at": "2026-12-20T04:34:36Z",
+      "stars": 11178,
+      "trending_rank": 7,
+      "trending_stars_today": 595
+    },
+    "firecrawl/firecrawl": {
+      "created_at": "2024-04-15T21:02:29Z",
+      "forks": 11689,
+      "language": "TypeScript",
+      "open_issues": 1027,
+      "pushed_at": "2026-12-20T03:53:48Z",
+      "stars": 222048
+    },
+    "flutter/flutter": {
+      "created_at": "2015-03-06T22:54:58Z",
+      "forks": 31527,
+      "language": "Dart",
+      "open_issues": 13740,
+      "pushed_at": "2026-12-20T04:42:19Z",
+      "stars": 181738
+    },
+    "freeCodeCamp/freeCodeCamp": {
+      "created_at": "2014-12-24T17:49:19Z",
+      "forks": 46910,
+      "language": "TypeScript",
+      "open_issues": 140,
+      "pushed_at": "2026-12-20T04:31:40Z",
+      "stars": 460400
+    },
+    "gary23w/f-ck_data_brokers": {
+      "created_at": "2026-11-26T17:53:07Z",
+      "forks": 800,
+      "language": "Python",
+      "open_issues": 14,
+      "pushed_at": "2026-12-20T01:09:20Z",
+      "stars": 10892
+    },
+    "google-gemini/gemini-skills": {
+      "created_at": "2026-02-06T04:17:28Z",
+      "forks": 723,
+      "language": "Python",
+      "open_issues": 25,
+      "pushed_at": "2026-12-18T16:38:38Z",
+      "stars": 7180,
+      "trending_rank": 13,
+      "trending_stars_today": 464
+    },
+    "google/GNM": {
+      "created_at": "2026-03-23T14:54:38Z",
+      "forks": 294,
+      "language": "Python",
+      "open_issues": 45,
+      "pushed_at": "2026-12-20T03:10:27Z",
+      "stars": 3135,
+      "trending_rank": 1,
+      "trending_stars_today": 351
+    },
+    "google/anneal": {
+      "created_at": "2026-11-24T18:24:40Z",
+      "forks": 158,
+      "language": "Lean",
+      "open_issues": 564,
+      "pushed_at": "2026-12-19T08:18:35Z",
+      "stars": 4755
+    },
+    "ibelick/skills": {
+      "created_at": "2026-11-30T08:15:42Z",
+      "forks": 159,
+      "language": "Markdown",
+      "open_issues": 2,
+      "pushed_at": "2026-12-11T08:53:32Z",
+      "stars": 3520
+    },
+    "immich-app/immich": {
+      "created_at": "2022-02-03T15:56:27Z",
+      "forks": 7960,
+      "language": "TypeScript",
+      "open_issues": 652,
+      "pushed_at": "2026-12-20T03:49:21Z",
+      "stars": 122413,
+      "trending_rank": 12,
+      "trending_stars_today": 165
+    },
+    "isaac-btw/AmericasLauncher": {
+      "created_at": "2026-11-25T11:02:41Z",
+      "forks": 314,
+      "language": "C#",
+      "open_issues": 35,
+      "pushed_at": "2026-12-19T22:10:45Z",
+      "stars": 3560
+    },
+    "jonathanmuller/NoModem": {
+      "created_at": "2026-12-17T08:51:46Z",
+      "forks": 689,
+      "language": "C",
+      "open_issues": 28,
+      "pushed_at": "2026-12-17T09:39:45Z",
+      "stars": 5900
+    },
+    "lymvista/DeskDive": {
+      "created_at": "2026-12-15T09:45:49Z",
+      "forks": 446,
+      "language": "Rust",
+      "open_issues": 63,
+      "pushed_at": "2026-12-20T01:40:05Z",
+      "stars": 4086
+    },
+    "mattpocock/skills": {
+      "created_at": "2026-02-03T11:15:53Z",
+      "forks": 29935,
+      "language": "Shell",
+      "open_issues": 230,
+      "pushed_at": "2026-12-19T13:36:11Z",
+      "stars": 353188,
+      "trending_rank": 5,
+      "trending_stars_today": 1170
+    },
+    "microsoft/vscode": {
+      "created_at": "2015-09-03T20:23:38Z",
+      "forks": 43462,
+      "language": "TypeScript",
+      "open_issues": 20846,
+      "pushed_at": "2026-12-20T04:21:30Z",
+      "stars": 194585
+    },
+    "morluto/rea": {
+      "created_at": "2026-04-14T00:51:32Z",
+      "forks": 120706,
+      "language": "TypeScript",
+      "open_issues": 1132,
+      "pushed_at": "2026-12-20T03:58:56Z",
+      "stars": 504939
+    },
+    "mrnote-ai/MRNote": {
+      "created_at": "2026-12-02T12:46:30Z",
+      "forks": 269,
+      "language": "TypeScript",
+      "open_issues": 0,
+      "pushed_at": "2026-12-12T22:49:07Z",
+      "stars": 3758
+    },
+    "mxhm11cr/WSM": {
+      "created_at": "2026-12-02T08:36:55Z",
+      "forks": 511,
+      "language": "C++",
+      "open_issues": 108,
+      "pushed_at": "2026-12-14T17:31:07Z",
+      "stars": 8023
+    },
+    "n8n-io/n8n": {
+      "created_at": "2019-06-22T09:24:21Z",
+      "forks": 61896,
+      "language": "TypeScript",
+      "open_issues": 1150,
+      "pushed_at": "2026-12-20T04:24:19Z",
+      "stars": 214710
+    },
+    "nexu-io/opengame": {
+      "created_at": "2026-11-25T10:35:45Z",
+      "forks": 1100,
+      "language": "TypeScript",
+      "open_issues": 245,
+      "pushed_at": "2026-12-20T04:48:29Z",
+      "stars": 7280
+    },
+    "nilbuild/developer-roadmap": {
+      "created_at": "2017-03-15T13:45:52Z",
+      "forks": 45508,
+      "language": "TypeScript",
+      "open_issues": 8,
+      "pushed_at": "2026-12-18T17:30:58Z",
+      "stars": 374154
+    },
+    "nvdriver/nvdriver": {
+      "created_at": "2026-11-27T20:42:34Z",
+      "forks": 1213,
+      "language": "Rust",
+      "open_issues": 426,
+      "pushed_at": "2026-12-20T03:48:06Z",
+      "stars": 9619
+    },
+    "obra/superpowers": {
+      "created_at": "2025-10-09T19:45:18Z",
+      "forks": 30339,
+      "language": "Shell",
+      "open_issues": 242,
+      "pushed_at": "2026-12-18T17:52:18Z",
+      "stars": 340957
+    },
+    "ollama/ollama": {
+      "created_at": "2023-06-26T19:39:32Z",
+      "forks": 19723,
+      "language": "Go",
+      "open_issues": 5258,
+      "pushed_at": "2026-12-19T20:14:55Z",
+      "stars": 190784
+    },
+    "onekb/OpenUU": {
+      "created_at": "2026-11-20T07:01:28Z",
+      "forks": 272,
+      "language": "Swift",
+      "open_issues": 36,
+      "pushed_at": "2026-12-17T01:39:55Z",
+      "stars": 3185
+    },
+    "openai/mcpfs": {
+      "created_at": "2026-12-01T22:52:12Z",
+      "forks": 233,
+      "language": "Rust",
+      "open_issues": 66,
+      "pushed_at": "2026-12-01T22:52:24Z",
+      "stars": 4116
+    },
+    "openclaw/openclaw": {
+      "created_at": "2025-11-24T10:16:47Z",
+      "forks": 83254,
+      "language": "TypeScript",
+      "open_issues": 10665,
+      "pushed_at": "2026-12-20T04:53:23Z",
+      "stars": 396473
+    },
+    "public-apis/public-apis": {
+      "created_at": "2016-03-20T23:49:42Z",
+      "forks": 57496,
+      "language": "Python",
+      "open_issues": 3734,
+      "pushed_at": "2026-12-19T20:31:26Z",
+      "stars": 505547
+    },
+    "qianyiai/KuroCat": {
+      "created_at": "2026-11-21T15:49:31Z",
+      "forks": 447,
+      "language": "TypeScript",
+      "open_issues": 89,
+      "pushed_at": "2026-12-19T19:38:33Z",
+      "stars": 3538
+    },
+    "react/react": {
+      "created_at": "2013-05-24T16:15:54Z",
+      "forks": 51922,
+      "language": "JavaScript",
+      "open_issues": 1737,
+      "pushed_at": "2026-12-19T18:01:49Z",
+      "stars": 251539
+    },
+    "rokartur/rscode": {
+      "created_at": "2026-11-25T10:08:13Z",
+      "forks": 825,
+      "language": "Rust",
+      "open_issues": 426,
+      "pushed_at": "2026-12-19T14:19:41Z",
+      "stars": 13844
+    },
+    "saadkamal/opensky": {
+      "created_at": "2026-12-14T22:23:08Z",
+      "forks": 890,
+      "language": "JavaScript",
+      "open_issues": 278,
+      "pushed_at": "2026-12-20T03:40:32Z",
+      "stars": 6258
+    },
+    "sai2fast/zword": {
+      "created_at": "2026-12-07T06:58:03Z",
+      "forks": 439,
+      "language": "Rust",
+      "open_issues": 20,
+      "pushed_at": "2026-12-16T00:51:10Z",
+      "stars": 3651
+    },
+    "seemoo-lab/openhaystack": {
+      "created_at": "2021-02-22T13:23:06Z",
+      "forks": 756,
+      "language": "Swift",
+      "open_issues": 146,
+      "pushed_at": "2026-08-17T12:23:59Z",
+      "stars": 15020,
+      "trending_rank": 11,
+      "trending_stars_today": 128
+    },
+    "sickn33/agentic-awesome-skills": {
+      "created_at": "2026-01-14T17:48:09Z",
+      "forks": 7600,
+      "language": "Python",
+      "open_issues": 11,
+      "pushed_at": "2026-12-20T00:36:35Z",
+      "stars": 52250,
+      "trending_rank": 3,
+      "trending_stars_today": 91
+    },
+    "skuza-oss/vodka": {
+      "created_at": "2026-12-06T21:12:44Z",
+      "forks": 1808,
+      "language": "HLSL",
+      "open_issues": 3187,
+      "pushed_at": "2026-12-19T05:31:05Z",
+      "stars": 15116
+    },
+    "stablyai/orca": {
+      "created_at": "2026-03-17T03:28:57Z",
+      "forks": 12764,
+      "language": "TypeScript",
+      "open_issues": 14849,
+      "pushed_at": "2026-12-20T04:51:51Z",
+      "stars": 197099
+    },
+    "tensorflow/tensorflow": {
+      "created_at": "2015-11-07T01:19:20Z",
+      "forks": 76831,
+      "language": "C++",
+      "open_issues": 3494,
+      "pushed_at": "2026-12-20T04:06:06Z",
+      "stars": 200271
+    },
+    "the-shop/mitnc": {
+      "created_at": "2026-12-19T13:24:49Z",
+      "forks": 84,
+      "open_issues": 19,
+      "pushed_at": "2026-12-19T13:25:03Z",
+      "stars": 3222
+    },
+    "tiann/iDroid": {
+      "created_at": "2026-12-09T12:52:57Z",
+      "forks": 1956,
+      "language": "C++",
+      "open_issues": 489,
+      "pushed_at": "2026-12-20T04:49:05Z",
+      "stars": 17179
+    },
+    "torvalds/linux": {
+      "created_at": "2011-09-04T22:48:12Z",
+      "forks": 66715,
+      "language": "C",
+      "open_issues": 3,
+      "pushed_at": "2026-12-20T02:01:47Z",
+      "stars": 257333
+    },
+    "ultraworkers/claw-code": {
+      "created_at": "2026-03-31T08:58:08Z",
+      "forks": 106565,
+      "language": "Rust",
+      "open_issues": 1,
+      "pushed_at": "2026-12-20T04:50:18Z",
+      "stars": 194284
+    },
+    "vinta/awesome-python": {
+      "created_at": "2014-06-27T21:00:06Z",
+      "forks": 29255,
+      "language": "Python",
+      "open_issues": 25,
+      "pushed_at": "2026-12-19T14:27:41Z",
+      "stars": 341134
+    },
+    "walidboulanouar/freefall": {
+      "created_at": "2026-12-15T00:03:35Z",
+      "forks": 5832,
+      "language": "Python",
+      "open_issues": 2093,
+      "pushed_at": "2026-12-18T07:10:27Z",
+      "stars": 34203
+    },
+    "wrong-nebula/sculta": {
+      "created_at": "2026-12-02T18:09:07Z",
+      "forks": 2554,
+      "language": "Rust",
+      "open_issues": 302,
+      "pushed_at": "2026-12-14T15:15:39Z",
+      "stars": 33298
+    },
+    "xikhar/papercraft": {
+      "created_at": "2026-11-21T00:29:56Z",
+      "forks": 487,
+      "language": "JavaScript",
+      "open_issues": 3,
+      "pushed_at": "2026-12-20T03:04:57Z",
+      "stars": 4938
+    },
+    "xikhar/pixelcore": {
+      "created_at": "2026-12-04T00:52:37Z",
+      "forks": 250,
+      "language": "JavaScript",
+      "open_issues": 2,
+      "pushed_at": "2026-12-19T17:03:18Z",
+      "stars": 3276
+    },
+    "yt-dlp/yt-dlp": {
+      "created_at": "2020-10-26T04:22:55Z",
+      "forks": 19252,
+      "language": "Python",
+      "open_issues": 2742,
+      "pushed_at": "2026-12-18T23:20:38Z",
+      "stars": 216856
+    }
+  },
+  "repository_count": 88,
+  "schema_version": 1,
+  "timezone": "Asia/Shanghai"
+}

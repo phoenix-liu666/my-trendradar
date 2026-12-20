@@ -1,26 +1,25 @@
 {
-  "cached_at": "2026-12-19T13:03:15+08:00",
+  "cached_at": "2026-12-20T12:53:37+08:00",
   "full_name": "saadkamal/opensky",
   "model": "deepseek-v4-flash",
-  "repo_pushed_at": "2026-12-18T13:35:21Z",
+  "repo_pushed_at": "2026-12-20T03:40:32Z",
   "schema_version": 1,
   "static": {
     "category": "Coding Agent",
     "maturity": "growing",
-    "problem": "让用户通过语音或文本完成打开应用、点击、滚动、输入等桌面操作，并支持离线或自带密钥运行。",
-    "summary_zh": "跨平台开源桌面代理，支持语音或文本控制桌面，可接 ChatGPT、Gemini 或本地模型。",
+    "problem": "解决用户希望用自然语言或语音操作桌面应用、点击输入和跨窗口执行任务的问题。",
+    "summary_zh": "Opensky 是跨平台开源 AI 桌面 Agent，可通过语音或文本控制电脑。",
     "tech_stack": [
       "JavaScript",
       "Electron",
       "Ollama",
-      "Whisper",
-      "Gemini Live"
+      "Whisper"
     ],
     "use_cases": [
       "语音控制桌面",
-      "桌面自动化操作",
-      "本地离线代理",
-      "跨平台桌面助手"
+      "文本指令操作应用",
+      "本地离线桌面 Agent",
+      "跨平台桌面自动化"
     ]
   }
 }

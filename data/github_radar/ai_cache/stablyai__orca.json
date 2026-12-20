@@ -1,26 +1,22 @@
 {
-  "cached_at": "2026-12-19T13:03:15+08:00",
+  "cached_at": "2026-12-20T12:53:37+08:00",
   "full_name": "stablyai/orca",
   "model": "deepseek-v4-flash",
-  "repo_pushed_at": "2026-12-19T05:01:43Z",
+  "repo_pushed_at": "2026-12-20T04:51:51Z",
   "schema_version": 1,
   "static": {
     "category": "Coding Agent",
     "maturity": "growing",
-    "problem": "解决多个编码代理并行协作、跨机器运行和结果审阅的问题，让用户用自己的订阅运行代理集群。",
-    "summary_zh": "面向 Claude Code、Codex 等代理的编排 IDE，支持多代理并行与远程运行。",
+    "problem": "解决多个编码 Agent 难以统一调度、远程运行和人工审阅的问题，支持在 Slack、Linear、GitHub 触发任务并回到 IDE 检查结果。",
+    "summary_zh": "Orca 是可在桌面、移动端和远程运行时编排 Claude Code、Codex 等 Agent 的 IDE。",
     "tech_stack": [
-      "TypeScript",
-      "Claude Code",
-      "Codex",
-      "OpenCode",
-      "MCP"
+      "TypeScript"
     ],
     "use_cases": [
-      "多代理并行编排",
-      "远程或云端运行代理",
-      "移动端接收代理通知",
-      "审阅 AI 生成的代码差异"
+      "多 Agent 编排",
+      "远程/云端运行编码 Agent",
+      "移动端监控 Agent 任务",
+      "AI 代码 diff 审阅"
     ]
   }
 }

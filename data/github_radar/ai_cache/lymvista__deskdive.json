@@ -1,30 +1,23 @@
 {
-  "cached_at": "2026-12-19T13:03:15+08:00",
+  "cached_at": "2026-12-20T12:53:37+08:00",
   "full_name": "lymvista/DeskDive",
   "model": "deepseek-v4-flash",
-  "repo_pushed_at": "2026-12-19T00:10:10Z",
+  "repo_pushed_at": "2026-12-20T01:40:05Z",
   "schema_version": 1,
   "static": {
     "category": "Coding Agent",
     "maturity": "growing",
-    "problem": "桌面 Agent 需要低延迟屏幕感知与输入控制，同时要避免 Electron 体积与误操作风险；该项目提供轻量原生实现与本地确认机制。",
-    "summary_zh": "Rust 编写的跨平台桌面控制工具，为任意模型提供屏幕观察与键鼠控制及 MCP 接口。",
+    "problem": "解决 AI 模型或编码 Agent 缺少低延迟桌面观察、键鼠控制和本地安全确认能力的问题。",
+    "summary_zh": "DeskDive 是 Rust 编写的跨平台桌面控制工具，为任意模型提供屏幕观察和键鼠操作。",
     "tech_stack": [
       "Rust",
-      "MCP",
-      "Claude Code",
-      "Codex",
-      "OpenCode",
-      "Cursor",
-      "Linux",
-      "macOS"
+      "MCP"
     ],
     "use_cases": [
       "computer use 桌面自动化",
-      "编码 Agent 桌面控制",
-      "屏幕观察与标注",
-      "语音/文本桌面会话",
-      "本地确认式危险操作拦截"
+      "为 Claude Code/Codex 提供桌面控制",
+      "本地模型桌面操作",
+      "带确认门禁的高风险操作"
     ]
   }
 }

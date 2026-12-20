@@ -1,27 +1,28 @@
 {
-  "cached_at": "2026-12-19T13:03:15+08:00",
+  "cached_at": "2026-12-20T12:53:37+08:00",
   "full_name": "affaan-m/ECC",
   "model": "deepseek-v4-flash",
-  "repo_pushed_at": "2026-12-18T17:17:26Z",
+  "repo_pushed_at": "2026-12-19T10:14:38Z",
   "schema_version": 1,
   "static": {
     "category": "Coding Agent",
     "maturity": "growing",
-    "problem": "解决编码代理在技能复用、记忆管理、安全约束和研究流程上的能力不足问题。",
-    "summary_zh": "面向 Claude Code、Codex 等代理的 harness 优化系统，提供技能、记忆、安全与研究能力。",
+    "problem": "解决编码 Agent 在技能、记忆、安全和研究优先开发流程上的 harness 优化问题。",
+    "summary_zh": "ECC 是面向 Claude Code、Codex、OpenCode 等 Agent 的 harness 性能优化系统。",
     "tech_stack": [
       "JavaScript",
       "TypeScript",
       "Python",
       "Go",
-      "MCP",
-      "Claude Code"
+      "Java",
+      "Shell",
+      "MCP"
     ],
     "use_cases": [
-      "代理技能与记忆管理",
-      "编码代理安全加固",
-      "研究优先的开发流程",
-      "多代理工具链集成"
+      "编码 Agent harness 优化",
+      "Agent 技能与记忆管理",
+      "Agent 安全与开发流程",
+      "Claude Code/Codex 插件"
     ]
   }
 }

@@ -1,29 +1,27 @@
 {
-  "cached_at": "2026-12-19T13:03:15+08:00",
+  "cached_at": "2026-12-20T12:53:37+08:00",
   "full_name": "qianyiai/KuroCat",
   "model": "deepseek-v4-flash",
-  "repo_pushed_at": "2026-12-18T14:40:33Z",
+  "repo_pushed_at": "2026-12-19T19:38:33Z",
   "schema_version": 1,
   "static": {
     "category": "Productivity",
     "maturity": "growing",
-    "problem": "桌面宠物类工具多为娱乐向且缺少与编码 Agent 的联动；该项目在桌面宠物基础上接入 MCP 展示 Agent 任务进度。",
-    "summary_zh": "Rust/Tauri 打造的跨平台 3D 桌面打字猫与 AI 编程伴侣，内置 MCP 任务联动。",
+    "problem": "桌面打字可视化与 AI 代理任务状态缺少轻量跨平台展示；该项目用 Rust/Tauri 桌面宠物同步键鼠并联动 MCP。",
+    "summary_zh": "开源 3D 桌面打字小黑猫与 AI 编程伴侣，内置 MCP 服务显示代理任务进度。",
     "tech_stack": [
       "Rust",
       "Tauri",
       "TypeScript",
       "MCP",
       "Claude Code",
-      "Codex",
-      "Android"
+      "Codex"
     ],
     "use_cases": [
-      "桌面打字可视化",
-      "AI Agent 任务进度展示",
-      "OBS 直播叠加层",
-      "桌面宠物与皮肤定制",
-      "密码输入隐私遮挡"
+      "桌面打字与鼠标可视化",
+      "显示 AI 代理任务进度",
+      "OBS 透明直播叠加",
+      "密码输入时自动遮挡"
     ]
   }
 }

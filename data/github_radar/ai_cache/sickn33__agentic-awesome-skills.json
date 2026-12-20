@@ -1,0 +1,27 @@
+{
+  "cached_at": "2026-12-20T12:53:37+08:00",
+  "full_name": "sickn33/agentic-awesome-skills",
+  "model": "deepseek-v4-flash",
+  "repo_pushed_at": "2026-12-20T00:36:35Z",
+  "schema_version": 1,
+  "static": {
+    "category": "Coding Agent",
+    "maturity": "growing",
+    "problem": "编码代理缺少可复用的任务技能，用户需自行编写提示与流程；该项目提供数千个可安装 SKILL.md 与目录发现机制。",
+    "summary_zh": "面向 Claude Code、Codex、Cursor 等编码代理的可安装技能库，含本地目录检索与 MCP 接入。",
+    "tech_stack": [
+      "Python",
+      "MCP",
+      "Claude Code",
+      "Codex",
+      "Cursor",
+      "Gemini CLI"
+    ],
+    "use_cases": [
+      "为编码代理安装可复用技能",
+      "按主题检索技能目录",
+      "通过 MCP 让代理选择技能",
+      "为 PR 审查、数据库迁移等任务复用流程"
+    ]
+  }
+}

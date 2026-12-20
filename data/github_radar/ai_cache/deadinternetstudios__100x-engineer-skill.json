@@ -1,29 +1,22 @@
 {
-  "cached_at": "2026-12-19T13:03:15+08:00",
+  "cached_at": "2026-12-20T12:53:37+08:00",
   "full_name": "DeadInternetStudios/100x-engineer-skill",
   "model": "deepseek-v4-flash",
-  "repo_pushed_at": "2026-12-18T21:54:24Z",
+  "repo_pushed_at": "2026-12-19T09:13:59Z",
   "schema_version": 1,
   "static": {
     "category": "Coding Agent",
-    "maturity": "growing",
-    "problem": "编码 Agent 常声称任务完成但功能实际不可用；该项目通过规划、构建、验证与形式化方法提升交付可靠性。",
-    "summary_zh": "面向编码 Agent 的 Skill，强调形式化验证与属性测试，让 Agent 交付可验证的代码。",
+    "maturity": "experimental",
+    "problem": "解决编码 Agent 声称完成后功能仍不可用、缺少验证闭环的问题。",
+    "summary_zh": "100x 是面向编码 Agent 的技能，强调形式化验证和可交付代码。",
     "tech_stack": [
-      "JavaScript",
-      "Node.js",
-      "Claude Code",
-      "Codex",
-      "Cursor",
-      "formal verification",
-      "property-based testing"
+      "JavaScript"
     ],
     "use_cases": [
-      "编码 Agent 任务规划与验证",
+      "编码 Agent 任务规划",
+      "形式化验证与属性测试",
       "AI 代码审查",
-      "形式化验证工作流",
-      "属性测试生成",
-      "提升 Agent 交付质量"
+      "Claude Code/Codex 技能增强"
     ]
   }
 }
