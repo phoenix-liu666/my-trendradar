@@ -1,0 +1,14 @@
+{
+  "completed_at": null,
+  "date": "2026-12-24",
+  "digest_end": null,
+  "email_sent": false,
+  "email_sent_at": null,
+  "last_run_at": "2026-12-24T13:58:03+08:00",
+  "last_status": "ok",
+  "runs": 1,
+  "schema_version": 1,
+  "snapshot_completed": true,
+  "snapshot_completed_at": "2026-12-24T13:58:03+08:00",
+  "timezone": "Asia/Shanghai"
+}
