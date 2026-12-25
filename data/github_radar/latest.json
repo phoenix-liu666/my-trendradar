@@ -1,24 +1,24 @@
 {
-  "date": "2026-12-24",
-  "generated_at": "2026-12-24T13:58:03+08:00",
+  "date": "2026-12-25",
+  "generated_at": "2026-12-25T13:54:05+08:00",
   "repositories": {
     "21ar/open-ui": {
       "created_at": "2026-12-21T06:15:06Z",
       "description": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.",
-      "forks": 399,
+      "forks": 437,
       "language": "Python",
       "open_issues": 3,
       "pushed_at": "2026-12-24T03:59:24Z",
-      "stars": 3759
+      "stars": 4324
     },
     "51bodila/all-uncensored-ai": {
       "created_at": "2026-12-10T16:25:28Z",
       "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
-      "forks": 957,
+      "forks": 966,
       "language": "Python",
       "open_issues": 74,
       "pushed_at": "2026-12-21T07:18:02Z",
-      "stars": 8553,
+      "stars": 8614,
       "topics": [
         "abliterated",
         "cli",
@@ -38,11 +38,11 @@
     "51bodila/quant-trading-math": {
       "created_at": "2026-12-09T22:03:13Z",
       "description": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
-      "forks": 900,
+      "forks": 903,
       "language": "Python",
-      "open_issues": 8,
+      "open_issues": 9,
       "pushed_at": "2026-12-10T17:31:23Z",
-      "stars": 4160,
+      "stars": 4175,
       "topics": [
         "algorithmic-trading",
         "black-scholes",
@@ -55,11 +55,11 @@
     "ACE-Music/ACE-Music-V1-Flash": {
       "created_at": "2026-12-11T04:21:45Z",
       "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
-      "forks": 382,
+      "forks": 399,
       "language": "Python",
-      "open_issues": 37,
-      "pushed_at": "2026-12-24T02:12:27Z",
-      "stars": 7463,
+      "open_issues": 40,
+      "pushed_at": "2026-12-25T04:23:38Z",
+      "stars": 8033,
       "topics": [
         "llama-cpp",
         "local-ai",
@@ -72,14 +72,43 @@
         "vllm"
       ]
     },
+    "BerriAI/litellm": {
+      "created_at": "2023-07-27T00:09:52Z",
+      "description": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
+      "forks": 14390,
+      "language": "Python",
+      "open_issues": 6431,
+      "pushed_at": "2026-12-25T05:53:57Z",
+      "stars": 65837,
+      "topics": [
+        "ai-gateway",
+        "anthropic",
+        "azure-openai",
+        "bedrock",
+        "gateway",
+        "langchain",
+        "litellm",
+        "llm",
+        "llm-gateway",
+        "llmops",
+        "mcp-gateway",
+        "openai",
+        "openai-proxy",
+        "rust",
+        "rust-ai",
+        "vertex-ai"
+      ],
+      "trending_rank": 11,
+      "trending_stars_today": 75
+    },
     "Bndrwe/bob": {
       "created_at": "2026-12-18T20:56:48Z",
-      "description": "A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependencies.",
-      "forks": 321,
+      "description": "A 3D modeling, lighting and rendering engine for AI agents. One 1.25 MB file, no dependencies.",
+      "forks": 356,
       "language": "Python",
-      "open_issues": 50,
-      "pushed_at": "2026-12-24T00:36:11Z",
-      "stars": 3573,
+      "open_issues": 45,
+      "pushed_at": "2026-12-24T16:53:00Z",
+      "stars": 3903,
       "topics": [
         "3d",
         "agents",
@@ -96,11 +125,11 @@
     "Covex-Code/covex-neuron": {
       "created_at": "2026-12-05T14:06:06Z",
       "description": "Performance-engineered production LLM inference engine and NKI kernel stack for AWS Trainium, built on vLLM.",
-      "forks": 1772,
+      "forks": 1769,
       "language": "Python",
       "open_issues": 11,
-      "pushed_at": "2026-12-24T05:15:05Z",
-      "stars": 3444,
+      "pushed_at": "2026-12-24T11:29:51Z",
+      "stars": 3442,
       "topics": [
         "aws-trainium",
         "llm-inference",
@@ -111,23 +140,41 @@
         "vllm"
       ]
     },
+    "DEEIX-AI/cpui": {
+      "created_at": "2026-11-28T09:44:59Z",
+      "description": "Native desktop apps in Rust, rendered on the CPU.",
+      "forks": 173,
+      "language": "Rust",
+      "open_issues": 10,
+      "pushed_at": "2026-12-25T04:59:31Z",
+      "stars": 2826,
+      "topics": [
+        "cpui",
+        "framework",
+        "gui",
+        "icons",
+        "immediate-mode",
+        "rust",
+        "ui"
+      ]
+    },
     "GuangYiDing/OPPO-Pad-Mini-macOS-Release": {
       "created_at": "2026-12-16T14:12:21Z",
       "description": "Native macOS 27.3 on OPPO Pad Mini (OPD2515, 8.8-inch 2.5K 144Hz OLED) with iPadOS-grade touch UX, boot images & dual-boot guides",
-      "forks": 534,
+      "forks": 552,
       "language": "C++",
-      "open_issues": 44,
-      "pushed_at": "2026-12-24T03:05:20Z",
-      "stars": 3559
+      "open_issues": 46,
+      "pushed_at": "2026-12-25T03:16:46Z",
+      "stars": 3708
     },
     "HKUDS/Game-Anything": {
       "created_at": "2026-12-06T05:12:35Z",
       "description": "Game-Anything: Play Games. Learn Anything",
-      "forks": 891,
+      "forks": 913,
       "language": "JavaScript",
-      "open_issues": 19,
-      "pushed_at": "2026-12-24T05:49:43Z",
-      "stars": 9192,
+      "open_issues": 13,
+      "pushed_at": "2026-12-24T17:48:17Z",
+      "stars": 9324,
       "topics": [
         "agentic-ai",
         "ai-agents",
@@ -144,11 +191,11 @@
     "LewisOrton/tailremote": {
       "created_at": "2026-12-02T11:33:28Z",
       "description": "The fastest remote desktop. 0.5 MB native host (macOS · Windows · Linux), ultra-low-latency, butter smooth, over Tailscale & LAN.",
-      "forks": 1306,
+      "forks": 1383,
       "language": "C",
-      "open_issues": 68,
+      "open_issues": 77,
       "pushed_at": "2026-12-21T16:55:03Z",
-      "stars": 15448,
+      "stars": 16392,
       "topics": [
         "hevc",
         "hyprland",
@@ -167,20 +214,20 @@
     },
     "MiniMax-AI/MFlashKV": {
       "created_at": "2026-12-05T06:13:39Z",
-      "forks": 377,
+      "forks": 381,
       "language": "C++",
-      "open_issues": 28,
-      "pushed_at": "2026-12-15T18:33:23Z",
-      "stars": 3437
+      "open_issues": 29,
+      "pushed_at": "2026-12-24T12:47:11Z",
+      "stars": 3451
     },
     "Misakago/langcore-live2d-studio": {
       "created_at": "2026-12-09T12:17:22Z",
       "description": "LangCore Live2D Studio · 语核酱公益站 · 开源 WebGL2 动画与本地面捕工作台",
-      "forks": 463,
+      "forks": 470,
       "language": "TypeScript",
-      "open_issues": 63,
-      "pushed_at": "2026-12-24T05:40:59Z",
-      "stars": 3993,
+      "open_issues": 69,
+      "pushed_at": "2026-12-25T02:49:57Z",
+      "stars": 4040,
       "topics": [
         "2d-animation",
         "agent-skills",
@@ -205,22 +252,22 @@
     "NVIDIA/NOCA": {
       "created_at": "2026-07-21T22:04:12Z",
       "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
-      "forks": 942,
+      "forks": 1067,
       "language": "Python",
-      "open_issues": 98,
+      "open_issues": 106,
       "pushed_at": "2026-12-23T04:48:08Z",
-      "stars": 11412,
-      "trending_rank": 18,
-      "trending_stars_today": 2957
+      "stars": 12518,
+      "trending_rank": 4,
+      "trending_stars_today": 1669
     },
     "NousResearch/hermes-agent": {
       "created_at": "2025-07-22T22:22:28Z",
       "description": "The agent that grows with you",
-      "forks": 63202,
+      "forks": 63313,
       "language": "Python",
-      "open_issues": 58575,
-      "pushed_at": "2026-12-24T05:56:09Z",
-      "stars": 275815,
+      "open_issues": 58959,
+      "pushed_at": "2026-12-25T05:53:47Z",
+      "stars": 276032,
       "topics": [
         "ai",
         "ai-agent",
@@ -240,11 +287,11 @@
     "Nwflower/Reims-Go": {
       "created_at": "2026-11-28T10:38:22Z",
       "description": "Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机",
-      "forks": 440,
+      "forks": 446,
       "language": "Go",
-      "open_issues": 78,
-      "pushed_at": "2026-12-23T02:20:26Z",
-      "stars": 5331,
+      "open_issues": 79,
+      "pushed_at": "2026-12-24T17:49:34Z",
+      "stars": 5450,
       "topics": [
         "golang",
         "gpu-acceleration",
@@ -260,37 +307,37 @@
     },
     "QwenLM/Qwen-SVG": {
       "created_at": "2026-12-08T14:10:15Z",
-      "forks": 195,
+      "forks": 197,
       "open_issues": 8,
       "pushed_at": "2026-12-11T06:28:27Z",
-      "stars": 3891
+      "stars": 3912
     },
     "QwinkleTee/fastsh": {
       "created_at": "2026-12-06T10:15:16Z",
       "description": "Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe",
-      "forks": 198,
+      "forks": 201,
       "language": "Rust",
-      "open_issues": 34,
+      "open_issues": 43,
       "pushed_at": "2026-12-23T06:18:20Z",
-      "stars": 2812
+      "stars": 2834
     },
     "Reukix/Reloc": {
       "created_at": "2026-11-25T17:29:48Z",
       "description": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)",
-      "forks": 1715,
+      "forks": 1718,
       "language": "Swift",
       "open_issues": 0,
       "pushed_at": "2026-12-22T22:58:33Z",
-      "stars": 5749
+      "stars": 5776
     },
     "RitOnchain/awesome-claude-trading": {
       "created_at": "2026-12-08T10:52:45Z",
       "description": "Curated list of awesome Claude trading resources.",
-      "forks": 711,
+      "forks": 710,
       "language": "Python",
       "open_issues": 29,
       "pushed_at": "2026-12-09T10:21:23Z",
-      "stars": 4801,
+      "stars": 4815,
       "topics": [
         "algorithmic-trading",
         "claude"
@@ -299,49 +346,77 @@
     "RitOnchain/awesome-free-ai-apis": {
       "created_at": "2026-12-10T15:21:20Z",
       "description": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
-      "forks": 406,
+      "forks": 408,
       "language": "Python",
-      "open_issues": 20,
+      "open_issues": 21,
       "pushed_at": "2026-12-10T21:54:21Z",
-      "stars": 3371,
+      "stars": 3387,
       "topics": [
         "awesome-list",
         "free-llm-api"
       ]
     },
-    "TheAlgorithms/Python": {
-      "created_at": "2016-07-16T09:44:01Z",
-      "description": "All Algorithms implemented in Python",
-      "forks": 51408,
+    "Significant-Gravitas/AutoGPT": {
+      "created_at": "2023-03-16T09:21:07Z",
+      "description": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
+      "forks": 45757,
       "language": "Python",
-      "open_issues": 236,
-      "pushed_at": "2026-12-22T04:56:11Z",
-      "stars": 226949,
+      "open_issues": 768,
+      "pushed_at": "2026-12-25T05:50:56Z",
+      "stars": 188715,
       "topics": [
-        "algorithm",
-        "algorithm-competitions",
-        "algorithms-implemented",
-        "algos",
-        "community-driven",
-        "education",
-        "hacktoberfest",
-        "interview",
-        "learn",
-        "practice",
+        "agentic-ai",
+        "agentic-workflow",
+        "agents",
+        "ai",
+        "ai-agent-builder",
+        "ai-agents",
+        "artificial-intelligence",
+        "automation",
+        "autonomous-agents",
+        "claude",
+        "gpt",
+        "llm",
+        "mcp",
+        "mcp-client",
+        "n8n-alternative",
+        "no-code",
+        "openai",
         "python",
-        "searches",
-        "sorting-algorithms",
-        "sorts"
+        "self-hosted",
+        "workflow-automation"
       ]
+    },
+    "Thysrael/Horizon": {
+      "created_at": "2026-02-20T08:22:45Z",
+      "description": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+      "forks": 2484,
+      "language": "Python",
+      "open_issues": 11,
+      "pushed_at": "2026-12-25T05:49:37Z",
+      "stars": 17200,
+      "topics": [
+        "aggregator",
+        "feishu-bot",
+        "llm",
+        "mcp",
+        "news",
+        "openclaw",
+        "personal-assistant",
+        "python",
+        "webhook"
+      ],
+      "trending_rank": 17,
+      "trending_stars_today": 361
     },
     "affaan-m/ECC": {
       "created_at": "2026-01-18T00:51:51Z",
       "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
-      "forks": 47780,
+      "forks": 47870,
       "language": "JavaScript",
-      "open_issues": 242,
+      "open_issues": 258,
       "pushed_at": "2026-12-23T12:51:01Z",
-      "stars": 327571,
+      "stars": 328300,
       "topics": [
         "ai-agents",
         "anthropic",
@@ -356,11 +431,11 @@
     "alesha-pro/llm.asm": {
       "created_at": "2026-11-25T07:28:51Z",
       "description": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-reload).",
-      "forks": 1410,
+      "forks": 1413,
       "language": "Assembly",
-      "open_issues": 75,
-      "pushed_at": "2026-12-23T21:52:29Z",
-      "stars": 9450,
+      "open_issues": 79,
+      "pushed_at": "2026-12-24T21:55:23Z",
+      "stars": 9500,
       "topics": [
         "assembly",
         "avx2",
@@ -381,11 +456,11 @@
     "alibaba/open-code-review": {
       "created_at": "2026-05-18T02:16:36Z",
       "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
-      "forks": 4682,
+      "forks": 4711,
       "language": "Go",
-      "open_issues": 306,
-      "pushed_at": "2026-12-24T03:41:43Z",
-      "stars": 60501,
+      "open_issues": 321,
+      "pushed_at": "2026-12-25T05:52:04Z",
+      "stars": 60941,
       "topics": [
         "agent",
         "agent-skills",
@@ -394,17 +469,17 @@
         "harness",
         "repository-level-context"
       ],
-      "trending_rank": 21,
-      "trending_stars_today": 414
+      "trending_rank": 10,
+      "trending_stars_today": 444
     },
     "anomalyco/blood": {
       "created_at": "2026-12-12T01:26:58Z",
       "description": "A stupidly fast language for building anything.",
-      "forks": 249,
+      "forks": 346,
       "language": "C",
-      "open_issues": 1561,
-      "pushed_at": "2026-12-24T05:57:58Z",
-      "stars": 7895,
+      "open_issues": 1961,
+      "pushed_at": "2026-12-25T05:53:41Z",
+      "stars": 10049,
       "topics": [
         "blood",
         "cli",
@@ -417,20 +492,20 @@
     "anomalyco/opencode": {
       "created_at": "2025-04-30T20:08:00Z",
       "description": "The open source coding agent.",
-      "forks": 32548,
+      "forks": 32623,
       "language": "Rust",
-      "open_issues": 4743,
-      "pushed_at": "2026-12-24T05:50:49Z",
-      "stars": 235745
+      "open_issues": 4018,
+      "pushed_at": "2026-12-25T05:51:38Z",
+      "stars": 236082
     },
     "anshpay/simbox": {
       "created_at": "2026-12-08T11:49:20Z",
       "description": "Open-source execution fabric for mobile & Apple development: Linux x86sim/KVM/Android, outbound Mac/device mesh, policy routing, .simtrace/.simstate, and visual sweeps.",
       "forks": 341,
       "language": "Python",
-      "open_issues": 3,
-      "pushed_at": "2026-12-24T05:34:22Z",
-      "stars": 3764,
+      "open_issues": 6,
+      "pushed_at": "2026-12-25T05:32:52Z",
+      "stars": 3777,
       "topics": [
         "apple",
         "devtools",
@@ -448,82 +523,45 @@
     },
     "anthropics/rattle": {
       "created_at": "2026-12-17T15:10:54Z",
-      "forks": 2727,
+      "forks": 2775,
       "language": "Rust",
-      "open_issues": 697,
+      "open_issues": 706,
       "pushed_at": "2026-12-17T18:59:46Z",
-      "stars": 32564
+      "stars": 33040
+    },
+    "anthropics/sandbox-runtime": {
+      "created_at": "2025-10-20T02:52:10Z",
+      "description": "A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container.",
+      "forks": 760,
+      "language": "TypeScript",
+      "open_issues": 428,
+      "pushed_at": "2026-12-23T00:29:25Z",
+      "stars": 8472,
+      "trending_rank": 15,
+      "trending_stars_today": 435
     },
     "anthropics/skills": {
       "created_at": "2025-09-22T15:53:31Z",
       "description": "Public repository for Agent Skills",
-      "forks": 24674,
+      "forks": 24712,
       "language": "Python",
-      "open_issues": 1672,
+      "open_issues": 1674,
       "pushed_at": "2026-12-22T19:50:01Z",
-      "stars": 211394,
+      "stars": 212000,
       "topics": [
         "agent-skills"
-      ]
-    },
-    "apache/kafka": {
-      "created_at": "2011-08-15T18:06:16Z",
-      "description": "Apache Kafka - A distributed event streaming platform",
-      "forks": 15793,
-      "language": "Java",
-      "open_issues": 796,
-      "pushed_at": "2026-12-24T05:03:31Z",
-      "stars": 34491,
-      "topics": [
-        "java",
-        "kafka",
-        "scala",
-        "streaming"
       ],
-      "trending_rank": 3,
-      "trending_stars_today": 17
-    },
-    "appwrite/appwrite": {
-      "created_at": "2019-04-08T16:36:25Z",
-      "description": "The open-source cloud for agents & devs. Including Auth, Databases, Storage, Functions, Messaging, Hosting, Realtime, WAF and more",
-      "forks": 5942,
-      "language": "TypeScript",
-      "open_issues": 493,
-      "pushed_at": "2026-12-24T05:20:13Z",
-      "stars": 59277,
-      "topics": [
-        "android",
-        "appwrite",
-        "backend",
-        "backend-as-a-service",
-        "docker",
-        "firebase",
-        "firewall",
-        "flutter",
-        "hosting",
-        "ios",
-        "javascript",
-        "nextjs",
-        "react",
-        "react-native",
-        "reactnative",
-        "self-hosted",
-        "selfhosted",
-        "supabase",
-        "swift",
-        "web"
-      ],
-      "trending_rank": 20,
-      "trending_stars_today": 34
+      "trending_rank": 13,
+      "trending_stars_today": 414
     },
     "avelino/awesome-go": {
       "created_at": "2014-07-06T13:42:15Z",
       "description": "A curated list of awesome Go frameworks, libraries and software",
-      "forks": 13903,
+      "forks": 13908,
       "language": "Go",
-      "open_issues": 84,
-      "pushed_at": "2026-12-23T11:41:47Z",
-      "stars": 201452,
+      "open_issues": 83,
+      "pushed_at": "2026-12-24T23:48:47Z",
+      "stars": 201652,
       "topics": [
         "awesome",
         "awesome-list",
@@ -536,20 +574,20 @@
     "azakhary/humanoit": {
       "created_at": "2026-12-15T16:09:30Z",
       "description": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
-      "forks": 1074,
+      "forks": 1121,
       "language": "JavaScript",
-      "open_issues": 38,
-      "pushed_at": "2026-12-23T13:00:55Z",
-      "stars": 7303
+      "open_issues": 24,
+      "pushed_at": "2026-12-24T13:21:11Z",
+      "stars": 7638
     },
     "baidu/Unlimited-SVG": {
       "created_at": "2026-11-25T03:33:15Z",
       "description": "Unlimited SVG Works: Trace On — Projection of Visual Worlds into SVG-Anything",
-      "forks": 501,
+      "forks": 511,
       "language": "Python",
       "open_issues": 35,
       "pushed_at": "2026-12-16T06:53:11Z",
-      "stars": 6050
+      "stars": 6098
     },
     "beautifulrem/tdl-next": {
       "created_at": "2026-11-26T17:00:03Z",
@@ -557,8 +595,8 @@
       "forks": 69,
       "language": "Rust",
       "open_issues": 0,
-      "pushed_at": "2026-12-24T04:09:17Z",
-      "stars": 3079,
+      "pushed_at": "2026-12-25T05:50:02Z",
+      "stars": 3091,
       "topics": [
         "cli",
         "downloader",
@@ -579,11 +617,11 @@
     "cloudspannerecosystem/spannercg": {
       "created_at": "2026-11-30T18:29:29Z",
       "description": "Spanner Code Graph empowers coding agents with enterprise codebase context.",
-      "forks": 162,
+      "forks": 184,
       "language": "TypeScript",
-      "open_issues": 43,
+      "open_issues": 56,
       "pushed_at": "2026-12-23T23:48:36Z",
-      "stars": 3283,
+      "stars": 3559,
       "topics": [
         "code-graph",
         "code-graphs",
@@ -593,11 +631,11 @@
     "codeWithNitish01/OpenUltron": {
       "created_at": "2026-11-28T06:10:41Z",
       "description": "Your own voice AI assistant for Windows and Android, for $0. Talk to it, or let Pilot use your PC or phone for you. Asks before anything risky. Free AI keys or fully offline. Open source, built on Stanford's OpenJarvis.",
-      "forks": 584,
+      "forks": 635,
       "language": "Python",
-      "open_issues": 78,
-      "pushed_at": "2026-12-24T03:28:57Z",
-      "stars": 3590,
+      "open_issues": 96,
+      "pushed_at": "2026-12-25T03:47:33Z",
+      "stars": 3960,
       "topics": [
         "ai-agent",
         "ai-assistant",
@@ -621,31 +659,14 @@
         "windows"
       ]
     },
-    "codecrafters-io/build-your-own-x": {
-      "created_at": "2018-05-09T12:03:18Z",
-      "description": "Master programming by recreating your favorite technologies from scratch.",
-      "forks": 53203,
-      "language": "Markdown",
-      "open_issues": 674,
-      "pushed_at": "2026-12-22T06:37:35Z",
-      "stars": 570811,
-      "topics": [
-        "awesome-list",
-        "free",
-        "programming",
-        "tutorial-code",
-        "tutorial-exercises",
-        "tutorials"
-      ]
-    },
     "deepseek-ai/deepseek-harness": {
       "created_at": "2026-08-13T11:56:32Z",
       "description": "DeepSeek Harness: Everything is a Plugin.",
-      "forks": 37739,
+      "forks": 37801,
       "language": "TypeScript",
       "open_issues": 0,
       "pushed_at": "2026-12-23T13:48:56Z",
-      "stars": 299459,
+      "stars": 299950,
       "topics": [
         "ai-agents",
         "cordis",
@@ -653,33 +674,14 @@
         "dsh-plugin"
       ]
     },
-    "dmlc/xgboost": {
-      "created_at": "2014-02-06T17:28:03Z",
-      "description": "Scalable, Portable and Distributed Gradient Boosting (GBDT, GBRT or GBM) Library,  for Python, R, Java, Scala, C and more. Runs on single machine, Hadoop, Spark, Dask, Flink and DataFlow",
-      "forks": 9049,
-      "language": "C++",
-      "open_issues": 479,
-      "pushed_at": "2026-12-23T13:27:44Z",
-      "stars": 29200,
-      "topics": [
-        "distributed-systems",
-        "gbdt",
-        "gbm",
-        "gbrt",
-        "machine-learning",
-        "xgboost"
-      ],
-      "trending_rank": 7,
-      "trending_stars_today": 5
-    },
     "doorlessai/explainer-video": {
       "created_at": "2026-12-06T11:32:02Z",
       "description": "Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code — $0 AI video cost. Skill for Claude Code, Codex, Antigravity & Cursor.",
-      "forks": 932,
+      "forks": 990,
       "language": "HTML",
       "open_issues": 1,
-      "pushed_at": "2026-12-24T02:51:44Z",
-      "stars": 5908,
+      "pushed_at": "2026-12-25T03:18:46Z",
+      "stars": 6229,
       "topics": [
         "agent-skills",
         "claude-code",
@@ -706,86 +708,79 @@
     "earendil-works/pi": {
       "created_at": "2025-08-09T14:03:50Z",
       "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
-      "forks": 16774,
+      "forks": 16826,
       "language": "TypeScript",
-      "open_issues": 340,
-      "pushed_at": "2026-12-23T23:36:24Z",
-      "stars": 129069,
-      "trending_rank": 19,
-      "trending_stars_today": 526
+      "open_issues": 346,
+      "pushed_at": "2026-12-25T02:31:29Z",
+      "stars": 129507,
+      "trending_rank": 5,
+      "trending_stars_today": 422
     },
-    "electron/electron": {
-      "created_at": "2013-04-12T01:47:36Z",
-      "description": ":electron: Build cross-platform desktop apps with JavaScript, HTML, and CSS",
-      "forks": 18011,
-      "language": "C++",
-      "open_issues": 840,
-      "pushed_at": "2026-12-23T13:51:11Z",
-      "stars": 124564,
+    "f/prompts.chat": {
+      "created_at": "2022-12-05T13:54:13Z",
+      "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
+      "forks": 22938,
+      "language": "MDX",
+      "open_issues": 123,
+      "pushed_at": "2026-12-24T07:09:33Z",
+      "stars": 181295,
       "topics": [
-        "c-plus-plus",
-        "chrome",
-        "css",
-        "electron",
-        "html",
-        "javascript",
-        "nodejs",
-        "v8",
-        "works-with-codespaces"
-      ],
-      "trending_rank": 10,
-      "trending_stars_today": 17
-    },
-    "eslint/eslint": {
-      "created_at": "2013-06-29T23:59:48Z",
-      "description": "Find and fix problems in your JavaScript code.",
-      "forks": 5241,
-      "language": "JavaScript",
-      "open_issues": 151,
-      "pushed_at": "2026-12-23T17:21:16Z",
-      "stars": 27793,
-      "topics": [
-        "ecmascript",
-        "eslint",
-        "javascript",
-        "linter",
-        "static-code-analysis"
-      ],
-      "trending_rank": 11,
-      "trending_stars_today": 4
-    },
-    "evanw/esbuild": {
-      "created_at": "2016-06-14T16:08:50Z",
-      "description": "An extremely fast bundler for the web",
-      "forks": 1448,
-      "language": "Go",
-      "open_issues": 771,
-      "pushed_at": "2026-08-09T17:20:12Z",
-      "stars": 40354,
-      "topics": [
-        "bundler",
-        "commonjs",
-        "compiler",
-        "css",
-        "esm",
-        "javascript",
-        "jsx",
-        "minifier",
-        "react",
-        "tsx",
+        "ai",
+        "artificial-intelligence",
+        "awesome-list",
+        "chatgpt",
+        "chatgpt-prompts",
+        "claude",
+        "gemini",
+        "gpt",
+        "gpt-4",
+        "llm",
+        "machine-learning",
+        "nextjs",
+        "open-source",
+        "openai",
+        "prompt-engineering",
+        "prompts",
+        "prompts-chat",
         "typescript"
       ],
-      "trending_rank": 23,
-      "trending_stars_today": 4
+      "trending_rank": 8,
+      "trending_stars_today": 127
+    },
+    "fastrepl/anarlog": {
+      "created_at": "2024-12-09T02:51:21Z",
+      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+      "forks": 1056,
+      "language": "Rust",
+      "open_issues": 48,
+      "pushed_at": "2026-12-25T05:54:10Z",
+      "stars": 14283,
+      "topics": [
+        "ai-notetaker",
+        "byok",
+        "gpui",
+        "local-first",
+        "mcp",
+        "meeting-notes",
+        "notetaking",
+        "open-source",
+        "privacy",
+        "rust",
+        "sqlite",
+        "typescript",
+        "whisper"
+      ],
+      "trending_rank": 12,
+      "trending_stars_today": 373
     },
     "firecrawl/firecrawl": {
       "created_at": "2024-04-15T21:02:29Z",
       "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-      "forks": 11655,
+      "forks": 11671,
       "language": "TypeScript",
-      "open_issues": 1094,
-      "pushed_at": "2026-12-24T05:13:41Z",
-      "stars": 223528,
+      "open_issues": 1115,
+      "pushed_at": "2026-12-25T01:17:01Z",
+      "stars": 223806,
       "topics": [
         "ai",
         "ai-agents",
@@ -808,14 +803,44 @@
         "webscraping"
       ]
     },
+    "flutter/flutter": {
+      "created_at": "2015-03-06T22:54:58Z",
+      "description": "Flutter makes it easy and fast to build beautiful apps for mobile and beyond",
+      "forks": 31530,
+      "language": "Dart",
+      "open_issues": 13847,
+      "pushed_at": "2026-12-24T16:05:24Z",
+      "stars": 181765,
+      "topics": [
+        "android",
+        "app-framework",
+        "cross-platform",
+        "dart",
+        "dart-platform",
+        "desktop",
+        "flutter",
+        "flutter-package",
+        "fuchsia",
+        "ios",
+        "linux-desktop",
+        "macos",
+        "material-design",
+        "mobile",
+        "mobile-development",
+        "skia",
+        "web",
+        "web-framework",
+        "windows"
+      ]
+    },
     "freeCodeCamp/freeCodeCamp": {
       "created_at": "2014-12-24T17:49:19Z",
       "description": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.",
-      "forks": 46880,
+      "forks": 46887,
       "language": "TypeScript",
-      "open_issues": 156,
+      "open_issues": 175,
       "pushed_at": "2026-12-24T02:44:59Z",
-      "stars": 460515,
+      "stars": 460545,
       "topics": [
         "careers",
         "certification",
@@ -837,11 +862,11 @@
     "future-agi/omega": {
       "created_at": "2026-12-10T07:24:56Z",
       "description": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
-      "forks": 109,
+      "forks": 117,
       "language": "TypeScript",
-      "open_issues": 75,
-      "pushed_at": "2026-12-24T05:34:10Z",
-      "stars": 3026,
+      "open_issues": 72,
+      "pushed_at": "2026-12-25T05:49:04Z",
+      "stars": 4829,
       "topics": [
         "agent-framework",
         "ai-agents",
@@ -856,11 +881,11 @@
     "gary23w/f-ck_data_brokers": {
       "created_at": "2026-11-26T17:53:07Z",
       "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
-      "forks": 839,
+      "forks": 857,
       "language": "Python",
-      "open_issues": 11,
-      "pushed_at": "2026-12-23T14:06:25Z",
-      "stars": 11573,
+      "open_issues": 7,
+      "pushed_at": "2026-12-24T22:49:41Z",
+      "stars": 11740,
       "topics": [
         "ccpa",
         "cli",
@@ -879,57 +904,63 @@
         "python"
       ]
     },
-    "gohugoio/hugo": {
-      "created_at": "2013-07-04T15:26:26Z",
-      "description": "The world’s fastest framework for building websites.",
-      "forks": 8494,
-      "language": "Go",
-      "open_issues": 255,
-      "pushed_at": "2026-12-24T02:08:28Z",
-      "stars": 90951,
-      "topics": [
-        "blog-engine",
-        "cms",
-        "content-management-system",
-        "documentation-tool",
-        "go",
-        "hugo",
-        "static-site-generator"
-      ],
-      "trending_rank": 13,
-      "trending_stars_today": 14
+    "google-gemini/demolab": {
+      "created_at": "2026-10-20T10:05:59Z",
+      "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+      "forks": 601,
+      "language": "JavaScript",
+      "open_issues": 9,
+      "pushed_at": "2026-12-24T15:00:21Z",
+      "stars": 9582,
+      "trending_rank": 2,
+      "trending_stars_today": 560
     },
-    "golang/go": {
-      "created_at": "2014-08-19T04:33:40Z",
-      "description": "The Go programming language",
-      "forks": 19595,
-      "language": "Go",
-      "open_issues": 10289,
-      "pushed_at": "2026-12-23T21:30:53Z",
-      "stars": 138442,
+    "google/skills": {
+      "created_at": "2026-03-31T19:02:20Z",
+      "description": "Agent Skills for Google products and technologies",
+      "forks": 2275,
+      "language": "Python",
+      "open_issues": 55,
+      "pushed_at": "2026-12-24T13:30:15Z",
+      "stars": 27536,
       "topics": [
-        "go",
-        "golang",
-        "language",
-        "programming-language"
+        "google",
+        "googlecloud",
+        "skills"
       ],
-      "trending_rank": 6,
-      "trending_stars_today": 45
+      "trending_rank": 3,
+      "trending_stars_today": 267
     },
-    "google/anneal": {
-      "created_at": "2026-11-24T18:24:40Z",
-      "description": "Formal verification for Rust programs in Lean 4",
-      "forks": 165,
-      "language": "Lean",
-      "open_issues": 560,
-      "pushed_at": "2026-12-22T20:31:10Z",
-      "stars": 4850,
+    "hacksider/Deep-Live-Cam": {
+      "created_at": "2023-09-24T13:19:31Z",
+      "description": "real time face swap and one-click video deepfake with only a single image",
+      "forks": 14857,
+      "language": "Python",
+      "open_issues": 54,
+      "pushed_at": "2026-12-20T02:03:05Z",
+      "stars": 102085,
       "topics": [
-        "formal-verification",
-        "lean4",
-        "rust",
-        "verification"
-      ]
+        "ai",
+        "ai-deep-fake",
+        "ai-face",
+        "ai-webcam",
+        "artificial-intelligence",
+        "deep-fake",
+        "deepfake",
+        "deepfake-webcam",
+        "faceswap",
+        "fake-webcam",
+        "gan",
+        "real-time-deepfake",
+        "realtime",
+        "realtime-deepfake",
+        "realtime-face-changer",
+        "video-deepfake",
+        "webcam",
+        "webcamera"
+      ],
+      "trending_rank": 9,
+      "trending_stars_today": 450
     },
     "ibelick/skills": {
       "created_at": "2026-11-30T08:15:42Z",
@@ -938,7 +969,7 @@
       "language": "JavaScript",
       "open_issues": 6,
       "pushed_at": "2026-12-22T14:21:31Z",
-      "stars": 3790,
+      "stars": 3805,
       "topics": [
         "skills"
       ]
@@ -946,11 +977,11 @@
     "isaac-btw/AmericasLauncher": {
       "created_at": "2026-11-25T11:02:41Z",
       "description": "A modern Windows launcher that automatically sets up, updates, builds, and launches Xbox Series X|S (GDK) compatibility layers on Windows — with live port progress tracking built in.",
-      "forks": 333,
+      "forks": 337,
       "language": "C#",
-      "open_issues": 38,
-      "pushed_at": "2026-12-24T02:23:46Z",
-      "stars": 3724,
+      "open_issues": 14,
+      "pushed_at": "2026-12-25T05:33:37Z",
+      "stars": 3774,
       "topics": [
         "launcher",
         "port",
@@ -961,47 +992,31 @@
     "jonathanmuller/NoModem": {
       "created_at": "2026-12-17T08:51:46Z",
       "description": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
-      "forks": 1475,
+      "forks": 1526,
       "language": "C",
-      "open_issues": 14,
+      "open_issues": 16,
       "pushed_at": "2026-12-23T22:57:06Z",
-      "stars": 11086
+      "stars": 11393
     },
     "kalil0321/reverse-api-engineer": {
       "created_at": "2025-12-23T14:04:45Z",
       "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
-      "forks": 874,
+      "forks": 964,
       "language": "Python",
-      "open_issues": 9,
-      "pushed_at": "2026-12-23T04:26:08Z",
-      "stars": 8907,
-      "trending_rank": 17,
-      "trending_stars_today": 851
-    },
-    "keycloak/keycloak": {
-      "created_at": "2013-07-02T13:38:51Z",
-      "description": "Open Source Identity and Access Management For Modern Applications and Services",
-      "forks": 9422,
-      "language": "Java",
-      "open_issues": 3843,
-      "pushed_at": "2026-12-24T05:27:59Z",
-      "stars": 38652,
-      "topics": [
-        "keycloak",
-        "oidc",
-        "saml"
-      ],
-      "trending_rank": 16,
-      "trending_stars_today": 23
+      "open_issues": 6,
+      "pushed_at": "2026-12-24T21:03:44Z",
+      "stars": 10380,
+      "trending_rank": 7,
+      "trending_stars_today": 986
     },
     "lymvista/DeskDive": {
       "created_at": "2026-12-15T09:45:49Z",
       "description": "Native Rust alternative to OpenAI Skydive (~14-17 MB) for Linux, macOS & Windows. <6 ms capture, instant takeover, zero telemetry, DeepSeek/Ollama/any model + MCP.",
-      "forks": 672,
+      "forks": 701,
       "language": "Rust",
-      "open_issues": 54,
-      "pushed_at": "2026-12-23T22:00:41Z",
-      "stars": 5936,
+      "open_issues": 59,
+      "pushed_at": "2026-12-25T04:35:49Z",
+      "stars": 6177,
       "topics": [
         "claude-code",
         "codex",
@@ -1028,20 +1043,20 @@
     "mattpocock/skills": {
       "created_at": "2026-02-03T11:15:53Z",
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
-      "forks": 30179,
+      "forks": 30233,
       "language": "Shell",
-      "open_issues": 234,
+      "open_issues": 237,
       "pushed_at": "2026-12-23T14:30:54Z",
-      "stars": 356398
+      "stars": 357058
     },
     "microsoft/vscode": {
       "created_at": "2015-09-03T20:23:38Z",
       "description": "Visual Studio Code",
-      "forks": 43472,
+      "forks": 43493,
       "language": "TypeScript",
-      "open_issues": 20834,
-      "pushed_at": "2026-12-24T05:52:27Z",
-      "stars": 194572,
+      "open_issues": 20814,
+      "pushed_at": "2026-12-25T05:26:58Z",
+      "stars": 194636,
       "topics": [
         "editor",
         "electron",
@@ -1050,64 +1065,14 @@
         "visual-studio-code"
       ]
     },
-    "mlflow/mlflow": {
-      "created_at": "2018-06-05T16:05:58Z",
-      "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
-      "forks": 6811,
-      "language": "Python",
-      "open_issues": 1292,
-      "pushed_at": "2026-12-24T05:45:25Z",
-      "stars": 29710,
-      "topics": [
-        "agentops",
-        "agents",
-        "ai",
-        "ai-governance",
-        "apache-spark",
-        "evaluation",
-        "langchain",
-        "llm-evaluation",
-        "llm-observability",
-        "llmops",
-        "machine-learning",
-        "mlflow",
-        "mlops",
-        "model-management",
-        "observability",
-        "open-source",
-        "openai",
-        "prompt-engineering",
-        "self-hosted",
-        "tracing"
-      ],
-      "trending_rank": 1,
-      "trending_stars_today": 14
-    },
-    "mongodb/mongo": {
-      "created_at": "2009-01-15T16:15:18Z",
-      "description": "The MongoDB Database",
-      "forks": 5872,
-      "language": "C++",
-      "open_issues": 57,
-      "pushed_at": "2026-12-24T03:55:45Z",
-      "stars": 28815,
-      "topics": [
-        "c-plus-plus",
-        "database",
-        "mongodb",
-        "nosql"
-      ],
-      "trending_rank": 15,
-      "trending_stars_today": 7
-    },
     "morluto/rea": {
       "created_at": "2026-04-14T00:51:32Z",
       "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
-      "forks": 121233,
+      "forks": 121345,
       "language": "TypeScript",
-      "open_issues": 1231,
-      "pushed_at": "2026-12-24T05:54:43Z",
-      "stars": 509159,
+      "open_issues": 1190,
+      "pushed_at": "2026-12-25T05:53:51Z",
+      "stars": 510136,
       "topics": [
         "agent-skills",
         "ai",
@@ -1131,31 +1096,6 @@
         "typescript"
       ]
     },
-    "mrdoob/three.js": {
-      "created_at": "2010-03-23T18:58:01Z",
-      "description": "JavaScript 3D Library.",
-      "forks": 37470,
-      "language": "JavaScript",
-      "open_issues": 411,
-      "pushed_at": "2026-12-24T00:55:07Z",
-      "stars": 122389,
-      "topics": [
-        "3d",
-        "augmented-reality",
-        "canvas",
-        "html5",
-        "javascript",
-        "svg",
-        "virtual-reality",
-        "webaudio",
-        "webgl",
-        "webgl2",
-        "webgpu",
-        "webxr"
-      ],
-      "trending_rank": 22,
-      "trending_stars_today": 150
-    },
     "mrnote-ai/MRNote": {
       "created_at": "2026-12-02T12:46:30Z",
       "description": "There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing, planning and real Word, Excel, PowerPoint and PDF editing all together. Built on open-source editors, collaborative and ready to use. MRNote grew out of MR Office (5k+ stars on GitHub).",
@@ -1163,7 +1103,7 @@
       "language": "TypeScript",
       "open_issues": 0,
       "pushed_at": "2026-12-20T16:28:04Z",
-      "stars": 4212,
+      "stars": 4301,
       "topics": [
         "ai",
         "app",
@@ -1187,23 +1127,32 @@
         "xlsx"
       ]
     },
+    "msitarzewski/agency-agents": {
+      "created_at": "2025-10-13T12:12:29Z",
+      "description": "A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes, and proven deliverables.",
+      "forks": 29098,
+      "language": "Shell",
+      "open_issues": 299,
+      "pushed_at": "2026-12-25T01:20:50Z",
+      "stars": 177909
+    },
     "mxhm11cr/WSM": {
       "created_at": "2026-12-02T08:36:55Z",
       "description": "Run Mac apps on Windows in separate windows or use the full desktop in Mac mode. Generally stable with macOS Tahoe; macOS 27 remains experimental. Download only from the official repository: https://github.com/mxhm11cr/WSM/releases",
-      "forks": 537,
+      "forks": 548,
       "language": "C++",
-      "open_issues": 106,
+      "open_issues": 111,
       "pushed_at": "2026-12-20T17:05:09Z",
-      "stars": 8374
+      "stars": 8465
     },
     "n8n-io/n8n": {
       "created_at": "2019-06-22T09:24:21Z",
       "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
-      "forks": 61971,
+      "forks": 61987,
       "language": "TypeScript",
-      "open_issues": 1167,
-      "pushed_at": "2026-12-24T05:57:55Z",
-      "stars": 215233,
+      "open_issues": 1161,
+      "pushed_at": "2026-12-25T05:49:27Z",
+      "stars": 215448,
       "topics": [
         "ai",
         "apis",
@@ -1225,18 +1174,16 @@
         "typescript",
         "workflow",
         "workflow-automation"
-      ],
-      "trending_rank": 9,
-      "trending_stars_today": 139
+      ]
     },
     "nextlevelbuilder/ui-ux-pro-max-skill": {
       "created_at": "2025-11-30T11:36:31Z",
       "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
-      "forks": 17624,
+      "forks": 17755,
       "language": "Python",
-      "open_issues": 128,
-      "pushed_at": "2026-12-23T16:04:40Z",
-      "stars": 168820,
+      "open_issues": 144,
+      "pushed_at": "2026-12-25T04:08:15Z",
+      "stars": 170497,
       "topics": [
         "ai-skills",
         "antigravity",
@@ -1258,17 +1205,17 @@
         "uikit",
         "windsurf-ai"
       ],
-      "trending_rank": 14,
-      "trending_stars_today": 1249
+      "trending_rank": 1,
+      "trending_stars_today": 1251
     },
     "nexu-io/opengame": {
       "created_at": "2026-11-25T10:35:45Z",
       "description": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
-      "forks": 1137,
+      "forks": 1152,
       "language": "TypeScript",
-      "open_issues": 330,
-      "pushed_at": "2026-12-24T05:57:30Z",
-      "stars": 7563,
+      "open_issues": 313,
+      "pushed_at": "2026-12-25T05:43:46Z",
+      "stars": 7680,
       "topics": [
         "agent-skills",
         "ai-agents",
@@ -1292,43 +1239,14 @@
         "wechat-minigame"
       ]
     },
-    "nilbuild/developer-roadmap": {
-      "created_at": "2017-03-15T13:45:52Z",
-      "description": "Interactive roadmaps, guides and other educational content to help developers grow in their careers.",
-      "forks": 45543,
-      "language": "TypeScript",
-      "open_issues": 12,
-      "pushed_at": "2026-12-22T12:39:32Z",
-      "stars": 374472,
-      "topics": [
-        "angular-roadmap",
-        "backend-roadmap",
-        "blockchain-roadmap",
-        "computer-science",
-        "dba-roadmap",
-        "developer-roadmap",
-        "devops-roadmap",
-        "frontend-roadmap",
-        "go-roadmap",
-        "java-roadmap",
-        "javascript-roadmap",
-        "nodejs-roadmap",
-        "python-roadmap",
-        "qa-roadmap",
-        "react-roadmap",
-        "roadmap",
-        "software-architect-roadmap",
-        "vue-roadmap"
-      ]
-    },
     "nvdriver/nvdriver": {
       "created_at": "2026-11-27T20:42:34Z",
       "description": "Clean-room Rust Linux kernel driver for NVIDIA GPUs (Maxwell through Blackwell) with stock 580/620 CUDA, NVML, Vulkan, and DRM/KMS compatibility",
-      "forks": 1285,
+      "forks": 1304,
       "language": "Rust",
-      "open_issues": 396,
-      "pushed_at": "2026-12-24T05:38:41Z",
-      "stars": 10136,
+      "open_issues": 392,
+      "pushed_at": "2026-12-25T05:52:22Z",
+      "stars": 10303,
       "topics": [
         "cuda",
         "drm",
@@ -1343,11 +1261,11 @@
     "obra/superpowers": {
       "created_at": "2025-10-09T19:45:18Z",
       "description": "An agentic skills framework & software development methodology that works.",
-      "forks": 30359,
+      "forks": 30408,
       "language": "Shell",
-      "open_issues": 249,
+      "open_issues": 254,
       "pushed_at": "2026-12-24T02:10:43Z",
-      "stars": 343000,
+      "stars": 343404,
       "topics": [
         "ai",
         "brainstorming",
@@ -1359,49 +1277,48 @@
         "superpowers"
       ]
     },
-    "ohmyzsh/ohmyzsh": {
-      "created_at": "2009-08-28T18:15:37Z",
-      "description": "🙃 A delightful, community-driven framework for managing your zsh configuration. Built by 2,600+ contributors, with hundreds of plugins (git, rails, laravel, node, python, docker, kubectl, aws, and more), themes to spice up your terminal, and automatic updates to keep your command line feeling like home.",
-      "forks": 26463,
-      "language": "Shell",
-      "open_issues": 92,
-      "pushed_at": "2026-12-22T12:13:36Z",
-      "stars": 191531,
+    "ollama/ollama": {
+      "created_at": "2023-06-26T19:39:32Z",
+      "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
+      "forks": 19874,
+      "language": "Go",
+      "open_issues": 5349,
+      "pushed_at": "2026-12-25T04:58:28Z",
+      "stars": 191323,
       "topics": [
-        "cli",
-        "cli-app",
-        "oh-my-zsh",
-        "oh-my-zsh-plugin",
-        "oh-my-zsh-theme",
-        "ohmyzsh",
-        "plugin-framework",
-        "plugins",
-        "productivity",
-        "shell",
-        "terminal",
-        "theme",
-        "themes",
-        "zsh",
-        "zsh-configuration"
+        "deepseek",
+        "gemma",
+        "glm",
+        "go",
+        "golang",
+        "gpt-oss",
+        "llama",
+        "llm",
+        "llms",
+        "minimax",
+        "mistral",
+        "muse",
+        "ollama",
+        "qwen"
       ]
     },
     "openai/mcpfs": {
       "created_at": "2026-12-01T22:52:12Z",
       "description": "MCP Filesystem Tools",
-      "forks": 241,
+      "forks": 243,
       "language": "Rust",
-      "open_issues": 69,
+      "open_issues": 71,
       "pushed_at": "2026-12-01T22:52:24Z",
-      "stars": 4220
+      "stars": 4236
     },
     "openclaw/openclaw": {
       "created_at": "2025-11-24T10:16:47Z",
       "description": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞",
-      "forks": 83279,
+      "forks": 83292,
       "language": "TypeScript",
-      "open_issues": 10014,
-      "pushed_at": "2026-12-24T05:57:58Z",
-      "stars": 396694,
+      "open_issues": 10091,
+      "pushed_at": "2026-12-25T05:53:47Z",
+      "stars": 396762,
       "topics": [
         "ai",
         "assistant",
@@ -1415,44 +1332,58 @@
     "petergpt/cpp-3d-styles": {
       "created_at": "2026-12-11T16:31:45Z",
       "description": "Explore 630 animation styles and 15 longer films. Find a look, study a shot and adapt the C++ to a new scene.",
-      "forks": 391,
+      "forks": 404,
       "language": "C++",
       "open_issues": 4,
       "pushed_at": "2026-12-20T09:30:06Z",
-      "stars": 2874
+      "stars": 2938
     },
-    "pydantic/pydantic": {
-      "created_at": "2017-05-03T21:23:58Z",
-      "description": "Data validation using Python type hints",
-      "forks": 3412,
-      "language": "Python",
-      "open_issues": 663,
-      "pushed_at": "2026-12-22T17:16:43Z",
-      "stars": 30275,
+    "pingdotgg/t3code": {
+      "created_at": "2026-02-08T23:46:22Z",
+      "description": "The best way to control Claude Code, Codex and more from any computer or phone",
+      "forks": 18388,
+      "language": "TypeScript",
+      "open_issues": 2708,
+      "pushed_at": "2026-12-25T05:52:49Z",
+      "stars": 111262,
       "topics": [
-        "hints",
-        "json-schema",
-        "parsing",
-        "pydantic",
-        "python",
-        "python310",
-        "python311",
-        "python312",
-        "python313",
-        "python314",
-        "validation"
+        "agent-orchestration",
+        "agents",
+        "ai",
+        "chatgpt",
+        "claude",
+        "claude-code",
+        "code",
+        "vibe-coding"
       ],
-      "trending_rank": 2,
-      "trending_stars_today": 34
+      "trending_rank": 14,
+      "trending_stars_today": 1051
+    },
+    "pydantic/monty": {
+      "created_at": "2023-05-28T11:13:38Z",
+      "description": "A secure Python sandbox, written in Rust, for code written by AI.",
+      "forks": 587,
+      "language": "Rust",
+      "open_issues": 320,
+      "pushed_at": "2026-12-24T22:37:33Z",
+      "stars": 9930,
+      "topics": [
+        "python",
+        "rust",
+        "sandbox",
+        "sandboxing"
+      ],
+      "trending_rank": 16,
+      "trending_stars_today": 118
     },
     "react/react": {
       "created_at": "2013-05-24T16:15:54Z",
       "description": "The library for web and native user interfaces.",
-      "forks": 51936,
+      "forks": 51935,
       "language": "JavaScript",
-      "open_issues": 1775,
-      "pushed_at": "2026-12-24T05:18:57Z",
-      "stars": 251496,
+      "open_issues": 1779,
+      "pushed_at": "2026-12-25T01:14:19Z",
+      "stars": 251566,
       "topics": [
         "declarative",
         "frontend",
@@ -1465,52 +1396,20 @@
     "rokartur/rscode": {
       "created_at": "2026-11-25T10:08:13Z",
       "description": "Visual Studio Code, rebuilt in Rust",
-      "forks": 988,
+      "forks": 1018,
       "language": "Rust",
-      "open_issues": 423,
-      "pushed_at": "2026-12-24T05:37:41Z",
-      "stars": 15589
-    },
-    "ruvnet/RuView": {
-      "created_at": "2025-06-07T04:32:30Z",
-      "description": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
-      "forks": 14188,
-      "language": "Rust",
-      "open_issues": 456,
-      "pushed_at": "2026-12-24T00:21:57Z",
-      "stars": 110182,
-      "topics": [
-        "claude",
-        "claude-code",
-        "esp32",
-        "firmware",
-        "home-assistant",
-        "home-automation",
-        "iot",
-        "mcp",
-        "monitoring",
-        "networking",
-        "pose-estimation",
-        "react",
-        "rf",
-        "self-learning",
-        "spatial-intelligence",
-        "typescript",
-        "webassembly",
-        "wifi",
-        "wifi-security"
-      ],
-      "trending_rank": 12,
-      "trending_stars_today": 649
+      "open_issues": 447,
+      "pushed_at": "2026-12-25T01:43:03Z",
+      "stars": 15948
     },
     "saadkamal/opensky": {
       "created_at": "2026-12-14T22:23:08Z",
       "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
-      "forks": 1175,
+      "forks": 1230,
       "language": "JavaScript",
-      "open_issues": 66,
-      "pushed_at": "2026-12-24T03:59:39Z",
-      "stars": 7918,
+      "open_issues": 83,
+      "pushed_at": "2026-12-24T21:17:18Z",
+      "stars": 8232,
       "topics": [
         "ai-agent",
         "chatgpt",
@@ -1537,50 +1436,51 @@
     "sai2fast/zword": {
       "created_at": "2026-12-07T06:58:03Z",
       "description": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
-      "forks": 765,
+      "forks": 804,
       "language": "Rust",
-      "open_issues": 74,
+      "open_issues": 80,
       "pushed_at": "2026-12-22T01:24:34Z",
-      "stars": 6187
+      "stars": 6438
     },
     "sfumato-ai/tela": {
       "created_at": "2026-11-29T20:33:26Z",
       "description": "Bare-metal C++20/CUDA inference engine for MiniMax-H3 — +81% faster than ComfyUI, 3 GB VRAM streaming, native 4–16 MP stills, FL2VA & decoder-free pi-H3 1.5",
-      "forks": 313,
+      "forks": 330,
       "language": "C++",
-      "open_issues": 54,
-      "pushed_at": "2026-12-21T14:42:48Z",
-      "stars": 2889
-    },
-    "solidjs/solid": {
-      "created_at": "2018-04-24T16:36:27Z",
-      "description": "A declarative, efficient, and flexible JavaScript library for building user interfaces.",
-      "forks": 1265,
-      "language": "TypeScript",
-      "open_issues": 85,
-      "pushed_at": "2026-12-24T05:49:40Z",
-      "stars": 37231,
+      "open_issues": 59,
+      "pushed_at": "2026-12-25T04:49:05Z",
+      "stars": 2994,
       "topics": [
-        "declarative",
-        "fine-grained",
-        "javascript",
-        "jsx",
-        "performance",
-        "proxies",
-        "reactive",
-        "solid"
-      ],
-      "trending_rank": 4,
-      "trending_stars_today": 1
+        "attention",
+        "blackwell",
+        "controlnet",
+        "cplusplus",
+        "cuda",
+        "diffusion-models",
+        "ideogram",
+        "image-generation",
+        "image-to-video",
+        "inference",
+        "inpainting",
+        "minimax",
+        "minimax-h3",
+        "nvfp4",
+        "quantization",
+        "seedvr2",
+        "text-to-video",
+        "upscaler",
+        "upscaling",
+        "video-generation"
+      ]
     },
     "stablyai/orca": {
       "created_at": "2026-03-17T03:28:57Z",
       "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-      "forks": 13544,
+      "forks": 13746,
       "language": "TypeScript",
-      "open_issues": 14418,
-      "pushed_at": "2026-12-24T05:56:54Z",
-      "stars": 208678,
+      "open_issues": 14396,
+      "pushed_at": "2026-12-25T05:53:50Z",
+      "stars": 211592,
       "topics": [
         "ade",
         "agent-ide",
@@ -1602,16 +1502,18 @@
         "terminal",
         "worktrees",
         "yc-backed"
-      ]
+      ],
+      "trending_rank": 6,
+      "trending_stars_today": 3035
     },
     "stencil-hq/tern": {
       "created_at": "2026-12-08T23:15:03Z",
       "description": "⌥ Terminal with the workspace wired in. Built by Stencil Labs.",
-      "forks": 302,
+      "forks": 331,
       "language": "Rust",
-      "open_issues": 212,
-      "pushed_at": "2026-12-24T04:48:58Z",
-      "stars": 3070,
+      "open_issues": 330,
+      "pushed_at": "2026-12-25T04:58:16Z",
+      "stars": 3216,
       "topics": [
         "ai-agents",
         "cross-platform",
@@ -1624,30 +1526,14 @@
         "terminal-multiplexer"
       ]
     },
-    "sveltejs/svelte": {
-      "created_at": "2016-11-20T18:13:05Z",
-      "description": "web development for the rest of us",
-      "forks": 5442,
-      "language": "JavaScript",
-      "open_issues": 936,
-      "pushed_at": "2026-12-23T23:49:07Z",
-      "stars": 90273,
-      "topics": [
-        "compiler",
-        "template",
-        "ui"
-      ],
-      "trending_rank": 5,
-      "trending_stars_today": 24
-    },
     "tensorflow/tensorflow": {
       "created_at": "2015-11-07T01:19:20Z",
       "description": "An Open Source Machine Learning Framework for Everyone",
-      "forks": 76783,
+      "forks": 76789,
       "language": "C++",
-      "open_issues": 3525,
-      "pushed_at": "2026-12-24T05:45:36Z",
-      "stars": 200218,
+      "open_issues": 3535,
+      "pushed_at": "2026-12-25T05:19:56Z",
+      "stars": 200266,
       "topics": [
         "deep-learning",
         "deep-neural-networks",
@@ -1662,19 +1548,19 @@
     "the-shop/mitnc": {
       "created_at": "2026-12-19T13:24:49Z",
       "description": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
-      "forks": 662,
-      "open_issues": 192,
-      "pushed_at": "2026-12-23T15:41:27Z",
-      "stars": 23637
+      "forks": 683,
+      "open_issues": 195,
+      "pushed_at": "2026-12-24T14:35:25Z",
+      "stars": 24279
     },
     "tiann/iDroid": {
       "created_at": "2026-12-09T12:52:57Z",
       "description": "Run unmodified iOS natively on Android, in an ordinary app. Also iPadOS, macOS, watchOS and tvOS. No root, no emulation.",
-      "forks": 2268,
+      "forks": 2329,
       "language": "C++",
-      "open_issues": 503,
-      "pushed_at": "2026-12-24T04:47:30Z",
-      "stars": 20105,
+      "open_issues": 596,
+      "pushed_at": "2026-12-25T05:45:26Z",
+      "stars": 20752,
       "topics": [
         "android",
         "homeview",
@@ -1689,29 +1575,47 @@
     "torvalds/linux": {
       "created_at": "2011-09-04T22:48:12Z",
       "description": "Linux kernel source tree",
-      "forks": 66803,
+      "forks": 66825,
       "language": "C",
       "open_issues": 3,
-      "pushed_at": "2026-12-24T04:45:46Z",
-      "stars": 257667
+      "pushed_at": "2026-12-24T17:40:07Z",
+      "stars": 257781
+    },
+    "twbs/bootstrap": {
+      "created_at": "2011-07-29T21:19:00Z",
+      "description": "The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web.",
+      "forks": 78580,
+      "language": "JavaScript",
+      "open_issues": 347,
+      "pushed_at": "2026-12-24T08:30:28Z",
+      "stars": 175661,
+      "topics": [
+        "bootstrap",
+        "css",
+        "css-framework",
+        "html",
+        "javascript",
+        "sass",
+        "scss"
+      ]
     },
     "ultraworkers/claw-code": {
       "created_at": "2026-03-31T08:58:08Z",
       "description": "An agent-managed museum exhibit, built in Rust with Gajae-Code / LazyCodex — developed and maintained with no human intervention.",
-      "forks": 106459,
+      "forks": 106433,
       "language": "Rust",
-      "open_issues": 1,
-      "pushed_at": "2026-12-24T05:57:30Z",
-      "stars": 194138
+      "open_issues": 2,
+      "pushed_at": "2026-12-25T05:19:54Z",
+      "stars": 194108
     },
     "vinta/awesome-python": {
       "created_at": "2014-06-27T21:00:06Z",
       "description": "The definitive list that answers \"I want to do X in Python, which tool should I use?\"",
-      "forks": 29279,
+      "forks": 29278,
       "language": "Python",
-      "open_issues": 25,
-      "pushed_at": "2026-12-23T18:00:14Z",
-      "stars": 342040,
+      "open_issues": 36,
+      "pushed_at": "2026-12-24T22:46:34Z",
+      "stars": 342254,
       "topics": [
         "awesome",
         "awesome-list",
@@ -1721,47 +1625,14 @@
         "python-tools"
       ]
     },
-    "vllm-project/vllm": {
-      "created_at": "2023-02-09T11:23:20Z",
-      "description": "A high-throughput and memory-efficient inference and serving engine for LLMs",
-      "forks": 26733,
-      "language": "Python",
-      "open_issues": 13976,
-      "pushed_at": "2026-12-24T05:58:01Z",
-      "stars": 99460,
-      "topics": [
-        "amd",
-        "blackwell",
-        "cuda",
-        "deepseek",
-        "deepseek-v3",
-        "gpt",
-        "gpt-oss",
-        "inference",
-        "kimi",
-        "llama",
-        "llm",
-        "llm-serving",
-        "model-serving",
-        "moe",
-        "openai",
-        "pytorch",
-        "qwen",
-        "qwen3",
-        "tpu",
-        "transformer"
-      ],
-      "trending_rank": 8,
-      "trending_stars_today": 55
-    },
     "walidboulanouar/freefall": {
       "created_at": "2026-12-15T00:03:35Z",
       "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
-      "forks": 7005,
+      "forks": 7170,
       "language": "Python",
-      "open_issues": 2474,
-      "pushed_at": "2026-12-23T22:29:55Z",
-      "stars": 41901,
+      "open_issues": 2510,
+      "pushed_at": "2026-12-25T03:03:14Z",
+      "stars": 42944,
       "topics": [
         "ai-agent",
         "claude",
@@ -1786,11 +1657,11 @@
     "wrong-nebula/sculta": {
       "created_at": "2026-12-02T18:09:07Z",
       "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
-      "forks": 2841,
+      "forks": 2903,
       "language": "Rust",
-      "open_issues": 211,
+      "open_issues": 222,
       "pushed_at": "2026-12-24T04:58:10Z",
-      "stars": 37018,
+      "stars": 37730,
       "topics": [
         "3d",
         "3mf",
@@ -1802,35 +1673,28 @@
         "step"
       ]
     },
+    "x119/OpenIHU": {
+      "created_at": "2025-01-22T14:09:51Z",
+      "description": "Take control of your Volvo.",
+      "forks": 54,
+      "language": "Python",
+      "open_issues": 9,
+      "pushed_at": "2026-12-23T09:38:42Z",
+      "stars": 262,
+      "trending_rank": 18,
+      "trending_stars_today": 37
+    },
     "xikhar/pixelcore": {
       "created_at": "2026-12-04T00:52:37Z",
       "description": "An Agent Skill for making pixel art games and animations",
-      "forks": 269,
+      "forks": 271,
       "language": "JavaScript",
-      "open_issues": 2,
+      "open_issues": 3,
       "pushed_at": "2026-12-19T17:03:18Z",
-      "stars": 3537
-    },
-    "yt-dlp/yt-dlp": {
-      "created_at": "2020-10-26T04:22:55Z",
-      "description": "A feature-rich command-line audio/video downloader",
-      "forks": 19322,
-      "language": "Python",
-      "open_issues": 2745,
-      "pushed_at": "2026-12-22T19:44:16Z",
-      "stars": 217871,
-      "topics": [
-        "cli",
-        "downloader",
-        "python",
-        "sponsorblock",
-        "youtube-dl",
-        "youtube-downloader",
-        "yt-dlp"
-      ]
+      "stars": 3591
     }
   },
-  "repository_count": 97,
+  "repository_count": 91,
   "schema_version": 1,
   "timezone": "Asia/Shanghai"
 }
